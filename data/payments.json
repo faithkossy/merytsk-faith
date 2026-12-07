@@ -1,0 +1,32 @@
+{
+  "payments": [
+    {
+      "id": "mt_1796676430688_fb5b965ea2051b20",
+      "registrationId": "2052be99-ee7c-4e42-a2c4-4acd8c3160eb",
+      "reference": "MVTPGC202612072147103a181fa8",
+      "customerName": "Akanji Jajsjsb",
+      "firstName": "Akanji",
+      "lastName": "Jajsjsb",
+      "email": "iajsj@gmail.com",
+      "phone": "+23408164648484",
+      "username": "Kakajsnsn",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2e46af1a7eb950df3a57b103cedc0451$d7d1e7d5c66013263d2062cd12e075a1401c5fe59976c34c62eddc98db091aef42559f6a6f67d0cf2c17c5d9b0a46288c0d8727790727801359f91451b11b174",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "checkout",
+      "accountNumber": "0987504386",
+      "accountName": "VMEDIA",
+      "bankName": "Paga",
+      "status": "pending",
+      "statusTokenHash": "e4472f2937e6760e61d5803bbaca08e80fbd25b78f840f8873888825b780d0d1",
+      "activation": true,
+      "createdAt": "2026-12-07T20:47:11.698Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-07T21:17:11.000Z"
+    }
+  ]
+}
