@@ -1,0 +1,1186 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;750;800;850;900&display=swap');
+ 
+#merrytask-admin{
+  --ma-bg:#fff;
+  --ma-card:#FFF1CC;
+  --ma-purple-card:#EEEDFC;
+  --ma-text:#11113F;
+  --ma-heading:#101116;
+  --ma-muted:#596071;
+  --ma-border:#E0E3E9;
+  --ma-yellow:#FFBF35;
+  --ma-orange:#FFA044;
+  --ma-dark:#20202C;
+  --ma-purple:#4845B8;
+  --ma-footer:#fff;
+  --ma-shadow:0 2px 12px rgba(17,17,63,.05);
+  position:fixed;
+  inset:0;
+  z-index:999999;
+  display:block;
+  width:100%;
+  height:100vh;
+  height:100dvh;
+  overflow-x:hidden;
+  overflow-y:auto;
+  padding:0 0 calc(82px + env(safe-area-inset-bottom));
+  background:var(--ma-bg);
+  color:var(--ma-heading);
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:13px;
+  letter-spacing:-.3px;
+  box-sizing:border-box;
+  isolation:isolate;
+  -webkit-overflow-scrolling:touch;
+  transition:background .25s ease,color .25s ease
+}
+
+#merrytask-admin *,
+#merrytask-admin *:before,
+#merrytask-admin *:after{box-sizing:border-box}
+
+#merrytask-admin button,
+#merrytask-admin input,
+#merrytask-admin select{font-family:inherit}
+
+#merrytask-admin button{
+  -webkit-tap-highlight-color:transparent;
+  cursor:pointer
+}
+
+#merrytask-admin [hidden]{display:none!important}
+
+#merrytask-admin.ld-dark{
+  --ma-bg:#101018;
+  --ma-card:#292438;
+  --ma-purple-card:#24233E;
+  --ma-text:#F4F0FF;
+  --ma-heading:#fff;
+  --ma-muted:#B8B8C9;
+  --ma-border:#393947;
+  --ma-yellow:#FFC13D;
+  --ma-orange:#FFA044;
+  --ma-dark:#080811;
+  --ma-purple:#7774E8;
+  --ma-footer:#15151F;
+  --ma-shadow:0 2px 15px rgba(0,0,0,.18)
+}
+
+/* HEADER */
+
+#merrytask-admin .ma-header{
+  width:100%;
+  max-width:900px;
+  min-height:65px;
+  margin:0 auto;
+  padding:11px 16px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  background:var(--ma-bg);
+  border-bottom:1px solid var(--ma-border);
+  position:sticky;
+  top:0;
+  z-index:20
+}
+
+#merrytask-admin .ma-header h1{
+  flex:1;
+  margin:0;
+  color:var(--ma-heading);
+  font-size:17px;
+  font-weight:900;
+  letter-spacing:-.7px;
+  text-align:center
+}
+
+#merrytask-admin .ma-menu-btn,
+#merrytask-admin .ma-theme-btn{
+  width:38px;
+  height:38px;
+  flex:0 0 38px;
+  display:grid;
+  place-items:center;
+  padding:8px;
+  border:1px solid var(--ma-border);
+  border-radius:12px;
+  background:var(--ma-bg);
+  color:var(--ma-heading)
+}
+
+#merrytask-admin .ma-menu-btn svg,
+#merrytask-admin .ma-theme-btn svg{
+  width:21px;
+  height:21px
+}
+
+#merrytask-admin .ma-moon{display:none}
+#merrytask-admin.ld-dark .ma-sun{display:none}
+#merrytask-admin.ld-dark .ma-moon{display:block}
+
+/* DRAWER */
+
+#merrytask-admin .ma-overlay{
+  position:fixed;
+  inset:0;
+  z-index:40;
+  background:rgba(10,10,25,.48);
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .25s ease,visibility .25s ease
+}
+
+#merrytask-admin .ma-drawer{
+  position:fixed;
+  z-index:41;
+  top:0;
+  bottom:0;
+  left:0;
+  width:min(300px,84vw);
+  padding:17px 13px calc(22px + env(safe-area-inset-bottom));
+  display:flex;
+  flex-direction:column;
+  background:var(--ma-bg);
+  box-shadow:8px 0 35px rgba(0,0,0,.12);
+  transform:translateX(-105%);
+  transition:transform .28s ease;
+  overflow-y:auto
+}
+
+#merrytask-admin.ma-menu-open .ma-overlay{
+  opacity:1;
+  visibility:visible
+}
+
+#merrytask-admin.ma-menu-open .ma-drawer{
+  transform:translateX(0)
+}
+
+#merrytask-admin .ma-drawer-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:2px 4px 19px;
+  border-bottom:1px solid var(--ma-border);
+  margin-bottom:16px
+}
+
+#merrytask-admin .ma-brand{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  color:var(--ma-heading);
+  font-size:16px;
+  font-weight:900;
+  letter-spacing:-.8px
+}
+
+#merrytask-admin .ma-brand svg{
+  width:39px;
+  height:39px
+}
+
+#merrytask-admin #ma-menu-close{
+  width:34px;
+  height:34px;
+  border:0;
+  border-radius:10px;
+  background:var(--ma-purple-card);
+  color:var(--ma-heading);
+  font-size:25px
+}
+
+#merrytask-admin .ma-drawer-nav{
+  display:flex;
+  flex-direction:column;
+  gap:7px
+}
+
+#merrytask-admin .ma-drawer-nav button{
+  width:100%;
+  min-height:45px;
+  display:flex;
+  align-items:center;
+  gap:11px;
+  padding:8px 11px;
+  border:1px solid var(--ma-border);
+  border-radius:13px;
+  background:var(--ma-card);
+  color:var(--ma-text);
+  font-size:11.5px;
+  font-weight:750;
+  text-align:left;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease
+}
+
+#merrytask-admin .ma-drawer-nav button svg{
+  width:19px;
+  height:19px;
+  flex:0 0 19px;
+  color:var(--ma-purple);
+  stroke:currentColor
+}
+
+#merrytask-admin .ma-drawer-nav button span{
+  min-width:0;
+  flex:1
+}
+
+#merrytask-admin .ma-drawer-nav button.active{
+  background:var(--ma-purple-card);
+  border-color:var(--ma-purple);
+  color:var(--ma-purple);
+  font-weight:850;
+  box-shadow:0 3px 9px rgba(72,69,184,.08)
+}
+
+#merrytask-admin .ma-drawer-nav button:active{
+  transform:scale(.985)
+}
+
+#merrytask-admin .ma-contact-btn{
+  width:100%;
+  min-height:44px;
+  margin-top:20px;
+  border:0;
+  border-radius:12px;
+  background:var(--ma-yellow);
+  color:#17172E;
+  font-size:11px;
+  font-weight:900
+}
+
+/* MAIN */
+
+#merrytask-admin .ma-main{
+  width:100%;
+  max-width:900px;
+  margin:0 auto;
+  padding:19px 16px 30px
+}
+
+#merrytask-admin .ma-search-wrap{
+  width:100%;
+  min-height:46px;
+  margin:0 0 22px;
+  padding:0 13px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  border:1px solid var(--ma-border);
+  border-radius:12px;
+  background:var(--ma-bg)
+}
+
+#merrytask-admin .ma-search-wrap svg{
+  width:19px;
+  height:19px;
+  flex:0 0 19px;
+  color:var(--ma-muted)
+}
+
+#merrytask-admin .ma-search-wrap input{
+  width:100%;
+  min-width:0;
+  height:44px;
+  padding:0;
+  border:0;
+  outline:0;
+  background:transparent;
+  color:var(--ma-heading);
+  font-size:13px
+}
+
+#merrytask-admin .ma-search-wrap input::placeholder{
+  color:var(--ma-muted)
+}
+
+#merrytask-admin .ma-heading{
+  margin:3px 0 19px
+}
+
+#merrytask-admin .ma-heading h2{
+  margin:0 0 6px;
+  color:var(--ma-heading);
+  font-size:clamp(23px,5vw,30px);
+  font-weight:900;
+  letter-spacing:-1.1px;
+  line-height:1.2
+}
+
+#merrytask-admin .ma-heading p{
+  margin:0;
+  color:var(--ma-muted);
+  font-size:13px;
+  line-height:1.5
+}
+
+#merrytask-admin .ma-page{display:none}
+#merrytask-admin .ma-page.active{display:block}
+
+/* STATS */
+
+#merrytask-admin .ma-stats-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:11px;
+  margin-bottom:27px
+}
+
+#merrytask-admin .ma-stat-card{
+  min-width:0;
+  min-height:116px;
+  padding:15px 13px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:center;
+  border:1px solid var(--ma-border);
+  border-radius:16px;
+  background:var(--ma-bg);
+  box-shadow:var(--ma-shadow)
+}
+
+#merrytask-admin .ma-stat-card>span{
+  color:var(--ma-muted);
+  font-size:11px;
+  font-weight:750;
+  line-height:1.4
+}
+
+#merrytask-admin .ma-stat-card>strong{
+  margin:8px 0 4px;
+  color:var(--ma-heading);
+  font-size:clamp(25px,7vw,34px);
+  font-weight:950;
+  letter-spacing:-1.5px;
+  line-height:1;
+  overflow-wrap:anywhere
+}
+
+#merrytask-admin .ma-stat-card>small{
+  color:var(--ma-muted);
+  font-size:10px;
+  line-height:1.4
+}
+
+#merrytask-admin .ma-stat-purple{
+  background:var(--ma-purple-card);
+  border-color:transparent
+}
+
+#merrytask-admin .ma-stat-yellow{
+  background:var(--ma-card);
+  border-color:transparent
+}
+
+#merrytask-admin .ma-live-status{
+  color:#168653!important;
+  font-size:24px!important
+}
+
+/* SECTIONS */
+
+#merrytask-admin .ma-section{margin:0 0 25px}
+
+#merrytask-admin .ma-section-title{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:13px
+}
+
+#merrytask-admin .ma-section-title h3{
+  margin:0 0 5px;
+  color:var(--ma-heading);
+  font-size:19px;
+  font-weight:900;
+  letter-spacing:-.7px
+}
+
+#merrytask-admin .ma-section-title p{
+  margin:0;
+  color:var(--ma-muted);
+  font-size:11px;
+  line-height:1.4
+}
+
+#merrytask-admin .ma-live-indicator{
+  flex:0 0 auto;
+  padding:7px 9px;
+  border-radius:7px;
+  background:var(--ma-purple-card);
+  color:var(--ma-purple);
+  font-size:9px;
+  font-weight:900;
+  letter-spacing:.5px
+}
+
+/* PAYMENT METHODS */
+
+#merrytask-admin .ma-payment-list{
+  display:flex;
+  flex-direction:column;
+  gap:9px
+}
+
+#merrytask-admin .ma-payment-card{
+  min-height:75px;
+  padding:11px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  border:1px solid var(--ma-border);
+  border-radius:14px;
+  background:var(--ma-bg)
+}
+
+#merrytask-admin .ma-payment-icon{
+  width:42px;
+  height:42px;
+  flex:0 0 42px;
+  display:grid;
+  place-items:center;
+  border-radius:12px;
+  background:var(--ma-purple-card);
+  color:var(--ma-purple);
+  font-size:20px;
+  font-weight:900
+}
+
+#merrytask-admin .ma-payment-info{
+  flex:1;
+  min-width:0
+}
+
+#merrytask-admin .ma-payment-info strong{
+  display:block;
+  color:var(--ma-heading);
+  font-size:12px;
+  font-weight:850
+}
+
+#merrytask-admin .ma-payment-info p{
+  margin:4px 0 0;
+  color:var(--ma-muted);
+  font-size:10px;
+  line-height:1.4
+}
+
+/* SWITCHES */
+
+#merrytask-admin .ma-switch{
+  position:relative;
+  width:43px;
+  height:25px;
+  flex:0 0 43px;
+  display:block
+}
+
+#merrytask-admin .ma-switch input{
+  width:1px;
+  height:1px;
+  position:absolute;
+  opacity:0
+}
+
+#merrytask-admin .ma-switch span{
+  position:absolute;
+  inset:0;
+  border-radius:30px;
+  background:#C8CBD3;
+  cursor:pointer;
+  transition:background .2s ease
+}
+
+#merrytask-admin .ma-switch span:before{
+  content:"";
+  position:absolute;
+  top:3px;
+  left:3px;
+  width:19px;
+  height:19px;
+  border-radius:50%;
+  background:#fff;
+  box-shadow:0 1px 3px rgba(0,0,0,.18);
+  transition:transform .2s ease
+}
+
+#merrytask-admin .ma-switch input:checked+span{
+  background:var(--ma-purple)
+}
+
+#merrytask-admin .ma-switch input:checked+span:before{
+  transform:translateX(18px)
+}
+
+#merrytask-admin .ma-switch input:focus-visible+span{
+  outline:3px solid rgba(72,69,184,.25);
+  outline-offset:3px
+}
+
+/* FORMS */
+
+#merrytask-admin .ma-form-card{
+  width:100%;
+  padding:17px 14px;
+  border:1px solid var(--ma-border);
+  border-radius:16px;
+  background:var(--ma-bg);
+  box-shadow:var(--ma-shadow)
+}
+
+#merrytask-admin .ma-form-card label{
+  display:block;
+  margin:13px 0 7px;
+  color:var(--ma-heading);
+  font-size:12px;
+  font-weight:800
+}
+
+#merrytask-admin .ma-form-card label:first-child{margin-top:0}
+
+#merrytask-admin .ma-form-card input:not([type=range]),
+#merrytask-admin .ma-form-card select{
+  display:block;
+  width:100%;
+  min-height:46px;
+  padding:0 12px;
+  border:1px solid var(--ma-border);
+  border-radius:10px;
+  outline:0;
+  background:var(--ma-bg);
+  color:var(--ma-heading);
+  font-size:13px
+}
+
+#merrytask-admin .ma-form-card input:focus,
+#merrytask-admin .ma-form-card select:focus{
+  border-color:var(--ma-purple);
+  box-shadow:0 0 0 3px rgba(72,69,184,.1)
+}
+
+#merrytask-admin .ma-primary-btn{
+  width:100%;
+  min-height:48px;
+  margin-top:19px;
+  padding:10px 13px;
+  border:0;
+  border-radius:10px;
+  background:var(--ma-yellow);
+  color:#17172E;
+  font-size:12px;
+  font-weight:900;
+  letter-spacing:.2px
+}
+
+#merrytask-admin .ma-primary-btn:disabled{
+  opacity:.6;
+  cursor:not-allowed
+}
+
+/* RAFFLE */
+
+#merrytask-admin .ma-raffle-value{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:24px
+}
+
+#merrytask-admin .ma-raffle-value span{
+  color:var(--ma-muted);
+  font-size:12px;
+  font-weight:750
+}
+
+#merrytask-admin .ma-raffle-value strong{
+  color:var(--ma-purple);
+  font-size:25px;
+  font-weight:950;
+  letter-spacing:-1px
+}
+
+#merrytask-admin #ma-raffle-slider{
+  width:100%;
+  accent-color:var(--ma-purple);
+  cursor:pointer
+}
+
+#merrytask-admin .ma-range-labels{
+  display:flex;
+  justify-content:space-between;
+  margin-top:9px;
+  color:var(--ma-muted);
+  font-size:11px;
+  font-weight:750
+}
+
+/* DATA */
+
+#merrytask-admin .ma-data-list{
+  display:flex;
+  flex-direction:column;
+  gap:9px
+}
+
+#merrytask-admin .ma-user-card,
+#merrytask-admin .ma-affiliate-card,
+#merrytask-admin .ma-request-card{
+  width:100%;
+  min-width:0;
+  padding:13px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  border:1px solid var(--ma-border);
+  border-radius:13px;
+  background:var(--ma-bg)
+}
+
+#merrytask-admin .ma-user-info,
+#merrytask-admin .ma-affiliate-info{
+  flex:1;
+  min-width:0
+}
+
+#merrytask-admin .ma-user-info strong,
+#merrytask-admin .ma-affiliate-info strong{
+  display:block;
+  color:var(--ma-heading);
+  font-size:13px;
+  font-weight:850;
+  overflow-wrap:anywhere
+}
+
+#merrytask-admin .ma-user-info p,
+#merrytask-admin .ma-affiliate-info p{
+  margin:4px 0 0;
+  color:var(--ma-muted);
+  font-size:11px;
+  overflow-wrap:anywhere
+}
+
+#merrytask-admin .ma-user-meta{
+  margin-top:5px;
+  color:var(--ma-muted);
+  font-size:10px
+}
+
+#merrytask-admin .ma-count-pill{
+  min-width:38px;
+  min-height:36px;
+  padding:0 9px;
+  display:grid;
+  place-items:center;
+  border-radius:9px;
+  background:var(--ma-purple-card);
+  color:var(--ma-purple);
+  font-size:13px;
+  font-weight:900
+}
+
+#merrytask-admin .ma-loading,
+#merrytask-admin .ma-empty{
+  padding:22px 12px;
+  border:1px dashed var(--ma-border);
+  border-radius:12px;
+  color:var(--ma-muted);
+  font-size:12px;
+  text-align:center
+}
+
+/* FOOTER */
+
+#merrytask-admin .ma-footer{
+  position:fixed;
+  z-index:25;
+  left:0;
+  right:0;
+  bottom:0;
+  width:100%;
+  min-height:66px;
+  padding:7px 8px calc(7px + env(safe-area-inset-bottom));
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  border-top:1px solid var(--ma-border);
+  background:var(--ma-footer)
+}
+
+#merrytask-admin .ma-footer button{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:3px;
+  padding:4px 2px;
+  border:0;
+  border-radius:9px;
+  background:transparent;
+  color:var(--ma-muted)
+}
+
+#merrytask-admin .ma-footer button svg{
+  width:20px;
+  height:20px;
+  stroke:currentColor;
+  stroke-width:1.8
+}
+
+#merrytask-admin .ma-footer button small{
+  font-size:9px;
+  font-weight:750
+}
+
+#merrytask-admin .ma-footer button.active{
+  color:var(--ma-purple)
+}
+
+/* TOAST */
+
+#merrytask-admin .ma-toast{
+  position:fixed;
+  z-index:100;
+  left:50%;
+  bottom:calc(85px + env(safe-area-inset-bottom));
+  width:max-content;
+  max-width:calc(100% - 36px);
+  padding:12px 17px;
+  border-radius:11px;
+  background:#20202C;
+  color:#fff;
+  font-size:12px;
+  font-weight:700;
+  text-align:center;
+  opacity:0;
+  visibility:hidden;
+  transform:translate(-50%,12px);
+  transition:all .2s ease;
+  pointer-events:none
+}
+
+#merrytask-admin .ma-toast.show{
+  opacity:1;
+  visibility:visible;
+  transform:translate(-50%,0)
+}
+
+/* REFERRAL PAYOUTS */
+
+#merrytask-admin .ma-request-card{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr) 105px;
+  align-items:center;
+  gap:16px;
+  width:100%;
+  min-width:0;
+  padding:16px;
+  border:1px solid var(--ma-border);
+  border-radius:15px;
+  background:var(--ma-bg)
+}
+
+/* PROFILE - LEFT */
+
+#merrytask-admin .ma-payout-profile{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  min-width:0;
+  width:100%
+}
+
+#merrytask-admin .ma-payout-avatar{
+  width:42px;
+  height:42px;
+  flex:0 0 42px;
+  border-radius:50%;
+  object-fit:cover
+}
+
+#merrytask-admin .ma-payout-avatar-placeholder{
+  display:grid;
+  place-items:center;
+  background:var(--ma-purple-card);
+  color:var(--ma-purple);
+  font-size:16px;
+  font-weight:850
+}
+
+#merrytask-admin .ma-payout-user-info{
+  flex:1 1 0;
+  min-width:0;
+  text-align:left
+}
+
+#merrytask-admin .ma-payout-user-info>strong:first-child{
+  display:block;
+  margin:0;
+  color:var(--ma-heading);
+  font-size:13px;
+  font-weight:900;
+  line-height:1.3;
+  overflow-wrap:anywhere;
+  text-align:left
+}
+
+#merrytask-admin .ma-payout-user-info p{
+  display:block;
+  margin:4px 0 0;
+  color:var(--ma-muted);
+  font-size:10px;
+  line-height:1.4;
+  overflow-wrap:anywhere;
+  text-align:left
+}
+
+#merrytask-admin .ma-payout-user-info .ma-payout-date{
+  margin-top:5px;
+  font-size:9px;
+  line-height:1.4;
+  text-align:left
+}
+
+#merrytask-admin .ma-payout-user-info .ma-payout-amount{
+  display:block;
+  margin-top:8px;
+  color:var(--ma-heading);
+  font-size:14px;
+  font-weight:900;
+  line-height:1.3;
+  text-align:left
+}
+
+/* BANK DETAILS - CENTRE */
+
+#merrytask-admin .ma-payout-bank{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  min-width:0;
+  width:100%;
+  text-align:center
+}
+
+#merrytask-admin .ma-payout-bank>strong{
+  display:block;
+  max-width:100%;
+  color:var(--ma-heading);
+  font-size:13px;
+  font-weight:900;
+  line-height:1.3;
+  overflow-wrap:anywhere;
+  text-align:center
+}
+
+#merrytask-admin .ma-payout-bank>span{
+  display:block;
+  max-width:100%;
+  color:var(--ma-muted);
+  font-size:11px;
+  line-height:1.35;
+  overflow-wrap:anywhere;
+  text-align:center
+}
+
+/* ICON-ONLY COPY BUTTON */
+
+#merrytask-admin .ma-payout-copy{
+  width:35px;
+  height:35px;
+  min-width:35px;
+  padding:0;
+  margin:2px auto 0;
+  display:grid;
+  place-items:center;
+  border:0;
+  border-radius:50%;
+  background:var(--ma-purple-card);
+  color:var(--ma-purple);
+  transition:transform .15s ease,background .15s ease
+}
+
+#merrytask-admin .ma-payout-copy:active{
+  transform:scale(.92)
+}
+
+#merrytask-admin .ma-payout-copy svg{
+  display:block;
+  width:17px;
+  height:17px;
+  stroke:currentColor;
+  stroke-width:2;
+  fill:none;
+  stroke-linecap:round;
+  stroke-linejoin:round
+}
+
+/* ACTIONS - RIGHT */
+
+#merrytask-admin .ma-payout-actions{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  justify-content:center;
+  gap:8px;
+  min-width:0;
+  width:100%
+}
+
+#merrytask-admin .ma-payout-status{
+  display:block;
+  margin:0 0 3px;
+  color:var(--ma-muted);
+  font-size:11px;
+  font-weight:850;
+  line-height:1.3;
+  text-align:center
+}
+
+#merrytask-admin .ma-payout-actions button{
+  width:100%;
+  min-width:0;
+  min-height:37px;
+  padding:8px 5px;
+  border:0;
+  border-radius:22px;
+  font-size:10px;
+  font-weight:900;
+  line-height:1.2;
+  white-space:nowrap;
+  transition:filter .15s ease,transform .15s ease
+}
+
+/* APPROVE - GREEN */
+
+#merrytask-admin .ma-payout-actions button:first-of-type{
+  background:#168653;
+  color:#fff
+}
+
+/* REJECT - RED */
+
+#merrytask-admin .ma-payout-actions button:last-of-type{
+  background:#D93645;
+  color:#fff
+}
+
+#merrytask-admin .ma-payout-actions button:active:not(:disabled){
+  transform:scale(.97);
+  filter:brightness(.93)
+}
+
+#merrytask-admin .ma-payout-actions button:disabled{
+  opacity:.55;
+  cursor:not-allowed
+}
+
+/* STATUS COLOURS */
+
+#merrytask-admin .ma-payout-status.pending{
+  color:#D18A13
+}
+
+#merrytask-admin .ma-payout-status.approved{
+  color:#168653
+}
+
+#merrytask-admin .ma-payout-status.rejected{
+  color:#D93645
+}
+
+/* RESPONSIVE DESKTOP */
+
+@media(min-width:601px){
+  #merrytask-admin .ma-header{
+    min-height:72px;
+    padding:13px 24px
+  }
+
+  #merrytask-admin .ma-header h1{font-size:19px}
+
+  #merrytask-admin .ma-main{
+    padding:25px 24px 40px
+  }
+
+  #merrytask-admin .ma-stats-grid{gap:14px}
+
+  #merrytask-admin .ma-stat-card{
+    min-height:135px;
+    padding:19px
+  }
+
+  #merrytask-admin .ma-payment-card{
+    min-height:83px;
+    padding:14px
+  }
+
+  #merrytask-admin .ma-form-card{padding:22px}
+
+  #merrytask-admin .ma-footer{
+    max-width:900px;
+    left:50%;
+    right:auto;
+    transform:translateX(-50%);
+    border-left:1px solid var(--ma-border);
+    border-right:1px solid var(--ma-border)
+  }
+}
+
+/* MOBILE PAYOUT LAYOUT: KEEP ALL THREE COLUMNS */
+
+@media(max-width:640px){
+
+  #merrytask-admin .ma-request-card{
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr) 78px;
+    align-items:center;
+    gap:9px;
+    padding:13px 10px
+  }
+
+  #merrytask-admin .ma-payout-profile{
+    grid-column:1;
+    align-items:flex-start;
+    gap:7px
+  }
+
+  #merrytask-admin .ma-payout-avatar{
+    width:32px;
+    height:32px;
+    flex:0 0 32px
+  }
+
+  #merrytask-admin .ma-payout-user-info{
+    min-width:0;
+    width:100%
+  }
+
+  #merrytask-admin .ma-payout-user-info>strong:first-child{
+    font-size:11px;
+    line-height:1.3
+  }
+
+  #merrytask-admin .ma-payout-user-info p{
+    font-size:9px;
+    line-height:1.35
+  }
+
+  #merrytask-admin .ma-payout-user-info .ma-payout-date{
+    font-size:8px;
+    line-height:1.35
+  }
+
+  #merrytask-admin .ma-payout-user-info .ma-payout-amount{
+    margin-top:6px;
+    font-size:11px
+  }
+
+  #merrytask-admin .ma-payout-bank{
+    grid-column:2;
+    align-self:center;
+    gap:6px;
+    padding:0 2px
+  }
+
+  #merrytask-admin .ma-payout-bank>strong{
+    font-size:11px
+  }
+
+  #merrytask-admin .ma-payout-bank>span{
+    font-size:10px
+  }
+
+  #merrytask-admin .ma-payout-copy{
+    width:32px;
+    height:32px;
+    min-width:32px
+  }
+
+  #merrytask-admin .ma-payout-copy svg{
+    width:16px;
+    height:16px
+  }
+
+  #merrytask-admin .ma-payout-actions{
+    grid-column:3;
+    align-self:center;
+    width:100%;
+    gap:7px
+  }
+
+  #merrytask-admin .ma-payout-status{
+    font-size:9px
+  }
+
+  #merrytask-admin .ma-payout-actions button{
+    min-height:34px;
+    padding:7px 2px;
+    font-size:9px
+  }
+}
+
+/* VERY NARROW PHONES */
+
+@media(max-width:360px){
+
+  #merrytask-admin .ma-header{
+    padding-left:12px;
+    padding-right:12px
+  }
+
+  #merrytask-admin .ma-main{
+    padding-left:13px;
+    padding-right:13px
+  }
+
+  #merrytask-admin .ma-stat-card{
+    padding:12px 10px
+  }
+
+  #merrytask-admin .ma-stat-card>strong{
+    font-size:25px
+  }
+
+  #merrytask-admin .ma-payment-card{
+    gap:7px;
+    padding:9px
+  }
+
+  #merrytask-admin .ma-payment-icon{
+    width:36px;
+    height:36px;
+    flex-basis:36px
+  }
+
+  #merrytask-admin .ma-request-card{
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr) 70px;
+    gap:6px;
+    padding:11px 8px
+  }
+
+  #merrytask-admin .ma-payout-avatar{
+    width:28px;
+    height:28px;
+    flex-basis:28px
+  }
+
+  #merrytask-admin .ma-payout-profile{gap:5px}
+
+  #merrytask-admin .ma-payout-user-info>strong:first-child{
+    font-size:10px
+  }
+
+  #merrytask-admin .ma-payout-user-info p{
+    font-size:8px
+  }
+
+  #merrytask-admin .ma-payout-bank>strong{font-size:10px}
+
+  #merrytask-admin .ma-payout-bank>span{font-size:9px}
+}
