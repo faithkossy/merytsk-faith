@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merrytask Admin Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff;--card:#fff1cc;--raffle:#eeedfc;--text:#11113f;
+  --heading:#101116;--muted:#596071;--border:#e0e3e9;
+  --yellow:#ffbf35;--orange:#ffa044;--dark:#20202c;
+  --purple:#4845b8;--footer:#fff;--shadow:0 5px 22px rgba(20,20,50,.06);
+}
+body.dark{
+  --bg:#101018;--card:#292438;--raffle:#24233e;--text:#f4f0ff;
+  --heading:#fff;--muted:#b8b8c9;--border:#393947;
+  --yellow:#ffc13d;--orange:#ffa044;--dark:#080811;
+  --purple:#7774e8;--footer:#15151f;--shadow:0 5px 22px rgba(0,0,0,.2);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,sans-serif;transition:.2s}
+button,input,select{font:inherit}
+button{cursor:pointer}
+#ma-root{max-width:900px;margin:auto;min-height:100vh;padding-bottom:85px}
+.ma-header{height:70px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg);z-index:10}
+.ma-menu,.ma-theme{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:13px;padding:11px 14px;font-weight:700}
+.ma-heading{font-size:17px;font-weight:800;color:var(--heading)}
+.ma-theme{font-size:18px;padding:8px 12px}
+.ma-content{padding:20px 17px}
+.ma-page{display:none;animation:appear .2s ease}
+.ma-page.active{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.ma-search-wrap{margin-bottom:19px}
+.ma-search{width:100%;padding:15px 16px;border:1px solid var(--border);border-radius:14px;background:var(--bg);color:var(--text);outline:none}
+.ma-search:focus,input:focus,select:focus{border-color:var(--purple)}
+.ma-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:23px}
+.ma-stat,.ma-card{background:var(--card);border:1px solid var(--border);border-radius:17px;padding:17px;box-shadow:var(--shadow)}
+.ma-stat small{display:block;color:var(--muted);font-size:11px;font-weight:600;margin-bottom:10px}
+.ma-stat strong{font-size:25px;color:var(--heading);font-weight:800}
+.ma-section-title{font-size:15px;font-weight:800;margin:22px 0 12px;color:var(--heading)}
+.ma-payment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.ma-payment{background:var(--bg);border:1px solid var(--border);border-radius:15px;padding:14px}
+.ma-payment strong{font-size:13px;display:block;margin-bottom:6px}
+.ma-payment small{display:block;color:var(--muted);font-size:11px;line-height:1.5;min-height:32px}
+.ma-switch{border:0;border-radius:30px;padding:7px 13px;background:#d5d5dc;color:#333;font-size:11px;font-weight:800;margin-top:12px}
+.ma-switch.on{background:var(--yellow);color:#20202c}
+.ma-card{margin-bottom:13px;background:var(--bg)}
+.ma-card h3{font-size:14px;margin:0 0 14px;color:var(--heading)}
+.ma-field{margin:12px 0}
+.ma-field label{display:block;font-size:12px;font-weight:700;margin-bottom:7px}
+.ma-field input,.ma-field select{width:100%;padding:13px;border:1px solid var(--border);border-radius:11px;background:var(--bg);color:var(--text);outline:none}
+.ma-save{width:100%;padding:14px;border:0;border-radius:12px;background:var(--yellow);color:#20202c;font-weight:800;margin-top:10px}
+.ma-list-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 2px;border-bottom:1px solid var(--border)}
+.ma-list-item:last-child{border-bottom:0}
+.ma-person{min-width:0}
+.ma-person strong{display:block;font-size:13px;color:var(--heading);overflow-wrap:anywhere}
+.ma-person small{display:block;color:var(--muted);font-size:11px;margin-top:5px;overflow-wrap:anywhere}
+.ma-count{background:var(--raffle);color:var(--purple);padding:7px 10px;border-radius:10px;font-size:11px;font-weight:800;white-space:nowrap}
+.ma-empty{text-align:center;color:var(--muted);padding:30px 10px;font-size:13px}
+.ma-drawer-overlay{position:fixed;inset:0;background:#0008;z-index:20;opacity:0;visibility:hidden;transition:.25s}
+.ma-drawer-overlay.open{opacity:1;visibility:visible}
+.ma-drawer{position:fixed;z-index:21;left:0;top:0;bottom:0;width:min(310px,85vw);background:var(--bg);padding:20px 15px;transform:translateX(-105%);transition:.25s;overflow:auto}
+.ma-drawer.open{transform:translateX(0)}
+.ma-drawer-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.ma-drawer-top strong{font-size:17px}
+.ma-close{border:0;background:var(--card);color:var(--text);border-radius:10px;padding:9px 12px}
+.ma-nav{display:flex;flex-direction:column;gap:7px}
+.ma-nav button{width:100%;text-align:left;border:0;background:transparent;color:var(--text);padding:14px;border-radius:11px;font-weight:650;font-size:13px}
+.ma-nav button.active,.ma-nav button:hover{background:var(--card)}
+.ma-contact{margin-top:30px;width:100%;padding:14px;border:0;border-radius:12px;background:var(--dark);color:white;font-weight:700}
+.ma-footer{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(900px,100%);display:grid;grid-template-columns:repeat(4,1fr);background:var(--footer);border-top:1px solid var(--border);padding:10px 5px calc(10px + env(safe-area-inset-bottom));z-index:9}
+.ma-footer button{border:0;background:transparent;color:var(--muted);font-size:10px;font-weight:700;padding:7px 2px}
+.ma-footer button.active{color:var(--purple)}
+.ma-footer span{display:block;font-size:19px;margin-bottom:4px}
+.ma-toast{position:fixed;z-index:50;bottom:85px;left:50%;transform:translate(-50%,15px);background:var(--dark);color:white;padding:12px 17px;border-radius:12px;font-size:12px;opacity:0;pointer-events:none;transition:.2s;max-width:90%;text-align:center}
+.ma-toast.show{opacity:1;transform:translate(-50%,0)}
+.ma-subtitle{font-size:12px;color:var(--muted);margin:-5px 0 15px}
+.ma-range{width:100%;accent-color:var(--purple)}
+.ma-raffle-value{font-size:24px;font-weight:800;color:var(--purple);margin:10px 0}
+@media(min-width:650px){.ma-content{padding:25px}.ma-stats{grid-template-columns:repeat(4,minmax(0,1fr))}.ma-payment-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div id="ma-root">
+  <header class="ma-header">
+    <button class="ma-menu" id="ma-menu-open">☰ Menu</button>
+    <div class="ma-heading">Admin Dashboard</div>
+    <button class="ma-theme" id="ma-theme-toggle" aria-label="Toggle theme">☾</button>
+  </header>
+
+  <main class="ma-content">
+    <section class="ma-page active" id="ma-page-home">
+      <div class="ma-search-wrap" id="ma-search-wrap">
+        <input class="ma-search" id="ma-search" placeholder="Search activated users by username or email">
+      </div>
+      <div class="ma-stats">
+        <div class="ma-stat"><small>Total Users</small><strong id="ma-total-users">—</strong></div>
+        <div class="ma-stat"><small>Activated Users</small><strong id="ma-activated-users">—</strong></div>
+        <div class="ma-stat"><small>Referral Activations</small><strong id="ma-referral-activations">—</strong></div>
+        <div class="ma-stat"><small>Reserved</small><strong>—</strong></div>
+      </div>
+      <div class="ma-section-title">Payment Methods</div>
+      <p class="ma-subtitle">Only one payment method can be active at a time.</p>
+      <div class="ma-payment-grid">
+        <div class="ma-payment"><strong>Dynamic Paga</strong><small>Dynamic Paga checkout</small><button class="ma-switch" data-payment="dynamicPaga">OFF</button></div>
+        <div class="ma-payment"><strong>Virtual Paga</strong><small>Paga virtual account payment</small><button class="ma-switch" data-payment="virtualPaga">OFF</button></div>
+        <div class="ma-payment"><strong>Dynamic Palmpay</strong><small>Dynamic Palmpay checkout</small><button class="ma-switch" data-payment="dynamicPalmpay">OFF</button></div>
+        <div class="ma-payment"><strong>Movantra Checkout</strong><small>Movantra hosted checkout</small><button class="ma-switch" data-payment="movantraCheckout">OFF</button></div>
+      </div>
+    </section>
+
+    <section class="ma-page" id="ma-page-users">
+      <div class="ma-section-title">Activated Users</div>
+      <div id="ma-users-list"><div class="ma-empty">Loading users...</div></div>
+    </section>
+
+    <section class="ma-page" id="ma-page-affiliates">
+      <div class="ma-section-title">Active Affiliates</div>
+      <div id="ma-affiliates-list"><div class="ma-empty">Loading affiliates...</div></div>
+    </section>
+
+    <section class="ma-page" id="ma-page-account">
+      <div class="ma-section-title">Account Details Settings</div>
+      <div class="ma-card">
+        <div class="ma-field"><label>Payment Method</label>
+          <select id="ma-account-method">
+            <option value="">Select payment method</option>
+            <option value="bank">Bank Transfer</option>
+            <option value="paga">Paga</option>
+            <option value="palmpay">Palmpay</option>
+          </select>
+        </div>
+        <div class="ma-field"><label>Account Name</label><input id="ma-account-name" placeholder="Account name"></div>
+        <div class="ma-field"><label>Account Number</label><input id="ma-account-number" placeholder="Account number"></div>
+        <div class="ma-field"><label>Bank Name</label><input id="ma-bank-name" placeholder="Bank name"></div>
+        <button class="ma-save" id="ma-save-account">Save Account Details</button>
+      </div>
+    </section>
+
+    <section class="ma-page" id="ma-page-fees">
+      <div class="ma-section-title">Activation Fee Settings</div>
+      <div class="ma-card">
+        <div class="ma-field"><label>Trial Package (₦)</label><input type="number" id="ma-fee-trial" min="1"></div>
+        <div class="ma-field"><label>Novice Package (₦)</label><input type="number" id="ma-fee-novice" min="1"></div>
+        <div class="ma-field"><label>Director Package (₦)</label><input type="number" id="ma-fee-director" min="1"></div>
+        <div class="ma-field"><label>Master Package (₦)</label><input type="number" id="ma-fee-master" min="1"></div>
+        <div class="ma-field"><label>Creator Package (₦)</label><input type="number" id="ma-fee-creator" min="1"></div>
+        <button class="ma-save" id="ma-save-fees">Save Activation Fees</button>
+      </div>
+    </section>
+
+    <section class="ma-page" id="ma-page-telegram">
+      <div class="ma-section-title">Telegram URL</div>
+      <div class="ma-card">
+        <div class="ma-field"><label>Telegram Link</label><input id="ma-telegram-url" type="url" placeholder="https://t.me/yourchannel"></div>
+        <button class="ma-save" id="ma-save-telegram">Save Telegram URL</button>
+      </div>
+    </section>
+
+    <section class="ma-page" id="ma-page-raffle">
+      <div class="ma-section-title">Raffle Draw Controller</div>
+      <div class="ma-card">
+        <h3>Winning Amount</h3>
+        <div class="ma-raffle-value" id="ma-raffle-display">₦800</div>
+        <input class="ma-range" type="range" id="ma-raffle-slider" min="800" max="4800" step="100" value="800">
+        <p class="ma-subtitle">Choose a winning amount between ₦800 and ₦4,800.</p>
+        <button class="ma-save" id="ma-save-raffle">Save Winning Amount</button>
+      </div>
+    </section>
+
+    <section class="ma-page" id="ma-page-payouts">
+      <div class="ma-section-title">Referral Payouts Settings</div>
+      <div class="ma-card"><p class="ma-subtitle">Referral withdrawal requests and bank details will appear here when the payout request feature is connected.</p></div>
+    </section>
+
+    <section class="ma-page" id="ma-page-loans">
+      <div class="ma-section-title">Loan Settings</div>
+      <div class="ma-card"><p class="ma-subtitle">Loan requests and approval controls will appear here when the loan request feature is connected.</p></div>
+    </section>
+  </main>
+
+  <nav class="ma-footer">
+    <button class="active" data-page="home"><span>⌂</span>Home</button>
+    <button data-page="users"><span>♙</span>Users</button>
+    <button data-page="fees"><span>₦</span>Fee Settings</button>
+    <button data-page="affiliates"><span>♧</span>Affiliates</button>
+  </nav>
+</div>
+
+<div class="ma-drawer-overlay" id="ma-overlay"></div>
+<aside class="ma-drawer" id="ma-drawer">
+  <div class="ma-drawer-top"><strong>Merrytask Admin</strong><button class="ma-close" id="ma-menu-close">✕</button></div>
+  <nav class="ma-nav">
+    <button class="active" data-page="home">⌂ &nbsp; Dashboard Home</button>
+    <button data-page="users">♙ &nbsp; Users</button>
+    <button data-page="affiliates">♧ &nbsp; Active Affiliates</button>
+    <button data-page="account">▤ &nbsp; Account Details Settings</button>
+    <button data-page="fees">₦ &nbsp; Activation Fee Settings</button>
+    <button data-page="telegram">➤ &nbsp; Telegram URL</button>
+    <button data-page="raffle">✦ &nbsp; Raffle Draw Controller</button>
+    <button data-page="payouts">⇧ &nbsp; Referral Payouts Settings</button>
+    <button data-page="loans">▣ &nbsp; Loan Settings</button>
+  </nav>
+  <button class="ma-contact" id="ma-contact-dev">Contact Dev</button>
+</aside>
+<div class="ma-toast" id="ma-toast"></div>
+
+<script>
+(function(){
+"use strict";
+if(window.MerrytaskAdminDashboard) return;
+window.MerrytaskAdminDashboard = true;
+
+const $ = id => document.getElementById(id);
+const API = "/api/";
+let settings = {};
+let currentPage = "home";
+let toastTimer;
+
+function toast(message){
+  const el=$("ma-toast");
+  el.textContent=message;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>el.classList.remove("show"),2600);
+}
+async function request(endpoint,options={}){
+  const response=await fetch(API+endpoint,{
+    ...options,
+    headers:{"Content-Type":"application/json",...(options.headers||{})}
+  });
+  let data={};
+  try{data=await response.json()}catch(e){}
+  if(!response.ok || data.success===false) throw new Error(data.message||"Request failed.");
+  return data;
+}
+function money(value){
+  return "₦"+Number(value||0).toLocaleString("en-NG");
+}
+function closeDrawer(){
+  $("ma-drawer").classList.remove("open");
+  $("ma-overlay").classList.remove("open");
+}
+function openDrawer(){
+  $("ma-drawer").classList.add("open");
+  $("ma-overlay").classList.add("open");
+}
+function showPage(page){
+  currentPage=page;
+  document.querySelectorAll(".ma-page").forEach(el=>el.classList.toggle("active",el.id==="ma-page-"+page));
+  document.querySelectorAll("[data-page]").forEach(el=>el.classList.toggle("active",el.dataset.page===page));
+  $("ma-search-wrap").style.display=page==="home"?"block":"none";
+  closeDrawer();
+  if(page==="users") loadUsers($("ma-search").value);
+  if(page==="affiliates") loadAffiliates();
+}
+function escapeHTML(value){
+  return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+async function loadOverview(){
+  try{
+    const data=await request("admin-overview");
+    const s=data.statistics||{};
+    $("ma-total-users").textContent=Number(s.totalUsers||0).toLocaleString();
+    $("ma-activated-users").textContent=Number(s.activatedUsers||0).toLocaleString();
+    $("ma-referral-activations").textContent=Number(s.activeReferralActivations||0).toLocaleString();
+  }catch(e){toast("Could not load dashboard statistics.");}
+}
+async function loadUsers(search=""){
+  const target=$("ma-users-list");
+  target.innerHTML='<div class="ma-empty">Loading users...</div>';
+  try{
+    const data=await request("admin-users"+(search?"?search="+encodeURIComponent(search):""));
+    const users=data.users||[];
+    if(!users.length){target.innerHTML='<div class="ma-empty">No activated users found.</div>';return;}
+    target.innerHTML=users.map(user=>`
+      <div class="ma-list-item">
+        <div class="ma-person">
+          <strong>${escapeHTML(user.username||user.fullName||"User")}</strong>
+          <small>${escapeHTML(user.email||"")}</small>
+        </div>
+        <span class="ma-count">Activated</span>
+      </div>`).join("");
+  }catch(e){target.innerHTML='<div class="ma-empty">Unable to load users.</div>';}
+}
+async function loadAffiliates(){
+  const target=$("ma-affiliates-list");
+  target.innerHTML='<div class="ma-empty">Loading affiliates...</div>';
+  try{
+    const data=await request("admin-affiliates");
+    const affiliates=data.affiliates||[];
+    if(!affiliates.length){target.innerHTML='<div class="ma-empty">No active affiliates found.</div>';return;}
+    target.innerHTML=affiliates.map(user=>`
+      <div class="ma-list-item">
+        <div class="ma-person">
+          <strong>${escapeHTML(user.username||"Affiliate")}</strong>
+          <small>${escapeHTML(user.email||"")}</small>
+        </div>
+        <span class="ma-count">${Number(user.referralCount||0)} referrals</span>
+      </div>`).join("");
+  }catch(e){target.innerHTML='<div class="ma-empty">Unable to load affiliates.</div>';}
+}
+function renderSettings(){
+  const methods=settings.paymentMethods||{};
+  document.querySelectorAll("[data-payment]").forEach(button=>{
+    const enabled=!!methods[button.dataset.payment];
+    button.classList.toggle("on",enabled);
+    button.textContent=enabled?"ON":"OFF";
+  });
+  const account=settings.accountDetails||{};
+  $("ma-account-method").value=account.method||"";
+  $("ma-account-name").value=account.accountName||"";
+  $("ma-account-number").value=account.accountNumber||"";
+  $("ma-bank-name").value=account.bankName||"";
+
+  const fees=settings.activationFees||{};
+  ["trial","novice","director","master","creator"].forEach(key=>{
+    $("ma-fee-"+key).value=fees[key]??"";
+  });
+  $("ma-telegram-url").value=settings.telegramUrl||"";
+
+  const raffle=settings.raffle||{};
+  const amount=Number(raffle.winningAmount||800);
+  $("ma-raffle-slider").value=amount;
+  $("ma-raffle-display").textContent=money(amount);
+}
+async function loadSettings(){
+  try{
+    const data=await request("admin-settings");
+    settings=data.settings||{};
+    renderSettings();
+  }catch(e){toast("Could not load admin settings.");}
+}
+async function saveSettings(updates,successMessage){
+  try{
+    const data=await request("admin-settings",{
+      method:"POST",
+      body:JSON.stringify({settings:updates})
+    });
+    settings=data.settings||{...settings,...updates};
+    renderSettings();
+    toast(successMessage);
+  }catch(e){toast(e.message||"Could not save settings.");}
+}
+
+$("ma-menu-open").addEventListener("click",openDrawer);
+$("ma-menu-close").addEventListener("click",closeDrawer);
+$("ma-overlay").addEventListener("click",closeDrawer);
+document.querySelectorAll("[data-page]").forEach(button=>{
+  button.addEventListener("click",()=>showPage(button.dataset.page));
+});
+$("ma-theme-toggle").addEventListener("click",()=>{
+  document.body.classList.toggle("dark");
+  const dark=document.body.classList.contains("dark");
+  $("ma-theme-toggle").textContent=dark?"☀":"☾";
+  try{localStorage.setItem("ma-theme",dark?"dark":"light")}catch(e){}
+});
+try{
+  if(localStorage.getItem("ma-theme")==="dark"){
+    document.body.classList.add("dark");
+    $("ma-theme-toggle").textContent="☀";
+  }
+}catch(e){}
+
+document.querySelectorAll("[data-payment]").forEach(button=>{
+  button.addEventListener("click",()=>{
+    const key=button.dataset.payment;
+    const methods={
+      dynamicPaga:false,virtualPaga:false,dynamicPalmpay:false,movantraCheckout:false
+    };
+    methods[key]=!settings.paymentMethods?.[key];
+    saveSettings({paymentMethods:methods},"Payment method settings saved.");
+  });
+});
+
+$("ma-search").addEventListener("input",()=>{
+  if(currentPage==="home") loadUsers($("ma-search").value);
+});
+$("ma-search").addEventListener("keydown",e=>{
+  if(e.key==="Enter") showPage("users");
+});
+
+$("ma-save-account").addEventListener("click",()=>{
+  saveSettings({accountDetails:{
+    method:$("ma-account-method").value,
+    accountName:$("ma-account-name").value.trim(),
+    accountNumber:$("ma-account-number").value.trim(),
+    bankName:$("ma-bank-name").value.trim()
+  }},"Account details saved.");
+});
+$("ma-save-fees").addEventListener("click",()=>{
+  const fees={};
+  let valid=true;
+  ["trial","novice","director","master","creator"].forEach(key=>{
+    const value=Number($("ma-fee-"+key).value);
+    if(!Number.isFinite(value)||value<=0||Math.round(value*100)!==value*100) valid=false;
+    fees[key]=value;
+  });
+  if(!valid){toast("Enter valid activation fees (maximum 2 decimal places).");return;}
+  saveSettings({activationFees:fees},"Activation fees saved.");
+});
+$("ma-save-telegram").addEventListener("click",()=>{
+  const url=$("ma-telegram-url").value.trim();
+  if(url&&!/^https?:\/\/.+/i.test(url)){toast("Enter a valid http or https URL.");return;}
+  saveSettings({telegramUrl:url},"Telegram URL saved.");
+});
+$("ma-raffle-slider").addEventListener("input",()=>{
+  $("ma-raffle-display").textContent=money($("ma-raffle-slider").value);
+});
+$("ma-save-raffle").addEventListener("click",()=>{
+  const amount=Number($("ma-raffle-slider").value);
+  saveSettings({raffle:{min:800,max:4800,winningAmount:amount}},"Raffle amount saved.");
+});
+$("ma-contact-dev").addEventListener("click",()=>{
+  toast("Contact details have not been configured yet.");
+});
+
+loadOverview();
+loadSettings();
+loadUsers();
+})();
+</script>
+</body>
+</html>
