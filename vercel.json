@@ -1,0 +1,63 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/register",
+      "destination": "/api?route=register"
+    },
+    {
+      "source": "/api/create-account",
+      "destination": "/api?route=create-account"
+    },
+    {
+      "source": "/api/payment-status",
+      "destination": "/api?route=payment-status"
+    },
+    {
+      "source": "/api/login",
+      "destination": "/api?route=login"
+    },
+    {
+      "source": "/api/admin-overview",
+      "destination": "/api?route=admin-overview"
+    },
+    {
+      "source": "/api/admin-users",
+      "destination": "/api?route=admin-users"
+    },
+    {
+      "source": "/api/admin-affiliates",
+      "destination": "/api?route=admin-affiliates"
+    },
+    {
+      "source": "/api/admin-settings",
+      "destination": "/api?route=admin-settings"
+    },
+    {
+      "source": "/api/my-referrals",
+      "destination": "/api?route=my-referrals"
+    },
+    {
+      "source": "/api/recommendation-tasks",
+      "destination": "/api?route=recommendation-tasks"
+    },
+    {
+      "source": "/api/balances",
+      "destination": "/api?route=balances"
+    },
+    {
+      "source": "/api/referral-payouts",
+      "destination": "/api?route=referral-payouts"
+    },
+    {
+      "source": "/admin",
+      "destination": "/admin.html"
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/recommendation-tasks",
+      "schedule": "5 23 * * *"
+    }
+  ]
+}
