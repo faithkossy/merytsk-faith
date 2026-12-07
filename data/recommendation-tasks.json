@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T20:47:05.730Z",
+  "source": "dummyjson",
+  "tasks": [
+    {
+      "id": "2026-12-07-product-133-166",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Samsung Galaxy S10",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Tartan Dress",
+        "image": "https://cdn.dummyjson.com/product-images/tops/tartan-dress/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-07-product-174-140",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Prada Women Bag",
+        "image": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Basketball",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-07-product-165-113",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Short Frock",
+        "image": "https://cdn.dummyjson.com/product-images/tops/short-frock/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Generic Motorcycle",
+        "image": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-07-product-97-182",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Rolex Datejust",
+        "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Green Crystal Earring",
+        "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-07-product-70-73",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Red Tongs",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Spice Rack",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-07-product-123-18",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "iPhone 13 Pro",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Cat Food",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/cat-food/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-07-product-5-37",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Red Nail Polish",
+        "image": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Red Onions",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/red-onions/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-07-product-170-177",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Durango SXT RWD",
+        "image": "https://cdn.dummyjson.com/product-images/vehicle/durango-sxt-rwd/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Black Women's Gown",
+        "image": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/thumbnail.webp",
+        "emoji": "📦"
+      }
+    }
+  ]
+}
