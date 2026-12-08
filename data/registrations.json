@@ -182,6 +182,23 @@
       "status": "pending",
       "createdAt": "2026-12-08T20:01:06.569Z",
       "expiresAt": 1796846466569
+    },
+    {
+      "id": "b7de872d-c7e0-4992-b66e-c6f953f6d53e",
+      "firstName": "Cynthia",
+      "lastName": "Morris",
+      "fullName": "Cynthia Morris",
+      "email": "cynthia56@gmail.com",
+      "phone": "+23408058626533",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Cynthia444",
+      "referredBy": "",
+      "passwordHash": "scrypt$e64047356b8a5fb1aaebeb617facac2e$c42bb721897751845de41d20f4c21b954da0f8c9c7545f51c34b50f9d0b428d64a1ffff2f203d865c7ad33ff1b998ed58db471e52eebd21f471a60ba8a0be65c",
+      "registrationTokenHash": "b6b07bf67296b5841abe6304106a27da84747c78b4872c336c0724f189410a8d",
+      "status": "pending",
+      "createdAt": "2026-12-08T21:47:29.937Z",
+      "expiresAt": 1796852849937
     }
   ]
 }
