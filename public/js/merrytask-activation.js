@@ -17,17 +17,30 @@ packageStage=root.querySelector(".mta-package-stage"),
 paymentStage=root.querySelector(".mta-payment-stage");
 
 const PACKAGES=[
-{id:"creator",name:"Creator",subtitle:"Premium Package",price:20500,badge:"TOP PACKAGE",benefits:["Instant Withdrawal","Unlimited Tasks","3Million Reward Box","Weekly Bonus ₦50,000"]},
-{id:"master",name:"Master",subtitle:"Advanced Package",price:15500,badge:"POPULAR",benefits:["Instant Withdrawal","More Tasks","1Million Reward Box","Weekly Bonus ₦30,000"]},
-{id:"director",name:"Director",subtitle:"Professional Package",price:10500,badge:"",benefits:["Tasks","600k Reward Box","Weekly Bonus ₦10,000"]},
-{id:"novice",name:"Novice",subtitle:"Starter Package",price:5500,badge:"",benefits:["Limited tasks","No Reward Box","Weekly Bonus ₦3,000"]},
-{id:"trial",name:"Trial",subtitle:"Entry Package",price:3500,badge:"",benefits:["1 Task","No Reward Box","You can Upgrade","No Weekly Bonus"]}
+{id:"creator",name:"Creator",subtitle:"Premium Package",price:20500,badge:"TOP PACKAGE",benefits:["Instant Withdrawal","Daily Earnings 14,000","3Million Reward Box","Weekly Bonus ₦50,000"]},
+{id:"master",name:"Master",subtitle:"Advanced Package",price:15500,badge:"POPULAR",benefits:["Instant Withdrawal","Daily Earnings 9,000","1Million Reward Box","Weekly Bonus ₦30,000"]},
+{id:"director",name:"Director",subtitle:"Professional Package",price:10500,badge:"",benefits:["Daily Earnings 4,000","600k Reward Box","Weekly Bonus ₦10,000"]},
+{id:"novice",name:"Novice",subtitle:"Starter Package",price:5500,badge:"",benefits:["Daily Earnings 1,900","No Reward Box","Weekly Bonus ₦3,000"]},
+{id:"trial",name:"Trial",subtitle:"Entry Package",price:3500,badge:"",benefits:["Daily Earnings 900","No Reward Box","You can Upgrade","No Weekly Bonus"]}
 ];
 
-let selectedPackage=null,pending=false,creatingPayment=false,verifying=false,pollTimer=null,feesLoaded=false,backendCheckPromise=null,lastBackendCheck=0;
+let selectedPackage=null,
+pending=false,
+creatingPayment=false,
+verifying=false,
+pollTimer=null,
+feesLoaded=false,
+backendCheckPromise=null,
+lastBackendCheck=0,
+activePaymentMethod=null;
 
 function readJSON(k){
-try{const v=JSON.parse(localStorage.getItem(k)||"{}");return v&&typeof v==="object"?v:{}}catch(_){return {}}
+try{
+const v=JSON.parse(localStorage.getItem(k)||"{}");
+return v&&typeof v==="object"?v:{};
+}catch(_){
+return {};
+}
 }
 
 function getAccount(){return readJSON(ACCOUNT_KEY)}
@@ -67,10 +80,47 @@ return false;
 }
 }
 
-function money(v){return "₦"+Number(v).toLocaleString("en-NG")}
-function getPackage(id){return PACKAGES.find(x=>x.id===String(id||"").toLowerCase())}
-function setMessage(v){const e=root.querySelector("#mta-wait-message");if(e)e.textContent=v||""}
-function setButton(t,d){const b=root.querySelector("#mta-paid-btn");if(b){b.textContent=t;b.disabled=!!d}}
+function money(v){
+return "₦"+Number(v).toLocaleString("en-NG");
+}
+
+function getPackage(id){
+return PACKAGES.find(x=>x.id===String(id||"").toLowerCase());
+}
+
+function setMessage(v){
+const e=root.querySelector("#mta-wait-message");
+if(e)e.textContent=v||"";
+}
+
+function setButton(t,d){
+const b=root.querySelector("#mta-paid-btn");
+if(b){
+b.textContent=t;
+b.disabled=!!d;
+}
+}
+
+function getPaymentMethodLabel(method){
+if(method==="dynamic_paga")return "Dynamic Paga";
+if(method==="checkout")return "Movantra Checkout";
+if(method==="dynamicPaga")return "Dynamic Paga";
+if(method==="movantraCheckout")return "Movantra Checkout";
+return "Payment Provider";
+}
+
+function getPaymentMethodFromSettings(settings){
+const methods=settings&&settings.paymentMethods||{};
+
+const enabled=[
+"dynamicPaga",
+"virtualPaga",
+"dynamicPalmpay",
+"movantraCheckout"
+].filter(key=>methods[key]===true);
+
+return enabled.length===1?enabled[0]:null;
+}
 
 function stopPolling(){
 if(pollTimer){
@@ -79,7 +129,7 @@ pollTimer=null;
 }
 }
 
-/* LOAD ACTIVATION FEES */
+/* LOAD ADMIN SETTINGS AND ACTIVATION FEES */
 
 async function loadActivationFees(){
 try{
@@ -91,22 +141,33 @@ cache:"no-store"
 
 const data=await r.json().catch(()=>({}));
 
-if(!r.ok||!data.success)throw new Error(data.message||"Unable to load activation fees.");
+if(!r.ok||!data.success){
+throw new Error(data.message||"Unable to load activation settings.");
+}
 
-const fees=data.settings&&data.settings.activationFees;
-if(!fees||typeof fees!=="object")throw new Error("Activation fee settings are missing.");
+const settings=data.settings||{};
+const fees=settings.activationFees;
+
+activePaymentMethod=getPaymentMethodFromSettings(settings);
+
+if(!fees||typeof fees!=="object"){
+throw new Error("Activation fee settings are missing.");
+}
 
 let updated=0;
 
 PACKAGES.forEach(x=>{
 const n=Number(fees[x.id]);
+
 if(Number.isFinite(n)&&n>0){
 x.price=n;
 updated++;
 }
 });
 
-if(!updated)throw new Error("No valid activation fees were returned.");
+if(!updated){
+throw new Error("No valid activation fees were returned.");
+}
 
 feesLoaded=true;
 renderPackages();
@@ -118,7 +179,8 @@ selectedPackage=getPackage(selectedPackage.id);
 return true;
 
 }catch(e){
-console.error("Merrytask activation fee loading error:",e);
+console.error("Merrytask activation settings error:",e);
+feesLoaded=false;
 return false;
 }
 }
@@ -181,7 +243,10 @@ if(!item)return;
 
 selectedPackage=item;
 
-const s=getActivation(),p=s.payment||{},amount=Number(s.amount||p.amount||item.price);
+const s=getActivation(),
+p=s.payment||{},
+amount=Number(s.amount||p.amount||item.price),
+method=p.payment_method||s.paymentMethod||activePaymentMethod;
 
 packageStage.hidden=true;
 paymentStage.hidden=false;
@@ -191,8 +256,11 @@ root.querySelector("#mta-selected-amount").textContent=money(amount);
 root.querySelector("#mta-transfer-amount").textContent=money(amount);
 root.querySelector("#mta-account-number").textContent=p.account_number||"Generating...";
 root.querySelector("#mta-account-name").textContent=p.account_name||"Please wait...";
-root.querySelector("#mta-bank-name").textContent=p.bank_name||"Movantra";
-root.querySelector("#mta-payment-status").textContent=pending?"AWAITING VERIFICATION":"AWAITING PAYMENT";
+root.querySelector("#mta-bank-name").textContent=
+p.bank_name||getPaymentMethodLabel(method);
+
+root.querySelector("#mta-payment-status").textContent=
+pending?"AWAITING VERIFICATION":"AWAITING PAYMENT";
 
 setButton("I HAVE MADE PAYMENT",creatingPayment||!p.paymentId);
 
@@ -390,14 +458,6 @@ if(token){
 const restored=await restoreActivationFromBackend();
 if(restored)return;
 
-/*
-If the backend activation endpoint did not return user data,
-check the authenticated account returned by /api/login.
-
-Form Part B saves that backend account before opening the dashboard.
-This restores activation on a browser without a local activation record.
-*/
-
 const account=getAccount();
 const accountStatus=String(account.status||"").toLowerCase().trim();
 
@@ -476,14 +536,28 @@ await loadActivationFees();
 item=getPackage(item.id);
 
 if(!feesLoaded||!item){
-setMessage("Unable to load the latest activation fees. Please try again.");
+setMessage("Unable to load the latest activation settings. Please try again.");
 return;
 }
 }
 
+if(!activePaymentMethod){
+setMessage("No payment method is currently enabled. Please contact support.");
+return;
+}
+
+if(!["dynamicPaga","movantraCheckout"].includes(activePaymentMethod)){
+setMessage("The selected payment method is not available yet. Please contact support.");
+return;
+}
+
 const reg=getRegistration();
 
-if(!reg.registrationId||!reg.registrationToken||reg.email!==getEmail()){
+if(
+!reg.registrationId||
+!reg.registrationToken||
+String(reg.email||"").trim().toLowerCase()!==getEmail()
+){
 setMessage("Your registration session is missing. Please register again.");
 return;
 }
@@ -498,7 +572,9 @@ root.querySelector("#mta-selected-amount").textContent=money(item.price);
 root.querySelector("#mta-transfer-amount").textContent=money(item.price);
 root.querySelector("#mta-account-number").textContent="Generating...";
 root.querySelector("#mta-account-name").textContent="Please wait...";
-root.querySelector("#mta-bank-name").textContent="Movantra";
+root.querySelector("#mta-bank-name").textContent=
+getPaymentMethodLabel(activePaymentMethod);
+
 root.querySelector("#mta-payment-status").textContent="GENERATING PAYMENT";
 
 setButton("PLEASE WAIT...",true);
@@ -535,6 +611,7 @@ s.packageId=item.id;
 s.packageName=item.name;
 s.amount=amount;
 s.status="pending";
+s.paymentMethod=data.payment_method||activePaymentMethod;
 
 s.payment={
 paymentId:data.paymentId,
@@ -544,7 +621,8 @@ amount,
 account_number:data.account_number,
 account_name:data.account_name,
 bank_name:data.bank_name,
-expires_at:data.expires_at
+expires_at:data.expires_at,
+payment_method:data.payment_method||activePaymentMethod
 };
 
 if(!saveActivation(s)){
@@ -595,6 +673,7 @@ delete s.packageName;
 delete s.amount;
 delete s.status;
 delete s.payment;
+delete s.paymentMethod;
 
 saveActivation(s);
 localStorage.removeItem(ACTIVE_PACKAGE_KEY);
@@ -727,7 +806,7 @@ return;
 
 verifying=true;
 setButton("VERIFYING PAYMENT...",true);
-setMessage("Checking your payment with Movantra. Please wait...");
+setMessage("Checking your payment. Please wait...");
 
 try{
 const r=await fetch(API+"/api/payment-status",{
@@ -765,7 +844,8 @@ saveActivation(s);
 pending=false;
 verifying=false;
 
-root.querySelector("#mta-payment-status").textContent=data.paymentStatus.toUpperCase();
+root.querySelector("#mta-payment-status").textContent=
+data.paymentStatus.toUpperCase();
 
 setButton("PAYMENT REQUEST ENDED",true);
 setMessage(data.message||"This payment request is no longer active.");
@@ -840,14 +920,15 @@ isLocked:()=>!!getEmail()&&getActivation().activated!==true,
 getStatus:getActivation,
 getPackages:()=>PACKAGES,
 applyVerifiedActivation:applyApprovedPayment,
-restoreFromBackend:restoreActivationFromBackend
+restoreFromBackend:restoreActivationFromBackend,
+getPaymentMethod:()=>activePaymentMethod
 };
 
 /* INITIALIZE */
 
 syncTheme();
 renderPackages();
-refreshGate();
+
 loadActivationFees().then(refreshGate);
 
 })();
