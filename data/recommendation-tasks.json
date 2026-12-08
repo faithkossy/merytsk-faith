@@ -1,96 +1,16 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-07T23:29:14.352Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T23:29:14.029Z",
   "source": "dummyjson",
   "tasks": [
     {
-      "id": "2026-12-08-product-24-69",
+      "id": "2026-12-09-product-9-71",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Fish Steak",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Plate",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-08-product-93-118",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Brown Leather Belt Watch",
-        "image": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Attitude Super Leaves Hand Soap",
-        "image": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-08-product-52-123",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Carbon Steel Wok",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "iPhone 13 Pro",
-        "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-08-product-149-176",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Iron Golf",
-        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Women Handbag Black",
-        "image": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-08-product-85-74",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Man Plaid Shirt",
-        "image": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Spoon",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-08-product-116-71",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Scooter Motorcycle",
-        "image": "https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/thumbnail.webp",
+        "name": "Dolce Shine Eau de",
+        "image": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
@@ -100,34 +20,114 @@
       }
     },
     {
-      "id": "2026-12-08-product-113-91",
+      "id": "2026-12-09-product-142-111",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Generic Motorcycle",
-        "image": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/thumbnail.webp",
+        "name": "Cricket Ball",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Sports Sneakers Off White & Red",
-        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+        "name": "Selfie Stick Monopod",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-08-product-23-15",
+      "id": "2026-12-09-product-154-98",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Eggs",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/eggs/thumbnail.webp",
+        "name": "Black Sun Glasses",
+        "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Wooden Bathroom Sink With Mirror",
-        "image": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/thumbnail.webp",
+        "name": "Rolex Submariner Watch",
+        "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-09-product-35-157",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Potatoes",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/potatoes/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Party Glasses",
+        "image": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-09-product-94-29",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Longines Master Collection",
+        "image": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Juice",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/juice/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-09-product-17-189",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Beef Steak",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Red Shoes",
+        "image": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-09-product-107-109",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Beats Flex Wireless Earphones",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Monopod",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-09-product-101-31",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Apple AirPods Max Silver",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Lemon",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/lemon/thumbnail.webp",
         "emoji": "📦"
       }
     }
