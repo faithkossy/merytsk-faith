@@ -19,6 +19,26 @@
       "referredBy": "",
       "createdAt": "2026-12-08T18:35:50.012Z",
       "activatedAt": "2026-12-08T19:01:54.357Z"
+    },
+    {
+      "id": "mt_user_1796757982316_33cf0b6c72e6",
+      "firstName": "Madam",
+      "lastName": "Annsnn",
+      "fullName": "Madam Annsnn",
+      "name": "Madam Annsnn",
+      "email": "oakaj@gmail.com",
+      "phone": "+23408124544848",
+      "username": "Kasjsjsjsj",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e07d83982df688965e6b2504282ef877$bc76a63ce7be120538e6ecf58bbd328a07911513eed8d71f4a0e0fa2ec51460f8a0caf0679c61afe7a95efe10f1e91740c84a5044d8b687de3e3edea6feca700",
+      "packageId": "trial",
+      "activationAmount": 100,
+      "status": "active",
+      "paymentId": "mt_1796757940626_22d768e6f7ace01f",
+      "referredBy": "",
+      "createdAt": "2026-12-08T19:25:35.744Z",
+      "activatedAt": "2026-12-08T19:26:22.316Z"
     }
   ]
 }
