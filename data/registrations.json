@@ -19,6 +19,23 @@
       "selectedPackage": "creator",
       "paymentId": "mt_1796709825003_0788c21aabed87d6",
       "updatedAt": "2026-12-08T06:03:45.826Z"
+    },
+    {
+      "id": "78713133-0172-47a7-ab36-e5ebee41d5f1",
+      "firstName": "Faithy",
+      "lastName": "Kossy",
+      "fullName": "Faithy Kossy",
+      "email": "faithkossy96@gmail.com",
+      "phone": "+23408104114545",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "faithy333",
+      "referredBy": "",
+      "passwordHash": "scrypt$8011210b12e2d614f3ec10745e9bb882$77e163fb67dd0a0d8d743024ce8785cc07b2a60a761670d4e8a17045e7c56085870fb0f8ea32475d3c91786f76f3aaa8022c75c18aba08b0a6070fa07d5aa988",
+      "registrationTokenHash": "cd0514bfe9503391d47dca6d795812a5440c5748c9390d7c50cb4c803c990b16",
+      "status": "pending",
+      "createdAt": "2026-12-08T07:15:52.904Z",
+      "expiresAt": 1796800552904
     }
   ]
 }
