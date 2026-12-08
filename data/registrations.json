@@ -165,6 +165,23 @@
       "paymentId": "mt_1796759910663_39cd78eb5e6c6b64",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-08T19:58:31.992Z"
+    },
+    {
+      "id": "503b38b6-0246-4a2e-ac26-0b90e273ce8e",
+      "firstName": "Kakssnn",
+      "lastName": "Snsnsn",
+      "fullName": "Kakssnn Snsnsn",
+      "email": "oksis@gmail.com",
+      "phone": "+23408124454548",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mwkwkwkwwn",
+      "referredBy": "",
+      "passwordHash": "scrypt$0992746b5b7fc05b074c7ba11a16bcd6$336e01ab6540d8fa90b48a169488a4d617681639ff9d0f07d2b1d1c52bc28eaa9d65644829cd63d275e2226e1e29bffa32b56210b77dac1d9a955ef12dc13ad7",
+      "registrationTokenHash": "f6f5a85be7bf06c18d2b662793d195a3e394f8b4f8a2a2c1de6a626bb1a4f9e8",
+      "status": "pending",
+      "createdAt": "2026-12-08T20:01:06.569Z",
+      "expiresAt": 1796846466569
     }
   ]
 }
