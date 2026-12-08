@@ -1,6 +1,6 @@
 {
   "paymentMethods": {
-    "dynamicPaga": false,
+    "dynamicPaga": true,
     "virtualPaga": false,
     "dynamicPalmpay": false,
     "movantraCheckout": false
