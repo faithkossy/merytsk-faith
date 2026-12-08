@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": "mt_user_1796756514357_40755883a3d2",
+      "firstName": "Kajsn",
+      "lastName": "Smsnsn",
+      "fullName": "Kajsn Smsnsn",
+      "name": "Kajsn Smsnsn",
+      "email": "msnsnsn@gmail.com",
+      "phone": "+23408121649497",
+      "username": "Skkaekej",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7993cdeb321805f2772ace4868c391d5$79c750713664224e9859b239f50bc514f8786b9dc2e03f9d8dae05600376f5fca4237eb0325b9e80e96ca7e8d13883e2de2aca3527e452757e3de646ecd96f5a",
+      "packageId": "trial",
+      "activationAmount": 100,
+      "status": "active",
+      "paymentId": "mt_1796756443840_f775cf228339bae0",
+      "referredBy": "",
+      "createdAt": "2026-12-08T18:35:50.012Z",
+      "activatedAt": "2026-12-08T19:01:54.357Z"
+    }
+  ]
+}
