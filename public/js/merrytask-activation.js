@@ -572,8 +572,7 @@ root.querySelector("#mta-selected-amount").textContent=money(item.price);
 root.querySelector("#mta-transfer-amount").textContent=money(item.price);
 root.querySelector("#mta-account-number").textContent="Generating...";
 root.querySelector("#mta-account-name").textContent="Please wait...";
-root.querySelector("#mta-bank-name").textContent=
-getPaymentMethodLabel(activePaymentMethod);
+root.querySelector("#mta-bank-name").textContent="Processing...";
 
 root.querySelector("#mta-payment-status").textContent="GENERATING PAYMENT";
 
