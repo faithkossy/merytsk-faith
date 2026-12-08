@@ -36,6 +36,23 @@
       "status": "pending",
       "createdAt": "2026-12-08T07:15:52.904Z",
       "expiresAt": 1796800552904
+    },
+    {
+      "id": "3af83d2e-e3fe-491e-bc72-e22f34790000",
+      "firstName": "Kswjej jssnb",
+      "lastName": "Msnssnn",
+      "fullName": "Kswjej jssnb Msnssnn",
+      "email": "osks@gmail.com",
+      "phone": "+23408121518191",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kakwkwnwwn",
+      "referredBy": "",
+      "passwordHash": "scrypt$176664cbbec7d9e3429637b5c7df2057$39ec6136170465439c9eb40b89581b21921c11533893f39605352ef27a2c09f71987c0944e7254334dcdbd3dafc7eb20c00a0a80791af4f51dc24622c0bcee40",
+      "registrationTokenHash": "8ae0ab5fbd904d7598c1a3547160fb5d5689aec301224192b4703e0e7e3ad24d",
+      "status": "pending",
+      "createdAt": "2026-12-08T17:13:11.527Z",
+      "expiresAt": 1796836391527
     }
   ]
 }
