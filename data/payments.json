@@ -79,12 +79,13 @@
       "accountNumber": "1787442450",
       "accountName": "VMEDIA",
       "bankName": "Paga",
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "4fd817418a564b14a271ad03fafb6bcf030eea106b0c6f6845944271333b286a",
       "activation": true,
       "createdAt": "2026-12-08T06:03:45.826Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-08T06:33:45.000Z"
+      "activationExpiresAt": "2026-12-08T06:33:45.000Z",
+      "supersededAt": "2026-12-08T17:44:34.572Z"
     },
     {
       "id": "mt_1796749995782_e3f4a4ad177c6d01",
@@ -270,6 +271,36 @@
       "createdAt": "2026-12-08T17:33:27.293Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-08T18:03:27.000Z"
+    },
+    {
+      "id": "mt_1796751873427_fa16ec8eb12c6d34",
+      "registrationId": "2052be99-ee7c-4e42-a2c4-4acd8c3160eb",
+      "reference": "mt_1796751873427_52b78ff441",
+      "customerName": "Akanji Jajsjsb",
+      "firstName": "Akanji",
+      "lastName": "Jajsjsb",
+      "email": "iajsj@gmail.com",
+      "phone": "+23408164648484",
+      "username": "Kakajsnsn",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2e46af1a7eb950df3a57b103cedc0451$d7d1e7d5c66013263d2062cd12e075a1401c5fe59976c34c62eddc98db091aef42559f6a6f67d0cf2c17c5d9b0a46288c0d8727790727801359f91451b11b174",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3680200980",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "fa99250d1d8bf7b0e37ae44986b6cb8e4d87f212012d5063cda713f05706509b",
+      "activation": true,
+      "createdAt": "2026-12-08T17:44:34.572Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-08T18:14:34.000Z"
     }
   ]
 }
