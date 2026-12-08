@@ -1,0 +1,25 @@
+{
+  "paymentMethods": {
+    "dynamicPaga": false,
+    "virtualPaga": false,
+    "dynamicPalmpay": false,
+    "movantraCheckout": false
+  },
+  "accountDetails": {},
+  "activationFees": {
+    "trial": 3500,
+    "novice": 5500,
+    "director": 10500,
+    "master": 15500,
+    "creator": 20500
+  },
+  "telegramUrl": "",
+  "raffle": {
+    "min": 800,
+    "max": 4800,
+    "winningAmount": 800
+  },
+  "referralPayouts": {},
+  "loanSettings": {},
+  "withdrawalEnabled": true
+}
