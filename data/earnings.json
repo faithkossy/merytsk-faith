@@ -1,0 +1,18 @@
+{
+  "users": {
+    "mt_user_1796808961353_c565d4974b72": {
+      "transactions": [
+        {
+          "id": "earn_upload_1796810085956_o7rqre3bw4",
+          "reference": "upload_2026-12-09_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-09T09:54:47.305Z"
+        }
+      ],
+      "total": 1090,
+      "updatedAt": "2026-12-09T09:54:47.305Z"
+    }
+  }
+}
