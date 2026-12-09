@@ -203,6 +203,23 @@
       "paymentId": "mt_1796766482647_69e365422e5a76a8",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-08T21:48:03.724Z"
+    },
+    {
+      "id": "e3ac0d2e-5877-4038-b2ca-78e5a3a725f1",
+      "firstName": "Cynthia",
+      "lastName": "Juliet",
+      "fullName": "Cynthia Juliet",
+      "email": "cynthia234@gmail.com",
+      "phone": "+23408091452554",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Cynthia234",
+      "referredBy": "",
+      "passwordHash": "scrypt$76c2ab5b8604047aee8c37cf8deb1ac9$9da4d5c51264987b373d0fd265f55eb35f82c1b213d8ca08439bd0601b6895432907001f72a97638c6daee2ea1a24cdb97315517d5c42eb217bea1394677675f",
+      "registrationTokenHash": "fc34ebf22d49d08230c0857efb37331f1cb3320040d1218172d6176557f9b017",
+      "status": "pending",
+      "createdAt": "2026-12-09T08:41:34.779Z",
+      "expiresAt": 1796892094779
     }
   ]
 }
