@@ -225,6 +225,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-09T08:41:58.382Z",
       "activatedAt": "2026-12-09T08:43:13.488Z"
+    },
+    {
+      "id": "9c6df8a9-a4eb-4272-8826-1cc1e3542720",
+      "firstName": "Jeniffer",
+      "lastName": "Morgan",
+      "fullName": "Jeniffer Morgan",
+      "email": "jenniffer@gmail.com",
+      "phone": "+23408056565257",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Jeniffer12",
+      "referredBy": "",
+      "passwordHash": "scrypt$ddb608e13656e81d76a586956435574b$3ccd5bb571aa712ac2162e10f911cd854c066ee6fbbca783d97937751856dc3003ce444217305b23974313c0797f0cb4345e86792eac0727a61f9f4e845cceb7",
+      "registrationTokenHash": "dbe017ae849fe52788fd933a363247091091ba6252d601381834273074936d6e",
+      "status": "pending",
+      "createdAt": "2026-12-09T09:34:40.889Z",
+      "expiresAt": 1796895280889
     }
   ]
 }
