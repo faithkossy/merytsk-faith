@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,126 +5,903 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Merrytask Admin Dashboard</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
 <style>
 :root{
-  --bg:#fff;--card:#fff1cc;--raffle:#eeedfc;--text:#11113f;
-  --heading:#101116;--muted:#596071;--border:#e0e3e9;
-  --yellow:#ffbf35;--orange:#ffa044;--dark:#20202c;
-  --purple:#4845b8;--footer:#fff;--shadow:0 5px 22px rgba(20,20,50,.06);
+  --bg:#FFFFFF;
+  --card:#FFFFFF;
+  --soft:#FFF1CC;
+  --raffle:#EEEDFC;
+  --text:#11113F;
+  --heading:#101116;
+  --muted:#596071;
+  --border:#E0E3E9;
+  --yellow:#FFBF35;
+  --orange:#FFA044;
+  --dark:#20202C;
+  --purple:#4845B8;
+  --footer:#FFFFFF;
+  --shadow:0 3px 15px rgba(17,17,63,.045);
+  --shadow-strong:0 8px 28px rgba(17,17,63,.09);
 }
+
 body.dark{
-  --bg:#101018;--card:#292438;--raffle:#24233e;--text:#f4f0ff;
-  --heading:#fff;--muted:#b8b8c9;--border:#393947;
-  --yellow:#ffc13d;--orange:#ffa044;--dark:#080811;
-  --purple:#7774e8;--footer:#15151f;--shadow:0 5px 22px rgba(0,0,0,.2);
+  --bg:#101018;
+  --card:#191923;
+  --soft:#292438;
+  --raffle:#24233E;
+  --text:#F4F0FF;
+  --heading:#FFFFFF;
+  --muted:#B8B8C9;
+  --border:#393947;
+  --yellow:#FFC13D;
+  --orange:#FFA044;
+  --dark:#080811;
+  --purple:#7774E8;
+  --footer:#15151F;
+  --shadow:0 3px 15px rgba(0,0,0,.16);
+  --shadow-strong:0 8px 28px rgba(0,0,0,.24);
 }
+
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,sans-serif;transition:.2s}
-button,input,select{font:inherit}
+
+html{
+  min-height:100%;
+  background:var(--bg);
+}
+
+body{
+  margin:0;
+  min-height:100vh;
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:13px;
+  letter-spacing:-.25px;
+  transition:background .2s ease,color .2s ease;
+  -webkit-font-smoothing:antialiased;
+}
+
+button,input,select{
+  font:inherit;
+}
+
 button{cursor:pointer}
-#ma-root{max-width:900px;margin:auto;min-height:100vh;padding-bottom:85px}
-.ma-header{height:70px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg);z-index:10}
-.ma-menu,.ma-theme{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:13px;padding:11px 14px;font-weight:700}
-.ma-heading{font-size:17px;font-weight:800;color:var(--heading)}
-.ma-theme{font-size:18px;padding:8px 12px}
-.ma-content{padding:20px 17px}
-.ma-page{display:none;animation:appear .2s ease}
-.ma-page.active{display:block}
-@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
-.ma-search-wrap{margin-bottom:19px}
-.ma-search{width:100%;padding:15px 16px;border:1px solid var(--border);border-radius:14px;background:var(--bg);color:var(--text);outline:none}
-.ma-search:focus,input:focus,select:focus{border-color:var(--purple)}
-.ma-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:23px}
-.ma-stat,.ma-card{background:var(--card);border:1px solid var(--border);border-radius:17px;padding:17px;box-shadow:var(--shadow)}
-.ma-stat small{display:block;color:var(--muted);font-size:11px;font-weight:600;margin-bottom:10px}
-.ma-stat strong{font-size:25px;color:var(--heading);font-weight:800}
-.ma-section-title{font-size:15px;font-weight:800;margin:22px 0 12px;color:var(--heading)}
-.ma-payment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
-.ma-payment{background:var(--bg);border:1px solid var(--border);border-radius:15px;padding:14px}
-.ma-payment strong{font-size:13px;display:block;margin-bottom:6px}
-.ma-payment small{display:block;color:var(--muted);font-size:11px;line-height:1.5;min-height:32px}
-.ma-switch{border:0;border-radius:30px;padding:7px 13px;background:#d5d5dc;color:#333;font-size:11px;font-weight:800;margin-top:12px}
-.ma-switch.on{background:var(--yellow);color:#20202c}
-.ma-card{margin-bottom:13px;background:var(--bg)}
-.ma-card h3{font-size:14px;margin:0 0 14px;color:var(--heading)}
-.ma-field{margin:12px 0}
-.ma-field label{display:block;font-size:12px;font-weight:700;margin-bottom:7px}
-.ma-field input,.ma-field select{width:100%;padding:13px;border:1px solid var(--border);border-radius:11px;background:var(--bg);color:var(--text);outline:none}
-.ma-save{width:100%;padding:14px;border:0;border-radius:12px;background:var(--yellow);color:#20202c;font-weight:800;margin-top:10px}
-.ma-list-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 2px;border-bottom:1px solid var(--border)}
-.ma-list-item:last-child{border-bottom:0}
-.ma-person{min-width:0}
-.ma-person strong{display:block;font-size:13px;color:var(--heading);overflow-wrap:anywhere}
-.ma-person small{display:block;color:var(--muted);font-size:11px;margin-top:5px;overflow-wrap:anywhere}
-.ma-count{background:var(--raffle);color:var(--purple);padding:7px 10px;border-radius:10px;font-size:11px;font-weight:800;white-space:nowrap}
-.ma-empty{text-align:center;color:var(--muted);padding:30px 10px;font-size:13px}
-.ma-drawer-overlay{position:fixed;inset:0;background:#0008;z-index:20;opacity:0;visibility:hidden;transition:.25s}
-.ma-drawer-overlay.open{opacity:1;visibility:visible}
-.ma-drawer{position:fixed;z-index:21;left:0;top:0;bottom:0;width:min(310px,85vw);background:var(--bg);padding:20px 15px;transform:translateX(-105%);transition:.25s;overflow:auto}
-.ma-drawer.open{transform:translateX(0)}
-.ma-drawer-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
-.ma-drawer-top strong{font-size:17px}
-.ma-close{border:0;background:var(--card);color:var(--text);border-radius:10px;padding:9px 12px}
-.ma-nav{display:flex;flex-direction:column;gap:7px}
-.ma-nav button{width:100%;text-align:left;border:0;background:transparent;color:var(--text);padding:14px;border-radius:11px;font-weight:650;font-size:13px}
-.ma-nav button.active,.ma-nav button:hover{background:var(--card)}
-.ma-contact{margin-top:30px;width:100%;padding:14px;border:0;border-radius:12px;background:var(--dark);color:white;font-weight:700}
-.ma-footer{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(900px,100%);display:grid;grid-template-columns:repeat(4,1fr);background:var(--footer);border-top:1px solid var(--border);padding:10px 5px calc(10px + env(safe-area-inset-bottom));z-index:9}
-.ma-footer button{border:0;background:transparent;color:var(--muted);font-size:10px;font-weight:700;padding:7px 2px}
-.ma-footer button.active{color:var(--purple)}
-.ma-footer span{display:block;font-size:19px;margin-bottom:4px}
-.ma-toast{position:fixed;z-index:50;bottom:85px;left:50%;transform:translate(-50%,15px);background:var(--dark);color:white;padding:12px 17px;border-radius:12px;font-size:12px;opacity:0;pointer-events:none;transition:.2s;max-width:90%;text-align:center}
-.ma-toast.show{opacity:1;transform:translate(-50%,0)}
-.ma-subtitle{font-size:12px;color:var(--muted);margin:-5px 0 15px}
-.ma-range{width:100%;accent-color:var(--purple)}
-.ma-raffle-value{font-size:24px;font-weight:800;color:var(--purple);margin:10px 0}
-@media(min-width:650px){.ma-content{padding:25px}.ma-stats{grid-template-columns:repeat(4,minmax(0,1fr))}.ma-payment-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible{
+  outline:3px solid rgba(255,185,0,.25);
+  outline-offset:2px;
+}
+
+svg{
+  display:block;
+  flex-shrink:0;
+}
+
+#ma-root{
+  width:100%;
+  max-width:900px;
+  min-height:100vh;
+  margin:0 auto;
+  padding-bottom:calc(88px + env(safe-area-inset-bottom));
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* HEADER */
+
+.ma-header{
+  width:100%;
+  height:68px;
+  padding:0 17px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  border-bottom:1px solid var(--border);
+  position:sticky;
+  top:0;
+  background:var(--bg);
+  z-index:10;
+}
+
+.ma-menu,
+.ma-theme{
+  min-height:39px;
+  border:1px solid var(--border);
+  background:var(--card);
+  color:var(--heading);
+  border-radius:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  padding:9px 12px;
+  font-size:12px;
+  font-weight:800;
+  box-shadow:var(--shadow);
+  transition:background .18s ease,transform .15s ease;
+}
+
+.ma-menu svg{
+  width:19px;
+  height:19px;
+  fill:currentColor;
+}
+
+.ma-menu:active,
+.ma-theme:active{
+  transform:scale(.97);
+}
+
+.ma-heading{
+  flex:1;
+  text-align:center;
+  font-size:16px;
+  font-weight:900;
+  letter-spacing:-.7px;
+  color:var(--heading);
+}
+
+.ma-theme{
+  width:39px;
+  height:39px;
+  min-width:39px;
+  padding:0;
+  font-size:20px;
+}
+
+/* MAIN CONTENT */
+
+.ma-content{
+  padding:21px 16px 30px;
+}
+
+.ma-page{
+  display:none;
+  animation:appear .2s ease;
+}
+
+.ma-page.active{
+  display:block;
+}
+
+@keyframes appear{
+  from{opacity:0;transform:translateY(5px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* SEARCH */
+
+.ma-search-wrap{
+  margin-bottom:20px;
+}
+
+.ma-search{
+  display:block;
+  width:100%;
+  min-height:50px;
+  padding:13px 16px;
+  border:1px solid var(--border);
+  border-radius:13px;
+  background:var(--card);
+  color:var(--heading);
+  outline:none;
+  font-size:13px;
+  font-weight:500;
+  box-shadow:var(--shadow);
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+
+.ma-search::placeholder,
+.ma-field input::placeholder{
+  color:var(--muted);
+  opacity:.8;
+}
+
+.ma-search:focus,
+.ma-field input:focus,
+.ma-field select:focus{
+  border-color:var(--yellow);
+  box-shadow:0 0 0 3px rgba(255,185,0,.13);
+}
+
+/* STATISTICS */
+
+.ma-stats{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:11px;
+  margin-bottom:26px;
+}
+
+.ma-stat{
+  min-width:0;
+  min-height:112px;
+  padding:17px 15px;
+  background:var(--soft);
+  border:1px solid rgba(224,227,233,.65);
+  border-radius:17px;
+  box-shadow:var(--shadow);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.ma-stat small{
+  display:block;
+  color:var(--muted);
+  font-size:11px;
+  font-weight:700;
+  line-height:1.4;
+  margin-bottom:10px;
+}
+
+.ma-stat strong{
+  display:block;
+  color:var(--heading);
+  font-size:clamp(22px,6vw,27px);
+  line-height:1.1;
+  font-weight:900;
+  letter-spacing:-1px;
+  overflow-wrap:anywhere;
+}
+
+/* SECTION HEADINGS */
+
+.ma-section-title{
+  font-size:19px;
+  line-height:1.25;
+  font-weight:900;
+  letter-spacing:-.8px;
+  margin:23px 0 8px;
+  color:var(--heading);
+}
+
+.ma-subtitle{
+  font-size:12px;
+  line-height:1.55;
+  color:var(--muted);
+  margin:0 0 15px;
+}
+
+/* PAYMENT METHODS */
+
+.ma-payment-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+}
+
+.ma-payment{
+  min-width:0;
+  min-height:139px;
+  padding:15px 13px;
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  box-shadow:var(--shadow);
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.ma-payment strong{
+  display:block;
+  color:var(--heading);
+  font-size:13px;
+  font-weight:850;
+  line-height:1.4;
+  margin-bottom:7px;
+}
+
+.ma-payment small{
+  display:block;
+  flex:1;
+  color:var(--muted);
+  font-size:11px;
+  line-height:1.5;
+  min-height:32px;
+}
+
+.ma-switch{
+  min-width:66px;
+  min-height:32px;
+  border:0;
+  border-radius:30px;
+  padding:7px 13px;
+  background:#E7E7EC;
+  color:#555565;
+  font-size:11px;
+  font-weight:900;
+  margin-top:12px;
+  transition:background .2s ease,color .2s ease,transform .15s ease;
+}
+
+body.dark .ma-switch{
+  background:#393947;
+  color:#D5D5E2;
+}
+
+.ma-switch.on{
+  background:var(--yellow);
+  color:#20202C;
+}
+
+.ma-switch:active{
+  transform:scale(.96);
+}
+
+/* GENERAL CARDS */
+
+.ma-card{
+  width:100%;
+  margin-bottom:14px;
+  padding:17px;
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:18px;
+  box-shadow:var(--shadow);
+}
+
+.ma-card h3{
+  font-size:14px;
+  font-weight:850;
+  margin:0 0 15px;
+  color:var(--heading);
+}
+
+/* FORM FIELDS */
+
+.ma-field{
+  margin:14px 0;
+}
+
+.ma-field label{
+  display:block;
+  font-size:12px;
+  font-weight:800;
+  color:var(--heading);
+  margin-bottom:8px;
+}
+
+.ma-field input,
+.ma-field select{
+  display:block;
+  width:100%;
+  min-height:49px;
+  padding:12px 13px;
+  border:1px solid var(--border);
+  border-radius:12px;
+  background:var(--bg);
+  color:var(--heading);
+  outline:none;
+  font-size:13px;
+  font-weight:500;
+  transition:border-color .2s ease,box-shadow .2s ease;
+  -webkit-appearance:none;
+  appearance:none;
+}
+
+.ma-field select{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23596071' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;
+  background-position:right 13px center;
+  padding-right:38px;
+}
+
+body.dark .ma-field select{
+  background-color:var(--bg);
+}
+
+.ma-save{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  min-height:50px;
+  padding:13px 15px;
+  border:0;
+  border-radius:10px;
+  background:var(--yellow);
+  color:#20202C;
+  font-size:13px;
+  font-weight:900;
+  margin-top:13px;
+  box-shadow:0 3px 9px rgba(255,185,0,.15);
+  transition:transform .15s ease,opacity .15s ease;
+}
+
+.ma-save:active{
+  transform:scale(.985);
+}
+
+/* USER AND AFFILIATE LISTS */
+
+.ma-list-item{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  min-height:75px;
+  padding:14px 3px;
+  border-bottom:1px solid var(--border);
+}
+
+.ma-list-item:last-child{
+  border-bottom:0;
+}
+
+.ma-person{
+  min-width:0;
+  flex:1;
+}
+
+.ma-person strong{
+  display:block;
+  font-size:13px;
+  line-height:1.4;
+  font-weight:850;
+  color:var(--heading);
+  overflow-wrap:anywhere;
+}
+
+.ma-person small{
+  display:block;
+  color:var(--muted);
+  font-size:11px;
+  line-height:1.4;
+  margin-top:5px;
+  overflow-wrap:anywhere;
+}
+
+.ma-count{
+  flex:0 0 auto;
+  background:var(--raffle);
+  color:var(--purple);
+  padding:8px 11px;
+  border-radius:10px;
+  font-size:10px;
+  font-weight:900;
+  white-space:nowrap;
+}
+
+.ma-empty{
+  text-align:center;
+  color:var(--muted);
+  padding:34px 12px;
+  font-size:12px;
+  line-height:1.6;
+  background:var(--card);
+  border:1px dashed var(--border);
+  border-radius:15px;
+  margin-top:12px;
+}
+
+/* RAFFLE CONTROL */
+
+.ma-range{
+  width:100%;
+  accent-color:var(--purple);
+  cursor:pointer;
+  margin:12px 0;
+}
+
+.ma-raffle-value{
+  font-size:29px;
+  line-height:1.2;
+  font-weight:900;
+  letter-spacing:-1px;
+  color:var(--purple);
+  margin:13px 0;
+}
+
+/* DRAWER */
+
+.ma-drawer-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(8,8,17,.48);
+  z-index:20;
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .25s ease,visibility .25s ease;
+  backdrop-filter:blur(2px);
+  -webkit-backdrop-filter:blur(2px);
+}
+
+.ma-drawer-overlay.open{
+  opacity:1;
+  visibility:visible;
+}
+
+.ma-drawer{
+  position:fixed;
+  z-index:21;
+  left:0;
+  top:0;
+  bottom:0;
+  width:min(315px,86vw);
+  background:var(--bg);
+  color:var(--text);
+  padding:20px 15px calc(24px + env(safe-area-inset-bottom));
+  transform:translateX(-105%);
+  transition:transform .27s cubic-bezier(.2,.8,.2,1);
+  overflow:auto;
+  box-shadow:var(--shadow-strong);
+  border-right:1px solid var(--border);
+}
+
+.ma-drawer.open{
+  transform:translateX(0);
+}
+
+.ma-drawer-top{
+  min-height:48px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:23px;
+  padding:0 3px 14px;
+  border-bottom:1px solid var(--border);
+}
+
+.ma-drawer-top strong{
+  color:var(--heading);
+  font-size:17px;
+  font-weight:900;
+  letter-spacing:-.6px;
+}
+
+.ma-close{
+  width:36px;
+  height:36px;
+  border:1px solid var(--border);
+  background:var(--soft);
+  color:var(--text);
+  border-radius:11px;
+  display:grid;
+  place-items:center;
+  font-size:16px;
+  font-weight:800;
+}
+
+.ma-nav{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+.ma-nav button{
+  width:100%;
+  min-height:48px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-align:left;
+  border:1px solid transparent;
+  background:transparent;
+  color:var(--muted);
+  padding:11px 13px;
+  border-radius:12px;
+  font-weight:750;
+  font-size:12px;
+  transition:background .18s ease,color .18s ease;
+}
+
+.ma-nav button svg{
+  width:19px;
+  height:19px;
+  color:currentColor;
+  fill:currentColor;
+}
+
+.ma-nav button.active,
+.ma-nav button:hover{
+  background:var(--soft);
+  border-color:var(--border);
+  color:var(--text);
+}
+
+.ma-contact{
+  margin-top:27px;
+  width:100%;
+  min-height:49px;
+  padding:13px;
+  border:0;
+  border-radius:12px;
+  background:var(--dark);
+  color:#FFFFFF;
+  font-size:13px;
+  font-weight:850;
+  transition:transform .15s ease;
+}
+
+.ma-contact:active{
+  transform:scale(.98);
+}
+
+/* FOOTER NAVIGATION */
+
+.ma-footer{
+  position:fixed;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:min(900px,100%);
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  background:var(--footer);
+  border-top:1px solid var(--border);
+  padding:8px 6px calc(8px + env(safe-area-inset-bottom));
+  z-index:9;
+  box-shadow:0 -4px 15px rgba(17,17,63,.025);
+}
+
+.ma-footer button{
+  min-width:0;
+  min-height:54px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:4px;
+  border:0;
+  background:transparent;
+  color:var(--muted);
+  font-size:10px;
+  font-weight:750;
+  padding:5px 2px;
+  transition:color .18s ease;
+}
+
+.ma-footer button svg{
+  width:21px;
+  height:21px;
+  fill:currentColor;
+}
+
+.ma-footer button.active{
+  color:var(--purple);
+}
+
+.ma-footer button:active{
+  transform:scale(.96);
+}
+
+/* TOAST */
+
+.ma-toast{
+  position:fixed;
+  z-index:50;
+  bottom:calc(91px + env(safe-area-inset-bottom));
+  left:50%;
+  transform:translate(-50%,15px);
+  background:var(--dark);
+  color:#FFFFFF;
+  padding:13px 18px;
+  border-radius:13px;
+  font-size:12px;
+  line-height:1.45;
+  font-weight:650;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .2s ease,transform .2s ease;
+  width:max-content;
+  max-width:90%;
+  text-align:center;
+  box-shadow:var(--shadow-strong);
+}
+
+.ma-toast.show{
+  opacity:1;
+  transform:translate(-50%,0);
+}
+
+/* TABLET AND DESKTOP */
+
+@media(min-width:650px){
+  .ma-header{
+    height:73px;
+    padding:0 25px;
+  }
+
+  .ma-content{
+    padding:26px 24px 40px;
+  }
+
+  .ma-stats{
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:13px;
+  }
+
+  .ma-stat{
+    min-height:125px;
+    padding:19px;
+  }
+
+  .ma-stat strong{
+    font-size:29px;
+  }
+
+  .ma-payment-grid{
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:13px;
+  }
+
+  .ma-payment{
+    min-height:150px;
+    padding:16px;
+  }
+
+  .ma-card{
+    padding:22px;
+    border-radius:20px;
+  }
+
+  .ma-field input,
+  .ma-field select{
+    min-height:51px;
+  }
+
+  .ma-save{
+    min-height:52px;
+  }
+}
+
+/* SMALL PHONES */
+
+@media(max-width:360px){
+  .ma-header{
+    padding-left:13px;
+    padding-right:13px;
+  }
+
+  .ma-content{
+    padding-left:13px;
+    padding-right:13px;
+  }
+
+  .ma-menu{
+    padding:8px 10px;
+    gap:6px;
+  }
+
+  .ma-heading{
+    font-size:14px;
+  }
+
+  .ma-stats{
+    gap:8px;
+  }
+
+  .ma-stat{
+    padding:14px 12px;
+  }
+
+  .ma-payment-grid{
+    gap:8px;
+  }
+
+  .ma-payment{
+    padding:12px 10px;
+  }
+
+  .ma-card{
+    padding:14px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce){
+  *,
+  *::before,
+  *::after{
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+  }
+}
 </style>
+<!-- CSS_ADSBLOCK_START -->
+<link rel="stylesheet" href="https://adblockers.opera-mini.net/css_block/default-domainless.css" type="text/css" />
+<!-- CSS_ADSBLOCK_END -->
 </head>
+
 <body>
 <div id="ma-root">
+
   <header class="ma-header">
-    <button class="ma-menu" id="ma-menu-open">☰ Menu</button>
+    <button class="ma-menu" id="ma-menu-open" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="2.5" rx="1.2"/>
+        <rect x="3" y="10.75" width="18" height="2.5" rx="1.2"/>
+        <rect x="3" y="16.5" width="18" height="2.5" rx="1.2"/>
+      </svg>
+      Menu
+    </button>
     <div class="ma-heading">Admin Dashboard</div>
     <button class="ma-theme" id="ma-theme-toggle" aria-label="Toggle theme">☾</button>
   </header>
 
   <main class="ma-content">
+
     <section class="ma-page active" id="ma-page-home">
       <div class="ma-search-wrap" id="ma-search-wrap">
         <input class="ma-search" id="ma-search" placeholder="Search activated users by username or email">
       </div>
+
       <div class="ma-stats">
-        <div class="ma-stat"><small>Total Users</small><strong id="ma-total-users">—</strong></div>
-        <div class="ma-stat"><small>Activated Users</small><strong id="ma-activated-users">—</strong></div>
-        <div class="ma-stat"><small>Referral Activations</small><strong id="ma-referral-activations">—</strong></div>
-        <div class="ma-stat"><small>Reserved</small><strong>—</strong></div>
+        <div class="ma-stat">
+          <small>Total Users</small>
+          <strong id="ma-total-users">—</strong>
+        </div>
+        <div class="ma-stat">
+          <small>Activated Users</small>
+          <strong id="ma-activated-users">—</strong>
+        </div>
+        <div class="ma-stat">
+          <small>Referral Activations</small>
+          <strong id="ma-referral-activations">—</strong>
+        </div>
+        <div class="ma-stat">
+          <small>Reserved</small>
+          <strong>—</strong>
+        </div>
       </div>
+
       <div class="ma-section-title">Payment Methods</div>
       <p class="ma-subtitle">Only one payment method can be active at a time.</p>
+
       <div class="ma-payment-grid">
-        <div class="ma-payment"><strong>Dynamic Paga</strong><small>Dynamic Paga checkout</small><button class="ma-switch" data-payment="dynamicPaga">OFF</button></div>
-        <div class="ma-payment"><strong>Virtual Paga</strong><small>Paga virtual account payment</small><button class="ma-switch" data-payment="virtualPaga">OFF</button></div>
-        <div class="ma-payment"><strong>Dynamic Palmpay</strong><small>Dynamic Palmpay checkout</small><button class="ma-switch" data-payment="dynamicPalmpay">OFF</button></div>
-        <div class="ma-payment"><strong>Movantra Checkout</strong><small>Movantra hosted checkout</small><button class="ma-switch" data-payment="movantraCheckout">OFF</button></div>
+        <div class="ma-payment">
+          <strong>Dynamic Paga</strong>
+          <small>Dynamic Paga checkout</small>
+          <button class="ma-switch" data-payment="dynamicPaga">OFF</button>
+        </div>
+
+        <div class="ma-payment">
+          <strong>Virtual Paga</strong>
+          <small>Paga virtual account payment</small>
+          <button class="ma-switch" data-payment="virtualPaga">OFF</button>
+        </div>
+
+        <div class="ma-payment">
+          <strong>Dynamic Palmpay</strong>
+          <small>Dynamic Palmpay checkout</small>
+          <button class="ma-switch" data-payment="dynamicPalmpay">OFF</button>
+        </div>
+
+        <div class="ma-payment">
+          <strong>Movantra Checkout</strong>
+          <small>Movantra hosted checkout</small>
+          <button class="ma-switch" data-payment="movantraCheckout">OFF</button>
+        </div>
       </div>
     </section>
 
     <section class="ma-page" id="ma-page-users">
       <div class="ma-section-title">Activated Users</div>
-      <div id="ma-users-list"><div class="ma-empty">Loading users...</div></div>
+      <div id="ma-users-list">
+        <div class="ma-empty">Loading users...</div>
+      </div>
     </section>
 
     <section class="ma-page" id="ma-page-affiliates">
       <div class="ma-section-title">Active Affiliates</div>
-      <div id="ma-affiliates-list"><div class="ma-empty">Loading affiliates...</div></div>
+      <div id="ma-affiliates-list">
+        <div class="ma-empty">Loading affiliates...</div>
+      </div>
     </section>
 
     <section class="ma-page" id="ma-page-account">
       <div class="ma-section-title">Account Details Settings</div>
       <div class="ma-card">
-        <div class="ma-field"><label>Payment Method</label>
+        <div class="ma-field">
+          <label>Payment Method</label>
           <select id="ma-account-method">
             <option value="">Select payment method</option>
             <option value="bank">Bank Transfer</option>
@@ -133,9 +909,22 @@ button{cursor:pointer}
             <option value="palmpay">Palmpay</option>
           </select>
         </div>
-        <div class="ma-field"><label>Account Name</label><input id="ma-account-name" placeholder="Account name"></div>
-        <div class="ma-field"><label>Account Number</label><input id="ma-account-number" placeholder="Account number"></div>
-        <div class="ma-field"><label>Bank Name</label><input id="ma-bank-name" placeholder="Bank name"></div>
+
+        <div class="ma-field">
+          <label>Account Name</label>
+          <input id="ma-account-name" placeholder="Account name">
+        </div>
+
+        <div class="ma-field">
+          <label>Account Number</label>
+          <input id="ma-account-number" placeholder="Account number">
+        </div>
+
+        <div class="ma-field">
+          <label>Bank Name</label>
+          <input id="ma-bank-name" placeholder="Bank name">
+        </div>
+
         <button class="ma-save" id="ma-save-account">Save Account Details</button>
       </div>
     </section>
@@ -143,11 +932,31 @@ button{cursor:pointer}
     <section class="ma-page" id="ma-page-fees">
       <div class="ma-section-title">Activation Fee Settings</div>
       <div class="ma-card">
-        <div class="ma-field"><label>Trial Package (₦)</label><input type="number" id="ma-fee-trial" min="1"></div>
-        <div class="ma-field"><label>Novice Package (₦)</label><input type="number" id="ma-fee-novice" min="1"></div>
-        <div class="ma-field"><label>Director Package (₦)</label><input type="number" id="ma-fee-director" min="1"></div>
-        <div class="ma-field"><label>Master Package (₦)</label><input type="number" id="ma-fee-master" min="1"></div>
-        <div class="ma-field"><label>Creator Package (₦)</label><input type="number" id="ma-fee-creator" min="1"></div>
+        <div class="ma-field">
+          <label>Trial Package (₦)</label>
+          <input type="number" id="ma-fee-trial" min="1">
+        </div>
+
+        <div class="ma-field">
+          <label>Novice Package (₦)</label>
+          <input type="number" id="ma-fee-novice" min="1">
+        </div>
+
+        <div class="ma-field">
+          <label>Director Package (₦)</label>
+          <input type="number" id="ma-fee-director" min="1">
+        </div>
+
+        <div class="ma-field">
+          <label>Master Package (₦)</label>
+          <input type="number" id="ma-fee-master" min="1">
+        </div>
+
+        <div class="ma-field">
+          <label>Creator Package (₦)</label>
+          <input type="number" id="ma-fee-creator" min="1">
+        </div>
+
         <button class="ma-save" id="ma-save-fees">Save Activation Fees</button>
       </div>
     </section>
@@ -155,7 +964,10 @@ button{cursor:pointer}
     <section class="ma-page" id="ma-page-telegram">
       <div class="ma-section-title">Telegram URL</div>
       <div class="ma-card">
-        <div class="ma-field"><label>Telegram Link</label><input id="ma-telegram-url" type="url" placeholder="https://t.me/yourchannel"></div>
+        <div class="ma-field">
+          <label>Telegram Link</label>
+          <input id="ma-telegram-url" type="url" placeholder="https://t.me/yourchannel">
+        </div>
         <button class="ma-save" id="ma-save-telegram">Save Telegram URL</button>
       </div>
     </section>
@@ -173,39 +985,109 @@ button{cursor:pointer}
 
     <section class="ma-page" id="ma-page-payouts">
       <div class="ma-section-title">Referral Payouts Settings</div>
-      <div class="ma-card"><p class="ma-subtitle">Referral withdrawal requests and bank details will appear here when the payout request feature is connected.</p></div>
+      <div class="ma-card">
+        <p class="ma-subtitle">Referral withdrawal requests and bank details will appear here when the payout request feature is connected.</p>
+      </div>
     </section>
 
     <section class="ma-page" id="ma-page-loans">
       <div class="ma-section-title">Loan Settings</div>
-      <div class="ma-card"><p class="ma-subtitle">Loan requests and approval controls will appear here when the loan request feature is connected.</p></div>
+      <div class="ma-card">
+        <p class="ma-subtitle">Loan requests and approval controls will appear here when the loan request feature is connected.</p>
+      </div>
     </section>
+
   </main>
 
   <nav class="ma-footer">
-    <button class="active" data-page="home"><span>⌂</span>Home</button>
-    <button data-page="users"><span>♙</span>Users</button>
-    <button data-page="fees"><span>₦</span>Fee Settings</button>
-    <button data-page="affiliates"><span>♧</span>Affiliates</button>
+    <button class="active" data-page="home">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 10.8 12 3l9 7.8v9.1a1.1 1.1 0 0 1-1.1 1.1h-5.1v-6.4H9.2V21H4.1A1.1 1.1 0 0 1 3 19.9z"/>
+      </svg>
+      Home
+    </button>
+
+    <button data-page="users">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-4.4 0-8 2.3-8 5.2V21h16v-1.8c0-2.9-3.6-5.2-8-5.2Z"/>
+      </svg>
+      Users
+    </button>
+
+    <button data-page="fees">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 16.1v1.2h-2v-1.2c-1.6-.3-2.7-1.3-3-2.8l1.9-.5c.2.9.9 1.5 2.1 1.5 1.1 0 1.8-.5 1.8-1.3 0-.7-.5-1-2.2-1.5-2-.6-3.2-1.4-3.2-3.2 0-1.5 1-2.6 2.6-2.9V6.2h2v1.2c1.4.3 2.4 1.2 2.7 2.5l-1.9.5c-.2-.8-.8-1.2-1.8-1.2-1 0-1.6.5-1.6 1.2s.5 1 2.2 1.5c2 .6 3.2 1.4 3.2 3.2 0 1.6-1.1 2.7-2.8 3Z"/>
+      </svg>
+      Fee Settings
+    </button>
+
+    <button data-page="affiliates">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2 9.5 7.5 4 5l2.5 5.5L1 13l6 1.5L5 20l6-3.5L12 22l2-5.5 6 3.5-2-5.5 5-1.5-5.5-2.5L20 5l-5.5 2.5L12 2Z"/>
+      </svg>
+      Affiliates
+    </button>
   </nav>
 </div>
 
 <div class="ma-drawer-overlay" id="ma-overlay"></div>
+
 <aside class="ma-drawer" id="ma-drawer">
-  <div class="ma-drawer-top"><strong>Merrytask Admin</strong><button class="ma-close" id="ma-menu-close">✕</button></div>
+  <div class="ma-drawer-top">
+    <strong>Merrytask Admin</strong>
+    <button class="ma-close" id="ma-menu-close">✕</button>
+  </div>
+
   <nav class="ma-nav">
-    <button class="active" data-page="home">⌂ &nbsp; Dashboard Home</button>
-    <button data-page="users">♙ &nbsp; Users</button>
-    <button data-page="affiliates">♧ &nbsp; Active Affiliates</button>
-    <button data-page="account">▤ &nbsp; Account Details Settings</button>
-    <button data-page="fees">₦ &nbsp; Activation Fee Settings</button>
-    <button data-page="telegram">➤ &nbsp; Telegram URL</button>
-    <button data-page="raffle">✦ &nbsp; Raffle Draw Controller</button>
-    <button data-page="payouts">⇧ &nbsp; Referral Payouts Settings</button>
-    <button data-page="loans">▣ &nbsp; Loan Settings</button>
+    <button class="active" data-page="home">
+      <svg viewBox="0 0 24 24"><path d="M3 10.8 12 3l9 7.8v9.1a1.1 1.1 0 0 1-1.1 1.1h-5.1v-6.4H9.2V21H4.1A1.1 1.1 0 0 1 3 19.9z"/></svg>
+      Dashboard Home
+    </button>
+
+    <button data-page="users">
+      <svg viewBox="0 0 24 24"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-4.4 0-8 2.3-8 5.2V21h16v-1.8c0-2.9-3.6-5.2-8-5.2Z"/></svg>
+      Users
+    </button>
+
+    <button data-page="affiliates">
+      <svg viewBox="0 0 24 24"><path d="M12 2 9.5 7.5 4 5l2.5 5.5L1 13l6 1.5L5 20l6-3.5L12 22l2-5.5 6 3.5-2-5.5 5-1.5-5.5-2.5L20 5l-5.5 2.5L12 2Z"/></svg>
+      Active Affiliates
+    </button>
+
+    <button data-page="account">
+      <svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm2 4v2h12V7H6Zm0 5v2h12v-2H6Zm0 5v2h8v-2H6Z"/></svg>
+      Account Details Settings
+    </button>
+
+    <button data-page="fees">
+      <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 16.1v1.2h-2v-1.2c-1.6-.3-2.7-1.3-3-2.8l1.9-.5c.2.9.9 1.5 2.1 1.5 1.1 0 1.8-.5 1.8-1.3 0-.7-.5-1-2.2-1.5-2-.6-3.2-1.4-3.2-3.2 0-1.5 1-2.6 2.6-2.9V6.2h2v1.2c1.4.3 2.4 1.2 2.7 2.5l-1.9.5c-.2-.8-.8-1.2-1.8-1.2-1 0-1.6.5-1.6 1.2s.5 1 2.2 1.5c2 .6 3.2 1.4 3.2 3.2 0 1.6-1.1 2.7-2.8 3Z"/></svg>
+      Activation Fee Settings
+    </button>
+
+    <button data-page="telegram">
+      <svg viewBox="0 0 24 24"><path d="m21.8 3.3-3.3 17.2c-.2 1.2-.9 1.5-1.9.9l-5.3-3.9-2.6 2.5c-.3.3-.5.5-1 .5l.4-5.4 9.9-8.9c.4-.4-.1-.6-.6-.2L5.2 14l-5.1-1.6c-1.1-.4-1.1-1.1.2-1.6L20.2 3c.9-.3 1.8.2 1.6.3Z"/></svg>
+      Telegram URL
+    </button>
+
+    <button data-page="raffle">
+      <svg viewBox="0 0 24 24"><path d="m12 2 2.6 6.4L21 11l-6.4 2.6L12 20l-2.6-6.4L3 11l6.4-2.6L12 2Zm7 13 1.2 2.8L23 19l-2.8 1.2L19 23l-1.2-2.8L15 19l2.8-1.2L19 15Z"/></svg>
+      Raffle Draw Controller
+    </button>
+
+    <button data-page="payouts">
+      <svg viewBox="0 0 24 24"><path d="M12 2 5 9h4v8h6V9h4l-7-7ZM4 19h16v3H4v-3Z"/></svg>
+      Referral Payouts Settings
+    </button>
+
+    <button data-page="loans">
+      <svg viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm3 4v10h10V7H7Zm2 2h6v2H9V9Zm0 4h6v2H9v-2Z"/></svg>
+      Loan Settings
+    </button>
   </nav>
+
   <button class="ma-contact" id="ma-contact-dev">Contact Dev</button>
 </aside>
+
 <div class="ma-toast" id="ma-toast"></div>
 
 <script>
