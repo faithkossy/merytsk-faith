@@ -39,6 +39,26 @@
       "referredBy": "",
       "createdAt": "2026-12-08T19:25:35.744Z",
       "activatedAt": "2026-12-08T19:26:22.316Z"
+    },
+    {
+      "id": "mt_user_1796805793488_e055db56f31a",
+      "firstName": "Cynthia",
+      "lastName": "Juliet",
+      "fullName": "Cynthia Juliet",
+      "name": "Cynthia Juliet",
+      "email": "cynthia234@gmail.com",
+      "phone": "+23408091452554",
+      "username": "Cynthia234",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$76c2ab5b8604047aee8c37cf8deb1ac9$9da4d5c51264987b373d0fd265f55eb35f82c1b213d8ca08439bd0601b6895432907001f72a97638c6daee2ea1a24cdb97315517d5c42eb217bea1394677675f",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1796805716870_38b23ef32135dca0",
+      "referredBy": "",
+      "createdAt": "2026-12-09T08:41:34.779Z",
+      "activatedAt": "2026-12-09T08:43:13.488Z"
     }
   ]
 }
