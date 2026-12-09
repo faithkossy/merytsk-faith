@@ -1,133 +1,133 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-08T23:29:14.029Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-09T23:29:14.449Z",
   "source": "dummyjson",
   "tasks": [
     {
-      "id": "2026-12-09-product-9-71",
+      "id": "2026-12-10-product-65-173",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Dolce Shine Eau de",
-        "image": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/thumbnail.webp",
+        "name": "Lunch Box",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Silver Pot With Glass Cap",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/thumbnail.webp",
+        "name": "Heshe Women's Leather Bag",
+        "image": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-09-product-142-111",
+      "id": "2026-12-10-product-86-146",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Cricket Ball",
-        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/thumbnail.webp",
+        "name": "Man Short Sleeve Shirt",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Selfie Stick Monopod",
-        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp",
+        "name": "Feather Shuttlecock",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-09-product-154-98",
+      "id": "2026-12-10-product-106-19",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Black Sun Glasses",
-        "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp",
+        "name": "Apple Watch Series 4 Gold",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Rolex Submariner Watch",
-        "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp",
+        "name": "Chicken Meat",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-09-product-35-157",
+      "id": "2026-12-10-product-134-28",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Potatoes",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/potatoes/thumbnail.webp",
+        "name": "Vivo S1",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Party Glasses",
-        "image": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/thumbnail.webp",
+        "name": "Ice Cream",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-09-product-94-29",
+      "id": "2026-12-10-product-143-37",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Longines Master Collection",
-        "image": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/thumbnail.webp",
+        "name": "Cricket Bat",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Juice",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/juice/thumbnail.webp",
+        "name": "Red Onions",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/red-onions/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-09-product-17-189",
+      "id": "2026-12-10-product-161-80",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Beef Steak",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp",
+        "name": "Samsung Galaxy Tab White",
+        "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Red Shoes",
-        "image": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/thumbnail.webp",
+        "name": "Huawei Matebook X Pro",
+        "image": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-09-product-107-109",
+      "id": "2026-12-10-product-115-176",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Beats Flex Wireless Earphones",
-        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
+        "name": "MotoGP CI.H1",
+        "image": "https://cdn.dummyjson.com/product-images/motorcycle/motogp-ci.h1/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Monopod",
-        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp",
+        "name": "Women Handbag Black",
+        "image": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-09-product-101-31",
+      "id": "2026-12-10-product-16-90",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Apple AirPods Max Silver",
-        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp",
+        "name": "Apple",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Lemon",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/lemon/thumbnail.webp",
+        "name": "Puma Future Rider Trainers",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp",
         "emoji": "📦"
       }
     }
