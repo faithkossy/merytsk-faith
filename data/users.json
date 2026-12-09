@@ -79,6 +79,26 @@
       "referredBy": "",
       "createdAt": "2026-12-09T09:34:40.889Z",
       "activatedAt": "2026-12-09T09:36:01.353Z"
+    },
+    {
+      "id": "mt_user_1796816110445_fd6ef2d7df2a",
+      "firstName": "Fiathy",
+      "lastName": "Gathshga",
+      "fullName": "Fiathy Gathshga",
+      "name": "Fiathy Gathshga",
+      "email": "gagah@gmail.com",
+      "phone": "+23408015154664",
+      "username": "Hehshshsha",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$02996fc467e054fe15141a152f828a06$7d4e47d4482ba0dfae9db36590434530deacdf421e868809e4a41fc7cd866b4e182f114bfd178cfac4a98436e8dd466ab1efcae0f341fb51e3b6c55e995a2d1f",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1796815985356_44dae608229516e8",
+      "referredBy": "Jeniffer12",
+      "createdAt": "2026-12-09T11:32:59.569Z",
+      "activatedAt": "2026-12-09T11:35:10.445Z"
     }
   ]
 }
