@@ -59,6 +59,26 @@
       "referredBy": "",
       "createdAt": "2026-12-09T08:41:34.779Z",
       "activatedAt": "2026-12-09T08:43:13.488Z"
+    },
+    {
+      "id": "mt_user_1796808961353_c565d4974b72",
+      "firstName": "Jeniffer",
+      "lastName": "Morgan",
+      "fullName": "Jeniffer Morgan",
+      "name": "Jeniffer Morgan",
+      "email": "jenniffer@gmail.com",
+      "phone": "+23408056565257",
+      "username": "Jeniffer12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ddb608e13656e81d76a586956435574b$3ccd5bb571aa712ac2162e10f911cd854c066ee6fbbca783d97937751856dc3003ce444217305b23974313c0797f0cb4345e86792eac0727a61f9f4e845cceb7",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1796808904550_6e4eadc23ce6c134",
+      "referredBy": "",
+      "createdAt": "2026-12-09T09:34:40.889Z",
+      "activatedAt": "2026-12-09T09:36:01.353Z"
     }
   ]
 }
