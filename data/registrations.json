@@ -247,6 +247,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-09T09:35:07.110Z",
       "activatedAt": "2026-12-09T09:36:01.353Z"
+    },
+    {
+      "id": "cd149fda-6e8d-494c-bb2e-569b2d22c095",
+      "firstName": "Fiathy",
+      "lastName": "Gathshga",
+      "fullName": "Fiathy Gathshga",
+      "email": "gagah@gmail.com",
+      "phone": "+23408015154664",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Hehshshsha",
+      "referredBy": "Jeniffer12",
+      "passwordHash": "scrypt$02996fc467e054fe15141a152f828a06$7d4e47d4482ba0dfae9db36590434530deacdf421e868809e4a41fc7cd866b4e182f114bfd178cfac4a98436e8dd466ab1efcae0f341fb51e3b6c55e995a2d1f",
+      "registrationTokenHash": "958df6bc8ca354426a4764cefca9d81e3fb3f76e8631bd4a8fe34733bab1f939",
+      "status": "pending",
+      "createdAt": "2026-12-09T11:32:59.569Z",
+      "expiresAt": 1796902379569
     }
   ]
 }
