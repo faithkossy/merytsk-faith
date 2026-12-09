@@ -269,6 +269,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-09T11:33:06.465Z",
       "activatedAt": "2026-12-09T11:35:10.445Z"
+    },
+    {
+      "id": "4653d968-04d3-4f90-9d31-4f2b50d73b38",
+      "firstName": "Hhhhhhh",
+      "lastName": "Kkkkkk",
+      "fullName": "Hhhhhhh Kkkkkk",
+      "email": "njjjj@gmail.com",
+      "phone": "+23408066966552",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Hhhhhhh666",
+      "referredBy": "Jeniffer12",
+      "passwordHash": "scrypt$691b82a112932113537fb4c27731671a$f1df4dcbf5a0ba3b50ba71d09d8276dcb03ef7e89b5d007f75af2fb31a3f6e4de4117bdfea19aeb579a6df4c0a8d6bfe9fd70861f7094ad8ed809bf08d198354",
+      "registrationTokenHash": "9ffbb7f985ed5ea6317c6b32d01a058523388697be843affaf2e75ffad2b8d9b",
+      "status": "pending",
+      "createdAt": "2026-12-09T13:18:44.000Z",
+      "expiresAt": 1796908724000
     }
   ]
 }
