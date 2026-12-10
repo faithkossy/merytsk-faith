@@ -119,6 +119,26 @@
       "referredBy": "",
       "createdAt": "2026-12-10T18:16:46.708Z",
       "activatedAt": "2026-12-10T18:19:37.608Z"
+    },
+    {
+      "id": "mt_user_1796927431396_1c0ed46d8f53",
+      "firstName": "Hhhhhh",
+      "lastName": "Fffffff",
+      "fullName": "Hhhhhh Fffffff",
+      "name": "Hhhhhh Fffffff",
+      "email": "fccdsfcfs@gmail.com",
+      "phone": "+23408055445544",
+      "username": "Jjjjjjjjjj",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$156e4dc8c353edea607a8f775e175212$253265412a70e73fc886c1e4db4d1dbff8a6d5d2eca913c239ed9d8fddba475214f62281a845ca05b4353d18effffb3721f6adaf91d59ff6efa2826a88ccc874",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1796927349668_1639df2e094254c7",
+      "referredBy": "Faithybabe",
+      "createdAt": "2026-12-10T18:29:02.962Z",
+      "activatedAt": "2026-12-10T18:30:31.396Z"
     }
   ]
 }
