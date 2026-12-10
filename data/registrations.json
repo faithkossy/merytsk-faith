@@ -286,6 +286,23 @@
       "status": "pending",
       "createdAt": "2026-12-09T13:18:44.000Z",
       "expiresAt": 1796908724000
+    },
+    {
+      "id": "86f6c7b4-740e-434b-9e53-28b59558c533",
+      "firstName": "Drew",
+      "lastName": "Perry",
+      "fullName": "Drew Perry",
+      "email": "drew.perry91@mx-mailsrv.com",
+      "phone": "+23408012345678",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "drewperry",
+      "referredBy": "",
+      "passwordHash": "scrypt$4d78e8717ea86d191dcd32723fe10fd1$b59d61bbdccdc6b80b921d411375c205ffc2a8ed8ee2bb2b52c7b8b542497fae6ffc0bbac5c3e826002a78e93df9211b3a37403f6f6eb4cc7ebd8371e95cbc2f",
+      "registrationTokenHash": "a151d19fb5f0aab00420026e7d1e30e77e04026f74780afbd298ea2924dd4e42",
+      "status": "pending",
+      "createdAt": "2026-12-10T13:17:27.902Z",
+      "expiresAt": 1796995047902
     }
   ]
 }
