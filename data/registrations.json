@@ -356,13 +356,14 @@
       "referredBy": "Faithybabe",
       "passwordHash": "scrypt$156e4dc8c353edea607a8f775e175212$253265412a70e73fc886c1e4db4d1dbff8a6d5d2eca913c239ed9d8fddba475214f62281a845ca05b4353d18effffb3721f6adaf91d59ff6efa2826a88ccc874",
       "registrationTokenHash": "80e5c78dcc3dd881f3cb5a3b861acfbd32003f5e350395f3843826e7bc574e51",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-10T18:29:02.962Z",
       "expiresAt": 1797013742962,
       "selectedPackage": "trial",
       "paymentId": "mt_1796927349668_1639df2e094254c7",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-10T18:29:10.771Z"
+      "updatedAt": "2026-12-10T18:29:10.771Z",
+      "activatedAt": "2026-12-10T18:30:31.396Z"
     }
   ]
 }
