@@ -1,0 +1,17 @@
+{
+  "payouts": [
+    {
+      "id": "MTP_1796936270879_b09daa6d",
+      "email": "faithkossy96@gmail.com",
+      "username": "Faithybabe",
+      "fullName": "Faith Kossy",
+      "profileImage": "",
+      "amount": 2275,
+      "bank": "Access Bank",
+      "accountNumber": "0809171570",
+      "accountName": "Faith Okeke",
+      "status": "Pending",
+      "createdAt": "2026-12-10T20:57:50.879Z"
+    }
+  ]
+}
