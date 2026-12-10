@@ -10,8 +10,9 @@
       "bank": "Access Bank",
       "accountNumber": "0809171570",
       "accountName": "Faith Okeke",
-      "status": "Pending",
-      "createdAt": "2026-12-10T20:57:50.879Z"
+      "status": "Approved",
+      "createdAt": "2026-12-10T20:57:50.879Z",
+      "processedAt": "2026-12-10T21:01:12.069Z"
     }
   ]
 }
