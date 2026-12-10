@@ -325,6 +325,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-10T18:17:07.170Z",
       "activatedAt": "2026-12-10T18:19:37.608Z"
+    },
+    {
+      "id": "ebaf9435-563d-488d-a039-0e15a4de3ab0",
+      "firstName": "Hhhhhh",
+      "lastName": "Fffffff",
+      "fullName": "Hhhhhh Fffffff",
+      "email": "fccdss@gmail.com",
+      "phone": "+23480368855555",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Jjjjjjjjjj",
+      "referredBy": "Faithybabe",
+      "passwordHash": "scrypt$0bcaec97f3a84a9224ae490cd5828f18$f7fb4d11f64bb580799a4cb3fb16546c3a110dc79517d55baf0022a74e346861e74625440ce4ae9a7d2844211eb3cf6db55dbd956bb1fe87715766785325de11",
+      "registrationTokenHash": "3f519d2dcf597e3cfa3dbe1132a9d7df5caa43c520ed24a00789d89fe50d47de",
+      "status": "pending",
+      "createdAt": "2026-12-10T18:25:26.346Z",
+      "expiresAt": 1797013526346
     }
   ]
 }
