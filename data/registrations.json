@@ -303,6 +303,23 @@
       "status": "pending",
       "createdAt": "2026-12-10T13:17:27.902Z",
       "expiresAt": 1796995047902
+    },
+    {
+      "id": "642f9f15-021b-438c-aaa3-5f009b1af580",
+      "firstName": "Faith",
+      "lastName": "Kossy",
+      "fullName": "Faith Kossy",
+      "email": "faithkossy96@gmail.com",
+      "phone": "+23408025555554",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Faithybabe",
+      "referredBy": "",
+      "passwordHash": "scrypt$e7c006e0284f8b1772eacb184904abb7$e0f3a26b480d142e0ea69b179f878032924b691c20a4c759716c6399e01e0a7d2ece7d9fbfe059080346705c1370b9f3393e2b10b25977664ad4ebb91605774e",
+      "registrationTokenHash": "a66edea3f93ebe4491b802391a1dac7dbb97ce580ffe8f6fb944c1c4b1b1f4de",
+      "status": "pending",
+      "createdAt": "2026-12-10T18:16:46.708Z",
+      "expiresAt": 1797013006708
     }
   ]
 }
