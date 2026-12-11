@@ -439,6 +439,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T15:54:53.946Z",
       "activatedAt": "2026-12-11T16:01:35.067Z"
+    },
+    {
+      "id": "mt_user_1797006286487_d75cc562f8f0",
+      "firstName": "Amina",
+      "lastName": "Ahmed",
+      "fullName": "Amina Ahmed",
+      "name": "Amina Ahmed",
+      "email": "ahmedaminat143@gmail.com",
+      "phone": "+23407038507646",
+      "username": "ahmedamina",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0d8f115079f8735da2a788bd0d35f77f$39191eadf8fa424cd4c298769d32b6380ff5f536e4cdf7119d08a59f64d91387e7474e652b7f8cc9eb18534f26bfbbfb4a926ecbba7b40b22e052aa795e6e945",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797006150371_f967bf1532664603",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T16:21:54.070Z",
+      "activatedAt": "2026-12-11T16:24:46.487Z"
     }
   ]
 }
