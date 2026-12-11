@@ -723,6 +723,23 @@
       "paymentId": "mt_1796980882363_a1e61cb28995bfd6",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:21:23.615Z"
+    },
+    {
+      "id": "1b874581-6cd8-40d9-85f4-8a9b719279a3",
+      "firstName": "King",
+      "lastName": "William",
+      "fullName": "King William",
+      "email": "kw802731@gmail.com",
+      "phone": "+23409157240484",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "williamgna",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$591fd92d9a1aa7afcc799d78a39589dd$13222d7760214e0a671a73ac9f054b7bcfa3c8eb143f1552c05364437109c1677a056137db25a24cd89cddaa7c62eb593fd4a37e8ec35b516dfe5e7c5e125e22",
+      "registrationTokenHash": "787030649f1a418c83df3584e431502604431ab63c996f9928d8d528e0deee33",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:26:29.353Z",
+      "expiresAt": 1797067589353
     }
   ]
 }
