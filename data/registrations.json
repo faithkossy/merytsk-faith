@@ -5277,6 +5277,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T21:58:42.175Z",
       "expiresAt": 1797112722175
+    },
+    {
+      "id": "3acaf5f3-ea33-48dc-b7a3-57f6f7ebee78",
+      "firstName": "Aibuedefe",
+      "lastName": "Treasure",
+      "fullName": "Aibuedefe Treasure",
+      "email": "treasureaibuedefe2026@gmail.com",
+      "phone": "+23409060720438",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Treasure",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$be4a34c643c26511b050227f4132bfaa$df51d3161eb4ba74d476f6e0108891b47ad6c8b59d2317bc1f93b1bd41f8985354b565a7e61f0efa8fa2c0cedb3325f71a30db37f6b6d8af525bc06c05617bf1",
+      "registrationTokenHash": "4ef2af5f18df1f8f3705d567c5dc2f73bf8211c594d511139dcb7380844784f4",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:59:20.144Z",
+      "expiresAt": 1797112760144
     }
   ]
 }
