@@ -2687,6 +2687,23 @@
       "paymentId": "mt_1796993406179_a7b9a1abd6eae0a6",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:50:07.757Z"
+    },
+    {
+      "id": "e97bc049-1e73-4397-81e7-0d59c82444fe",
+      "firstName": "Emmanuella",
+      "lastName": "Erewa",
+      "fullName": "Emmanuella Erewa",
+      "email": "emmanuellaerewa7@gmail.com",
+      "phone": "+23408078838693",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ella",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6d9a099bc30c0d6c7b718140d748581f$f2a19d0ed5d9e3ec95f18ddc5024532cc749009fb94d1ad7fd7d83edcc5d1fbb93b96f5ee1b115e359230e30f59ced56438dcec7b4b62c2214c159ac10920586",
+      "registrationTokenHash": "9400cfee0cd6b92093ff308b6114f46176be9147adf33d6eae8f032ebf2aea59",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:50:49.464Z",
+      "expiresAt": 1797079849464
     }
   ]
 }
