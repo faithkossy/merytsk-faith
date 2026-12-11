@@ -3416,6 +3416,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T15:03:55.460Z",
       "expiresAt": 1797087835460
+    },
+    {
+      "id": "c780333a-7257-415d-a5c0-37f9ffb5eada",
+      "firstName": "Esther",
+      "lastName": "Kalu",
+      "fullName": "Esther Kalu",
+      "email": "estynna7@gmail.com",
+      "phone": "+23407067454622",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "esty",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3e09e8e036aa761bda92220f11b0c6d4$2be1c6d005974c36b8dfb6e9e876232e95acb8ef15af0c14b53b2588f593a489fedb98a10fd5f4cbc7c77c4b673825d22585d951cf4d61560784dee9c12f3656",
+      "registrationTokenHash": "0c88af0ab4c2851ea37c12a1f75f8e1e8554b34a9c66cc8dbe54f7bb610ba848",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:05:06.620Z",
+      "expiresAt": 1797087906620
     }
   ]
 }
