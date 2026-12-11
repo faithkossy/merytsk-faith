@@ -2753,6 +2753,23 @@
       "paymentId": "mt_1796994208141_c2242ad34b3446f7",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:03:29.696Z"
+    },
+    {
+      "id": "6bacd2dc-5b8b-4f21-b56f-9365449f1744",
+      "firstName": "Kingsley",
+      "lastName": "Vincent",
+      "fullName": "Kingsley Vincent",
+      "email": "lowkeylegend40@gmail.com",
+      "phone": "+23408087650034",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kingvin1",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$fbdc255a3ef5d58ae5ae1a023384bf14$6d097e231082b7e1373e6b767eb952a6585eb7673d69d7011b877ba98b64d477002821a7455480dc9c85820711aed0e9facc7a41f9875536951afa5cb5d78c13",
+      "registrationTokenHash": "148e5c2954af84040b3c2b022b73e5f29ed757d4a88f9890c2daf7b382411532",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:10:03.511Z",
+      "expiresAt": 1797081003511
     }
   ]
 }
