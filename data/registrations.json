@@ -2249,6 +2249,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:41:31.127Z",
       "activatedAt": "2026-12-11T11:42:26.989Z"
+    },
+    {
+      "id": "ed7aa827-f86f-4d35-a790-1fca53c3ddd4",
+      "firstName": "Darasimi",
+      "lastName": "Elizabeth",
+      "fullName": "Darasimi Elizabeth",
+      "email": "darasimielizabeth17@gmail.com",
+      "phone": "+23409074185756",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "monarch",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$077cc88b7b815e39874beaea6db5cc34$d24fd67585e1f708533784ce963fcd03cc37f5472f2d399bfbeba9bc3d427b648af289ee1afd9414efdb176487e6308b9e2548d6098564dae7ae08299f53376d",
+      "registrationTokenHash": "4da3ccd792443a9c7dc2d393e8e13f53c0f9758834c1fe075f2fbbade0cede6f",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:45:17.329Z",
+      "expiresAt": 1797075917329
     }
   ]
 }
