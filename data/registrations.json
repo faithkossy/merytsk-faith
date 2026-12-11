@@ -3636,6 +3636,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T15:53:53.379Z",
       "expiresAt": 1797090833379
+    },
+    {
+      "id": "caed6bf4-2d2f-4c26-9740-e89df5466d35",
+      "firstName": "Adewuyi",
+      "lastName": "Olawumi",
+      "fullName": "Adewuyi Olawumi",
+      "email": "blissfulbites46@gmail.com",
+      "phone": "+23409055105408",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Adewealth",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$9b4d46483374a054f8d7f0a282997a68$fcc369008af70ba85e8b64bf5d8ffc0a13d33b42019cdaadad0ba0949646d855643d5b55e28169bf27eb2eeaabeefdf610567680c5e7780b125a5475f814b02b",
+      "registrationTokenHash": "b0d9ffba96fb9331a75c6f04dfee641ec90e56c317897a28568ef098020b790d",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:54:53.946Z",
+      "expiresAt": 1797090893946
     }
   ]
 }
