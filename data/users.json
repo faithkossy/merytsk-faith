@@ -659,6 +659,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T21:50:43.354Z",
       "activatedAt": "2026-12-11T21:52:53.051Z"
+    },
+    {
+      "id": "mt_user_1797028986876_d7aa59148877",
+      "firstName": "Meniru",
+      "lastName": "Blessing",
+      "fullName": "Meniru Blessing",
+      "name": "Meniru Blessing",
+      "email": "menirunwufo@gmail.com",
+      "phone": "+23408139116761",
+      "username": "ukamaka",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$80c79dc4c396572919f3b4e07bf42258$6f46fe973d2f14e7b8c8ec511de35b2e83b106a6926c04a949eb646547dce5c76eb6fd9ff880a0d3a15bf77b4f0502b4678ad1a7e4318385ffbe90703b9a74ec",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797028738528_3a2f3b5dd4dcf218",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T22:38:51.188Z",
+      "activatedAt": "2026-12-11T22:43:06.876Z"
     }
   ]
 }
