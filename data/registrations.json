@@ -5583,6 +5583,23 @@
       "paymentId": "mt_1797031016029_a872f52a2f081cc6",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T23:16:57.364Z"
+    },
+    {
+      "id": "c8f3bb85-cda1-4db8-8846-046bd13a38fd",
+      "firstName": "Okolie",
+      "lastName": "Princess",
+      "fullName": "Okolie Princess",
+      "email": "chinasaprincess413@gmail.com",
+      "phone": "+23409075500352",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chinny",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$aa61dd8e143bf144401d3f4d8a8efc37$b1a20078ea4ada80b957cf586f0328f231648bbb622479f55935178ab69b8dd7755bab669656768ff83a7422f45f0b8226d42be7728722c817421918f116823d",
+      "registrationTokenHash": "83adeeae7559344e4ba4138d7946315e497c9e0e9fe258404ed3b4433e06f898",
+      "status": "pending",
+      "createdAt": "2026-12-11T23:19:59.023Z",
+      "expiresAt": 1797117599023
     }
   ]
 }
