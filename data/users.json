@@ -699,6 +699,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T23:03:51.008Z",
       "activatedAt": "2026-12-11T23:07:08.121Z"
+    },
+    {
+      "id": "mt_user_1797030614464_1e1ca229a19c",
+      "firstName": "Kayden",
+      "lastName": "Bliss",
+      "fullName": "Kayden Bliss",
+      "name": "Kayden Bliss",
+      "email": "afachichii@gmail.com",
+      "phone": "+23408100474203",
+      "username": "kaydenblis",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d102d26817a9d06b1e78a24b750007d1$242b620ed8814c05401e97b1767de24f3b4b7e7adce6f766a66837a9a10f3a0004a4ab21315717f9262068331271c0456592c33ff7a17265bcc1ebe67583c186",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797030549816_4e13c77799626ec6",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T22:19:29.210Z",
+      "activatedAt": "2026-12-11T23:10:14.464Z"
     }
   ]
 }
