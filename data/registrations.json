@@ -2565,6 +2565,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:26:09.321Z",
       "expiresAt": 1797078369321
+    },
+    {
+      "id": "67300454-ad0e-4f4e-9d13-cca75b09068e",
+      "firstName": "Sunday",
+      "lastName": "Abosede",
+      "fullName": "Sunday Abosede",
+      "email": "sundayabosede64@gmail.com",
+      "phone": "+23408106346703",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Odunayomi",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e5411078c0b96811741821aa4452b136$3be1aea9befc81302bd0f0f482b781177e1a765c22f0de4ecef001a061d2ab9fa8230ebb4cc232e42fbcd5a6926249d580ef17a4b769ce2fe58ff50c390481f5",
+      "registrationTokenHash": "5a70648c3f7997050235b1bf1448382ebea02c66be27081c88e8c2b6dce5375b",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:26:15.276Z",
+      "expiresAt": 1797078375276
     }
   ]
 }
