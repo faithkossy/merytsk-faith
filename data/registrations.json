@@ -1490,6 +1490,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:16:08.861Z",
       "expiresAt": 1797070568861
+    },
+    {
+      "id": "6bc6f2b4-2df4-4757-9536-4e9b995c9bab",
+      "firstName": "Anditung",
+      "lastName": "Davis",
+      "fullName": "Anditung Davis",
+      "email": "davistawo660@gmail.com",
+      "phone": "+23409164269551",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Davis01",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$2ea1fd6e4b26b1461faf2ff091679069$be07f8a5a61847bfffcf8bea45861dfac26307727b9dff7243666b0935afcb5857d2df187e080c36f18ae1903081fa37d9de7bfdc6cb1666ed72601a4e9af618",
+      "registrationTokenHash": "c233fb4ab3c75ac9bcbb04975e036a43e13ae5c6618cd6d4180b68787a9a4d90",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:17:12.901Z",
+      "expiresAt": 1797070632901
     }
   ]
 }
