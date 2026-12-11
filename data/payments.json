@@ -2673,6 +2673,36 @@
       "createdAt": "2026-12-11T11:57:32.270Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:27:32.000Z"
+    },
+    {
+      "id": "mt_1796990585933_a31cc1207791ca2c",
+      "registrationId": "46e31934-e130-4176-8106-fe709d225cbd",
+      "reference": "mt_1796990585934_41f4625f22",
+      "customerName": "Rizzy Reemah",
+      "firstName": "Rizzy",
+      "lastName": "Reemah",
+      "email": "khareemahjimoh@gmail.com",
+      "phone": "+23409134371576",
+      "username": "Reemah",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6af78d8b49ad0b4278496b87dfc3071b$d3c85ae5d6ceb57a003b54494d74059dd41fb5b66425f33f25daab891ab24c087e469cfd50236f3587d1cff4aad000746869e426e987e4e3266bbcab879a8ef3",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0980420744",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "51e5279aede9124d527e101223380b43ab48237b73188d14203ca94779c9accf",
+      "activation": true,
+      "createdAt": "2026-12-11T12:03:07.113Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:33:06.000Z"
     }
   ]
 }
