@@ -1705,6 +1705,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:32:16.444Z",
       "expiresAt": 1797071536444
+    },
+    {
+      "id": "f5ebdef6-1b57-4cf9-8a1e-ec7db20a4091",
+      "firstName": "Gift",
+      "lastName": "Moses",
+      "fullName": "Gift Moses",
+      "email": "gft444977@gmail.com",
+      "phone": "+23407087884983",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gifty",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$bf1ccb7f710f470dc3ec3000eafe5b71$d9f0354014d83788504d5e872f5d6af5efea6402e6e7030552220cf5137d7d29aa1d48a9bf04d6e0bb449aac5076956e8a604223d760dccc88153b547d81fb02",
+      "registrationTokenHash": "b9501135a3e39b0fb521b7701ec1b436068f76978614a427da14f4deb430cdb1",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:33:27.144Z",
+      "expiresAt": 1797071607144
     }
   ]
 }
