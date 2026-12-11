@@ -2409,6 +2409,23 @@
       "paymentId": "mt_1796991001072_0c7df5a3864085b7",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:10:03.916Z"
+    },
+    {
+      "id": "c2a2927d-13c7-466a-84bd-169bbd931c51",
+      "firstName": "Ridwanullahi",
+      "lastName": "Babatunde",
+      "fullName": "Ridwanullahi Babatunde",
+      "email": "ridwanullahitolanibabatunde9@gmail.com",
+      "phone": "+23409138473999",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ridwanull",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b27a042c933ce1066b45afdd3074917a$4a2922cb4d06cad291d9b69bc48959f183a56254a89e93c444ba7162006d397508fc137623ace00577813f6b648609a02aaf71226f2f76523bb6747acf533d05",
+      "registrationTokenHash": "a84eeb8e87e42a02dcc95379d5d3e6b221d9ac11aee65ccbef3f68fb1f59e31d",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:14:04.915Z",
+      "expiresAt": 1797077644915
     }
   ]
 }
