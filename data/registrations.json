@@ -2645,6 +2645,23 @@
       "paymentId": "mt_1796993172342_83f263fe12793022",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:46:13.483Z"
+    },
+    {
+      "id": "b30e3663-8f3a-4d22-ae9e-d56a68638b31",
+      "firstName": "Hezekiah",
+      "lastName": "ilogah",
+      "fullName": "Hezekiah ilogah",
+      "email": "ilogahhezekiah@gmail.com",
+      "phone": "+23408082830180",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "loyalty",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e8673093b2aee3a37a239003e71d529c$e45025aebad5e9936a15856e498a7296ac8e31e993467b9b7316be499d78334ef605c7e0835f104e975248333c98958051f7ee87691fb02ea99f7ae2cb0f79d3",
+      "registrationTokenHash": "1870d318d744316bf1d4dd721e446a354c84f4e3d2311082997af89f8c761f3e",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:47:11.934Z",
+      "expiresAt": 1797079631934
     }
   ]
 }
