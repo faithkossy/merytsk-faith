@@ -5221,6 +5221,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T21:50:40.280Z",
       "expiresAt": 1797112240280
+    },
+    {
+      "id": "99359f68-d124-4ab5-8334-dc714400b486",
+      "firstName": "Favour",
+      "lastName": "Onuoha",
+      "fullName": "Favour Onuoha",
+      "email": "babyfave28@gmail.com",
+      "phone": "+23408027878946",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "BigFave",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1c8bd343060402dd47ef155d738004c7$b32cf4176c0378f14ea6995b107aa1663265665bd8bc222b76749858a048b6d04f827396a141092529ab4f8ef7c08737f17beb0cd14ddfc23cf82beecdabb381",
+      "registrationTokenHash": "30bbf73c482cc1a7cd97e4ce09dc8556e1954c3ebeac06ae3fb88d6215b1a8ff",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:50:43.354Z",
+      "expiresAt": 1797112243354
     }
   ]
 }
