@@ -837,6 +837,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:30:58.926Z",
       "expiresAt": 1797067858926
+    },
+    {
+      "id": "03e144f5-e192-491c-9605-5a85982eb97f",
+      "firstName": "Jude",
+      "lastName": "Ifechukwu",
+      "fullName": "Jude Ifechukwu",
+      "email": "judeifechukwu419@gmail.com",
+      "phone": "+23408066769991",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ifeboy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$9bca22543e9ccd525e328e1d34339d7c$5c713b1079fb218e3ef0c6ba19774fda1f93781105080220c05adfedca930c08b60f430b8bee10d3cc7989e0a3c0361cda127917a6d7a0e448d69617b0e2bd54",
+      "registrationTokenHash": "be1f1102bcc3c9efc6d209e2a2e3237e21bf3aee0c710367c22d2cf0a0fdc83b",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:31:09.118Z",
+      "expiresAt": 1797067869118
     }
   ]
 }
