@@ -1968,6 +1968,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:56:50.831Z",
       "expiresAt": 1797073010831
+    },
+    {
+      "id": "b531cce4-9221-4860-b1d1-f0da449dde13",
+      "firstName": "Joy",
+      "lastName": "Ibe",
+      "fullName": "Joy Ibe",
+      "email": "joyibe871@gmail.com",
+      "phone": "+23407037453970",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "joy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$dbb7a654154f578abcbc4bd4bf34f0c7$cf37064b9e87c396f71187b4070471d7227a0615d3fba4fe306d9f515a155f8956dfa11b66c2cee0342635b173d47eded986f5296386d54350737ae21ca00b1b",
+      "registrationTokenHash": "b0b76b40a3c6bd72baf64084f563723c56cca9b361c3a4c2f566915861bd1972",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:57:44.841Z",
+      "expiresAt": 1797073064841
     }
   ]
 }
