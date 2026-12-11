@@ -407,6 +407,23 @@
       "paymentId": "mt_1796977792968_eebc3eeadf69fae9",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T08:29:54.009Z"
+    },
+    {
+      "id": "ad4cc9ad-a55c-4004-b37d-03a3c9e60025",
+      "firstName": "Julie",
+      "lastName": "Amechi",
+      "fullName": "Julie Amechi",
+      "email": "julieamechi2001@gmail.com",
+      "phone": "+23408130105213",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "norbaby",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e1f550b45624f6088dff02b82a6c8d9b$b20a9867baa50a2e6c7e65920439de5fdd83aeab0ffd6828aa62928ff280ea825aa8420873281d3f5ddf98c6239e0a0c6461b9faa1e027ee9f52171f6d6058ef",
+      "registrationTokenHash": "c3af26996eaba1674a734a5bbf0912a005dce09ccdec4192394516628115bc49",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:38:55.425Z",
+      "expiresAt": 1797064735425
     }
   ]
 }
