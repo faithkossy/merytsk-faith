@@ -159,6 +159,26 @@
       "referredBy": "",
       "createdAt": "2026-12-10T21:47:40.948Z",
       "activatedAt": "2026-12-10T21:54:00.068Z"
+    },
+    {
+      "id": "mt_user_1796981593795_441057efac85",
+      "firstName": "Chirote",
+      "lastName": "Chidalu",
+      "fullName": "Chirote Chidalu",
+      "name": "Chirote Chidalu",
+      "email": "daluchi043@gmail.com",
+      "phone": "+23407019284216",
+      "username": "Mauve210",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$1ccd73973d4cababc0fa11d036b1372d$992a61ca6fc34666120b5da9fee3b97c04770d3fb98be92e0d7381ef7a9f981530c956769760e997557a644d82371685659e79531acc5792f65c91982a60d802",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1796981508645_7da3977ff47ca908",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T09:30:58.926Z",
+      "activatedAt": "2026-12-11T09:33:13.795Z"
     }
   ]
 }
