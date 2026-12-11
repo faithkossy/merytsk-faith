@@ -7241,12 +7241,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "b223ff4ee6cc8867f65287aff6dce20cac6c2c50808c4938c49dd97229185ace",
       "activation": true,
       "createdAt": "2026-12-11T21:39:45.964Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T22:09:45.000Z"
+      "activationExpiresAt": "2026-12-11T22:09:45.000Z",
+      "supersededAt": "2026-12-11T21:50:54.218Z"
     },
     {
       "id": "mt_1797025342065_b2ca64e964b00e7a",
@@ -7397,6 +7398,36 @@
       "createdAt": "2026-12-11T21:50:29.407Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T22:20:29.000Z"
+    },
+    {
+      "id": "mt_1797025853270_02e4d55fa2ee8a01",
+      "registrationId": "99359f68-d124-4ab5-8334-dc714400b486",
+      "reference": "mt_1797025853270_3ec5d860a4",
+      "customerName": "Favour Onuoha",
+      "firstName": "Favour",
+      "lastName": "Onuoha",
+      "email": "babyfave28@gmail.com",
+      "phone": "+23408027878946",
+      "username": "BigFave",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$1c8bd343060402dd47ef155d738004c7$b32cf4176c0378f14ea6995b107aa1663265665bd8bc222b76749858a048b6d04f827396a141092529ab4f8ef7c08737f17beb0cd14ddfc23cf82beecdabb381",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2341757810",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "a1fefa17d1bddc684f9cb480150dc7ddc00699e52b686bd6b9daee36cc2bbbd3",
+      "activation": true,
+      "createdAt": "2026-12-11T21:50:54.218Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T22:20:54.000Z"
     }
   ]
 }
