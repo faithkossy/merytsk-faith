@@ -4442,6 +4442,23 @@
       "paymentId": "mt_1797016309132_5a2d072c736a89cd",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T19:11:50.284Z"
+    },
+    {
+      "id": "4ffea098-78f8-486b-9ad2-16d7f01dae9b",
+      "firstName": "Akano",
+      "lastName": "Oluwafemi",
+      "fullName": "Akano Oluwafemi",
+      "email": "akanoo841@gmail.com",
+      "phone": "+23409133977461",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bucie01",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$487f5da3e8ea71ce854cded6e849fd6c$37a3c55841557ad2a8ddf07ee05c05cbb0b0aa427060003f992111ef92466838c34b154854c9d8d66150d54c0cf1391ea05e60397e0b39a05cc7d69aa5ec30d0",
+      "registrationTokenHash": "b3926f409c8bd86cc19ece7623c860fc2f1c58c919aa8cc84e6b6a93810c385e",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:21:30.627Z",
+      "expiresAt": 1797103290627
     }
   ]
 }
