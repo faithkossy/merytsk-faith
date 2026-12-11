@@ -179,6 +179,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T09:30:58.926Z",
       "activatedAt": "2026-12-11T09:33:13.795Z"
+    },
+    {
+      "id": "mt_user_1796982879711_46f80b492287",
+      "firstName": "Faith",
+      "lastName": "Bernice",
+      "fullName": "Faith Bernice",
+      "name": "Faith Bernice",
+      "email": "faithadefioye8@gmail.com",
+      "phone": "+23407030443476",
+      "username": "faithluv",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c576561a62bcd912859a7f7f6524064e$2be2fdac018006b1a80efbbb8ea88489cb84a38e5600e0594e7a08921875f67a29752a33d2a0dc4aa131951ba6bed16f9ddec1a9636c95e1f5a6f8d0aad6823d",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1796982817111_24d3a9dec3a29d99",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T09:51:36.119Z",
+      "activatedAt": "2026-12-11T09:54:39.711Z"
     }
   ]
 }
