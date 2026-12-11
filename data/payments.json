@@ -1123,12 +1123,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "4cbb516d32fdf8e05c0d5f4b9cbee3e6c4935d560d18b4b27940290ce2a6e849",
       "activation": true,
       "createdAt": "2026-12-11T09:50:36.699Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T10:20:36.000Z"
+      "activationExpiresAt": "2026-12-11T10:20:36.000Z",
+      "supersededAt": "2026-12-11T10:43:53.063Z"
     },
     {
       "id": "mt_1796982675046_9c033b596f492447",
@@ -1865,6 +1866,36 @@
       "createdAt": "2026-12-11T10:41:00.661Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:11:00.000Z"
+    },
+    {
+      "id": "mt_1796985831311_53377e3c780c5db5",
+      "registrationId": "c1d903d2-2a9d-4cef-b361-bad206881587",
+      "reference": "mt_1796985831311_92b0905375",
+      "customerName": "Akanimoh Prince",
+      "firstName": "Akanimoh",
+      "lastName": "Prince",
+      "email": "akanprince94@gmail.com",
+      "phone": "+23408086635628",
+      "username": "Prince",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4b0b004a7edfd1b8c453f33ae0aefffe$fb7ecdfc6d06746e2809c680333a07c79da5879c1134a971dcf86185a99b6dc7486f55cd34a48c994c071ba54b831a4f04c3042d4f2224244992a9ad51faba6f",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2621148123",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "4d03b0eec77005145d5b8d694dd758e9776b1bef9fda37ee12002b77436986a2",
+      "activation": true,
+      "createdAt": "2026-12-11T10:43:53.063Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:13:52.000Z"
     }
   ]
 }
