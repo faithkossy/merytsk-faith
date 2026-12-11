@@ -4645,6 +4645,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:57:18.096Z",
       "expiresAt": 1797105438096
+    },
+    {
+      "id": "09c641ae-babe-49ec-8142-1ed8ae5c5acb",
+      "firstName": "Onwudiwe",
+      "lastName": "nzubechukwu",
+      "fullName": "Onwudiwe nzubechukwu",
+      "email": "nascoboy94@gmail.com",
+      "phone": "+23407082240488",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "nascoboy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$72052dc492028f76bd1ea40600afc162$5d6ab2acfad13885d7a66313107097b6e2dfa64db7b6db781f4a17e2022674f0740c7dd611e07d9d590b49803bb8126bd87febe1c0ca2ea8b0caccc0464da47f",
+      "registrationTokenHash": "b0e39d0371f60ec2ad92356ebd514757332a10aaef3a324e15e5755dc1875e5f",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:57:41.439Z",
+      "expiresAt": 1797105461439
     }
   ]
 }
