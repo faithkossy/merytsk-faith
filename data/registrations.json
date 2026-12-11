@@ -2706,6 +2706,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:50:49.464Z",
       "expiresAt": 1797079849464
+    },
+    {
+      "id": "fa3a26f9-4669-4f76-892a-793a42ed46d9",
+      "firstName": "Udeh",
+      "lastName": "Harry",
+      "fullName": "Udeh Harry",
+      "email": "chizzybenking@gmail.com",
+      "phone": "+23409039361976",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Udehharry",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$01a800bb2f071a4dd254b3e32241524c$5378f0e275ec36a382ece8e71fd9a86c6847fe2a526a24fe5c3e1e1ee92a8d44cbd53d9b4ee6aa1380068aeecec56f54b8b137e540f3eb2f5e0c959698cef0e4",
+      "registrationTokenHash": "bd11557c55c55da4fe4863c4bb488159257eae2acefe80f6c56d33c793039640",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:00:35.845Z",
+      "expiresAt": 1797080435845
     }
   ]
 }
