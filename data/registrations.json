@@ -4280,6 +4280,23 @@
       "paymentId": "mt_1797014573976_c4d5bce0a0d47a86",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T18:42:55.211Z"
+    },
+    {
+      "id": "6484bb35-149f-409f-a99a-23ccd5d7b97f",
+      "firstName": "Kingsley",
+      "lastName": "Favour",
+      "fullName": "Kingsley Favour",
+      "email": "fkingsley044@gmail.com",
+      "phone": "+23407071385160",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "favour",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1e22e16bed3075a211673f8c6cbb87da$d123ce178fb5cafdce9d39e08a743bf1a1a96abf4d6e0506ba97608b59bb1f9cfc74ea68c735cf65a75c64bf12f87fcb85bab7606a963a34c6d7d42dea4bb84a",
+      "registrationTokenHash": "64a6b1e1f34b0db20f41cae7852e09bff0861e8985bc2ad2d2e0e613a8dbcec4",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:43:01.146Z",
+      "expiresAt": 1797100981146
     }
   ]
 }
