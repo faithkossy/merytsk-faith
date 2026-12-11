@@ -5141,6 +5141,23 @@
       "paymentId": "mt_1797025705458_ee41c42a9acd3c3c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T21:48:26.668Z"
+    },
+    {
+      "id": "09c9f866-dc3c-4920-8e53-337a3b7118a7",
+      "firstName": "Mary",
+      "lastName": "Abua",
+      "fullName": "Mary Abua",
+      "email": "hi7649302@gmail.com",
+      "phone": "+23409122988444",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mary",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d8952cb310ff56bbd1ed62ddf13b6641$c6873a07cb4836135e01d3f1df92aded6838497f37e038f90397b46972f6bb1180aaa133f89e71707d059ff3dc9e85f5aaf0498751e1258b5f985f46622c75bb",
+      "registrationTokenHash": "4e915e5a39d4a2344438d2165cd30f5ae09be97452214f63235a3d2f884b8a58",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:48:40.875Z",
+      "expiresAt": 1797112120875
     }
   ]
 }
