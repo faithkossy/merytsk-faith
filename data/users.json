@@ -719,6 +719,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T22:19:29.210Z",
       "activatedAt": "2026-12-11T23:10:14.464Z"
+    },
+    {
+      "id": "mt_user_1797031555700_6e04ebfc54f0",
+      "firstName": "Musliyat",
+      "lastName": "OLAITAN",
+      "fullName": "Musliyat OLAITAN",
+      "name": "Musliyat OLAITAN",
+      "email": "olaitanmusliyat@gmail.com",
+      "phone": "+23408168016453",
+      "username": "olaitan",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cd9c057e0cc5ad64ceafc1f5d7856909$30e9987779f6de158e1b0d5bbdba23999c05e07628adbfd4c3f655d01d9e1de4ca44e543824af31d041fc84f604b187a2e49f275961697ad0467b6e3f0c64560",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797031498653_15b6961ef3a0074f",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T12:25:52.361Z",
+      "activatedAt": "2026-12-11T23:25:55.700Z"
     }
   ]
 }
