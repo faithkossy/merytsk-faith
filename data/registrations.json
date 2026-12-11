@@ -4908,6 +4908,23 @@
       "paymentId": "mt_1797021264737_3178b047ea015317",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T20:34:26.102Z"
+    },
+    {
+      "id": "d3cbe384-db8e-42bb-b0e6-df412703df90",
+      "firstName": "Saka",
+      "lastName": "Rashidat",
+      "fullName": "Saka Rashidat",
+      "email": "rasheedaojuolape@gmail.com",
+      "phone": "+23409015339071",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Rashida222",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$070cc30afc5f80001baa231c792b3915$f6d67e7493b746613d979ad7d90a2efb37b89d586d62f811642164149cebeddb98b694e275a7ec9d4e4b767e21ad8bfcdae6b48b11864010a6b11e971e8ab92f",
+      "registrationTokenHash": "fcf18df5a15f36cb7077d12f27c892c45bd803e638e275199680c19622175901",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:48:40.314Z",
+      "expiresAt": 1797108520314
     }
   ]
 }
