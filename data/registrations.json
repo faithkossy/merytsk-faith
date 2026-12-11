@@ -2032,6 +2032,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:03:44.944Z",
       "expiresAt": 1797073424944
+    },
+    {
+      "id": "f5f8bc03-c0ac-4e4f-bd8e-2922ae67ceae",
+      "firstName": "Okpoko",
+      "lastName": "Isaiah",
+      "fullName": "Okpoko Isaiah",
+      "email": "isaiahizee3@gmail.com",
+      "phone": "+23407070730785",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "izeeplay",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e91ccb259653517c28384c87cfb75da6$8ad7582541529fd60adb299da9bb2f2e6eaa70a11d3dcfb25ffc61246e45effb1f4fdf1f06a479e5a6b0a9ba3e0946e72b00a1a5a236afdaa4eaac9cea529403",
+      "registrationTokenHash": "1f07d5d1211cd2b568d094380f6dc886d64bd7b697daab2f0b52ee6cc24dc495",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:03:50.095Z",
+      "expiresAt": 1797073430095
     }
   ]
 }
