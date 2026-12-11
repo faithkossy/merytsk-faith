@@ -2117,6 +2117,23 @@
       "paymentId": "mt_1796987404787_b9d2c85e42ffa322",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:10:06.140Z"
+    },
+    {
+      "id": "a0256110-1a0a-445b-886c-52413d921368",
+      "firstName": "Peter",
+      "lastName": "Adeagbo",
+      "fullName": "Peter Adeagbo",
+      "email": "heavenheritagemission@gmail.com",
+      "phone": "+23407052844149",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Heritage",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$44d78297f01223a156a7b41c82047b0b$0b1bc3cf1e3cd19d7f5215c46a939424e631dd1b6d51ddf98e119847addc0193684b6a70bb553f6f3da658df49c22d92f4144f711349e9b9371cd18da84c8b46",
+      "registrationTokenHash": "cfd220efa646b2a035f8e193cad6af9cd651f8c1ff81b26094eb76f870a8154b",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:24:17.201Z",
+      "expiresAt": 1797074657201
     }
   ]
 }
