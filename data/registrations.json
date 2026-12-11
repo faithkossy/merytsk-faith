@@ -3120,6 +3120,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:27:41.823Z",
       "expiresAt": 1797085661823
+    },
+    {
+      "id": "dbed8a1f-2931-4901-8aa6-ec15afc7a028",
+      "firstName": "Chisom",
+      "lastName": "Esther",
+      "fullName": "Chisom Esther",
+      "email": "estherchisom379@gmail.com",
+      "phone": "+23407048733355",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chizzy22",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b71d04947827d12ba87919e7170c348f$2a1d307d0f4603b9f109ca194c5cb459a0e2637e2007cae5ccfba008c914e2e5a2bee165a2c520b27bac7441ae34f87ffb645abd0562e385dc886ba60abdd8dd",
+      "registrationTokenHash": "7fc619f648d9762eba7652044a633a71153b7b8fbd391708e4cc6d8401caec5f",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:28:16.688Z",
+      "expiresAt": 1797085696688
     }
   ]
 }
