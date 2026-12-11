@@ -5463,6 +5463,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T22:42:35.769Z",
       "expiresAt": 1797115355769
+    },
+    {
+      "id": "4115aaf5-c818-4968-a497-4ec0eacc8f83",
+      "firstName": "Ayemere",
+      "lastName": "Efua",
+      "fullName": "Ayemere Efua",
+      "email": "efualight8@gmail.com",
+      "phone": "+23409059913428",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "light",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5d0ee88c211c53b19596a6cf87a3f776$71672302051173f0ee0e38002722cbaa7b973f7862ef4864362db8f4f557eae54579a81bb14ddaf2bc992042087cdd328250a80270bfc5f14cde5de7938a0c6a",
+      "registrationTokenHash": "021233895f54a9d420de6ec33ef77980b260e5bb632b9daaa9d393dc7986f7d4",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:43:23.391Z",
+      "expiresAt": 1797115403391
     }
   ]
 }
