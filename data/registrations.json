@@ -3517,6 +3517,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T15:19:40.874Z",
       "expiresAt": 1797088780874
+    },
+    {
+      "id": "f6608a7e-689d-429f-afe7-be0f9b11cfad",
+      "firstName": "Slay",
+      "lastName": "Queen",
+      "fullName": "Slay Queen",
+      "email": "iykesenior1968@gmail.com",
+      "phone": "+23409130168361",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "slayqueen",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$670d065c63b65fae6916ae5af2c97fc2$fa557eec074ec5d9acef78cb65f8d74000908690249972b57e2806bcff7fd4e785ea135a6784f6d5142b5068ffaee9218f37c513f81cf3020ceca743e949f313",
+      "registrationTokenHash": "84aa340cb8e15dd62e50609ca1379f8aeb358b00cca526e7bcdc0e1c9160b764",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:19:54.795Z",
+      "expiresAt": 1797088794795
     }
   ]
 }
