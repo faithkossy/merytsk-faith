@@ -1892,6 +1892,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:54:20.630Z",
       "expiresAt": 1797072860630
+    },
+    {
+      "id": "27fc2c5f-ba56-4310-aabf-ccb333ecedc8",
+      "firstName": "Chisom",
+      "lastName": "Cecilia",
+      "fullName": "Chisom Cecilia",
+      "email": "bellacici263@gmail.com",
+      "phone": "+23409150426540",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chisom20",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f4fdb68da954e4d4e66ebf7db7cdf451$7344476c83d12e1d7367f31f910a14202a5f0f3b0dce0cd3d0db99cdcba7290125806bfda6e8f034217fa2f1018f10130b35a35db5cdfdf4423ca35a3b9a7bd7",
+      "registrationTokenHash": "9987028793d3401f31d30dbc4596ecba1dfb86c448c0b9d2543b3a7fb90b47ef",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:54:44.566Z",
+      "expiresAt": 1797072884566
     }
   ]
 }
