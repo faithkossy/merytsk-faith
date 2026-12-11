@@ -2607,6 +2607,23 @@
       "paymentId": "mt_1796992016052_d0e647dd81d8dd46",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:26:57.133Z"
+    },
+    {
+      "id": "a0c427ec-d49d-4322-9f7f-e10ea4ca1312",
+      "firstName": "Chisom",
+      "lastName": "ohakwe",
+      "fullName": "Chisom ohakwe",
+      "email": "chisomgabrielohakwe@gmail.com",
+      "phone": "+23407064242178",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chisomzy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c797ec57cbd82377101f0a7f62c9f412$c8e10fa1d7aa75237f119ff9089a4489d6ed00addbaa4d6c19f1f8b0b106b98bffa40d44e487a63923c953cbf467006fc2e07282a8675b1678e948cc3391ad01",
+      "registrationTokenHash": "52f3f1b1922ca289d6751fd05b421ca82a576fa889aaa2e5bc55ec58dfeb90ac",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:31:20.563Z",
+      "expiresAt": 1797078680563
     }
   ]
 }
