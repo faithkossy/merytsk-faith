@@ -2330,6 +2330,36 @@
       "createdAt": "2026-12-11T11:04:22.258Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:34:22.000Z"
+    },
+    {
+      "id": "mt_1796987093516_d3eaab8dc7ebc18d",
+      "registrationId": "c266b68b-472c-4a75-9d21-a990c8f1b6a2",
+      "reference": "mt_1796987093516_41a556998b",
+      "customerName": "Alpha Victor",
+      "firstName": "Alpha",
+      "lastName": "Victor",
+      "email": "praiseikechukwu95@gmail.com",
+      "phone": "+23408034662929",
+      "username": "AlphaIn",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$06340a619e9021a89bf655a4a342c804$a89ff3a16a33b988ccb5e3eeec09f06513c25741e6de287cfd520125742ca2f7f2fb4d04c91b9c06685a3ea500d3bd39eb52f546aec4c3963d1e3bc4e3bed69c",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0874042243",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "8084ae2c0a37a28a273c1821c19237d8d00386df3d2c87cabaec8e26cfc977d6",
+      "activation": true,
+      "createdAt": "2026-12-11T11:04:55.186Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:34:54.000Z"
     }
   ]
 }
