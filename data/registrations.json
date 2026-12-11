@@ -2032,10 +2032,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T11:03:44.944Z",
       "expiresAt": 1797073424944,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1796987052276_defab7a75ad3c1ff",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1796987121518_4410c0707bb4a81d",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T11:04:14.003Z"
+      "updatedAt": "2026-12-11T11:05:23.149Z"
     },
     {
       "id": "f5f8bc03-c0ac-4e4f-bd8e-2922ae67ceae",
