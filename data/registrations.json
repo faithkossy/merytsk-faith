@@ -4527,6 +4527,23 @@
       "paymentId": "mt_1797017900438_2491b50dc10205a8",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T19:38:21.653Z"
+    },
+    {
+      "id": "1f6ce4c4-5ab0-4c2a-a27f-d42e6ef4421b",
+      "firstName": "Rex",
+      "lastName": "Philip",
+      "fullName": "Rex Philip",
+      "email": "thompsonrex916@gmail.com",
+      "phone": "+23407040026814",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "thompson91",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5ce9c033bf2c1243a941b4385b7a935e$380d78dddd35051883be0cd32cd3ba5d29fec061d587c86a18ef142e819620e42781ef607852c6fbf0cfef687a3dd96a0b133f44577fec84df683ace1deaf6c5",
+      "registrationTokenHash": "36949c86be1891e90d61559af8a655735202a4233cf9e52289cc12b240ed9408",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:42:55.056Z",
+      "expiresAt": 1797104575056
     }
   ]
 }
