@@ -3759,6 +3759,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T16:13:46.475Z",
       "expiresAt": 1797092026475
+    },
+    {
+      "id": "91a06fe9-142d-4c70-b9e9-e25634f8ecf5",
+      "firstName": "Muhammad Dahir",
+      "lastName": "Ibrahim",
+      "fullName": "Muhammad Dahir Ibrahim",
+      "email": "ibrahimmuhammaddahir05@gmail.com",
+      "phone": "+23408022313495",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "IbrahimDah",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$2041e8bc744003a80909fb17b0efe697$22ce986cdb43b4d60aba769480a35bf234077556b42e4de912e0ec6dccd72d8aa34a020dd3c8f499f7e60ddc1322cbfe73906158cc72df86c8a367ec23698d6d",
+      "registrationTokenHash": "f5404bd7dd51a321305a777d654deac552853c254e1eb82fae98a69b448dc929",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:16:36.387Z",
+      "expiresAt": 1797092196387
     }
   ]
 }
