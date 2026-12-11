@@ -4297,6 +4297,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T18:43:01.146Z",
       "expiresAt": 1797100981146
+    },
+    {
+      "id": "ed0193bf-29bc-4e7a-80fd-82ec6909983e",
+      "firstName": "Kenny",
+      "lastName": "Dolla",
+      "fullName": "Kenny Dolla",
+      "email": "kennydolla86@gmail.com",
+      "phone": "+23423470869687",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kenny",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f3ba66057d4dde341e74baa8efb0b82c$ff81c8289db0013534b9b20519e14406889203a8d76974a051a5e3b26a3b2cf47f0607947f1ce7c2aa48a21fdc6c320dc044af88181e94e51d4120fe97aadb4a",
+      "registrationTokenHash": "657daa9eadb12dcaa150c7f96512be12c689d604939f15aa8fbc0564167882f5",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:43:06.419Z",
+      "expiresAt": 1797100986419
     }
   ]
 }
