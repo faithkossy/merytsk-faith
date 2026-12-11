@@ -4789,6 +4789,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T20:21:52.960Z",
       "expiresAt": 1797106912960
+    },
+    {
+      "id": "2472694d-746d-4dfe-abb2-8e1a48678799",
+      "firstName": "Ogbnna",
+      "lastName": "Timothy",
+      "fullName": "Ogbnna Timothy",
+      "email": "timothyogbnna@gmail.com",
+      "phone": "+23408113748145",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Timothy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$56c1cd7279c36ac10d766717ff7d0615$7f667ce6c289f26584cdac54a72d7e6d5740b4e4a258ef5e0fa0a1a8b59082d17d4cab995adfee802f3c70e154f469cee8e02f0375245b54f40d9253c9c725b0",
+      "registrationTokenHash": "459bdda519b73ef6b9ea31278e17be17f0fccac83fd0a74ab51c6f98e5aa6ec2",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:21:57.741Z",
+      "expiresAt": 1797106917741
     }
   ]
 }
