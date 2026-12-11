@@ -2312,6 +2312,23 @@
       "paymentId": "mt_1796990251214_173d75b8940cb4a2",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:57:32.270Z"
+    },
+    {
+      "id": "46e31934-e130-4176-8106-fe709d225cbd",
+      "firstName": "Rizzy",
+      "lastName": "Reemah",
+      "fullName": "Rizzy Reemah",
+      "email": "khareemahjimoh@gmail.com",
+      "phone": "+23409134371576",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Reemah",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6af78d8b49ad0b4278496b87dfc3071b$d3c85ae5d6ceb57a003b54494d74059dd41fb5b66425f33f25daab891ab24c087e469cfd50236f3587d1cff4aad000746869e426e987e4e3266bbcab879a8ef3",
+      "registrationTokenHash": "b7da909a50411ff4b3f2cee64fe277ada8064a40ecc69192306759e670f2b70b",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:02:58.910Z",
+      "expiresAt": 1797076978910
     }
   ]
 }
