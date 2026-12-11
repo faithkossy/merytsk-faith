@@ -4059,6 +4059,23 @@
       "paymentId": "mt_1797012694233_82f7c7e16c72b739",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T18:11:35.287Z"
+    },
+    {
+      "id": "2a409777-beda-4f05-92a1-dc1b9f5587ea",
+      "firstName": "akinwale Joshua",
+      "lastName": "kayode",
+      "fullName": "akinwale Joshua kayode",
+      "email": "akinwalejoshua850@gmail.com",
+      "phone": "+23407047950384",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kayboy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c219c715e9c8abf69f8cf2e0a8a72f5e$e5c250bfe2776979c443f82f9565d30a731351731f218c7c62cdfb9805cb8d3c33bb87e412bbb0bdcbc79d31c9be523e19291d9e8992bf55ca92ed146cd04dd7",
+      "registrationTokenHash": "ad6464532436061fb215bf6211e3a79a5c6d333a25ecaab9f7e9c8240fec75b2",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:12:28.174Z",
+      "expiresAt": 1797099148174
     }
   ]
 }
