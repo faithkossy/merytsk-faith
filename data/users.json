@@ -379,6 +379,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T09:28:15.283Z",
       "activatedAt": "2026-12-11T14:15:41.414Z"
+    },
+    {
+      "id": "mt_user_1796999671592_ae6c4a895b94",
+      "firstName": "Rose",
+      "lastName": "Peter",
+      "fullName": "Rose Peter",
+      "name": "Rose Peter",
+      "email": "peterosetifa@gmail.com",
+      "phone": "+23409167895889",
+      "username": "rostiffa",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8df2389a3462247941a554d5a903d382$05d95bf6764ef83878d2bfeb2dcb2d618d87718bb3f6f8d5f707ef6f6830ea7c929e4ee72f54820e3ccb95fdb65c3cc240c5423c1d16895fc6c80fc3051966d6",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1796999589114_0a82d5da72a1a76f",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T14:17:07.652Z",
+      "activatedAt": "2026-12-11T14:34:31.592Z"
     }
   ]
 }
