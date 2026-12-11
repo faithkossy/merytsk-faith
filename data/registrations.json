@@ -803,6 +803,23 @@
       "paymentId": "mt_1796981419508_7527b99b1a521463",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:30:20.903Z"
+    },
+    {
+      "id": "2b1d1095-ad9a-4555-ba9a-54fc9b27e363",
+      "firstName": "Favour",
+      "lastName": "Onuoha",
+      "fullName": "Favour Onuoha",
+      "email": "favouronuoha570@gmail.com",
+      "phone": "+23408027878946",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "BigFave",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c23c092cd97683fa8d8cc381cf03a8d4$ba4e2b528078a041a9960563e1bad49e35f59a47c42140fe4865122f0abf79a788dc06062fef0ac73bef0dddc65ac0997ac6e5f2f0eddbd5b97f4fb2cd21661c",
+      "registrationTokenHash": "8b57a381508e584c6369844e7e89e92ba2110e627857c40db722b5783e6cfb81",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:30:42.717Z",
+      "expiresAt": 1797067842717
     }
   ]
 }
