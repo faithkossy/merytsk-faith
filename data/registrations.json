@@ -883,6 +883,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:32:17.197Z",
       "expiresAt": 1797067937197
+    },
+    {
+      "id": "4f8861c9-9d92-4f9a-ba40-4107eef85c13",
+      "firstName": "Musa",
+      "lastName": "Qazeem",
+      "fullName": "Musa Qazeem",
+      "email": "musaqazeem810@gmail.com",
+      "phone": "+23409037455890",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bolad",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$389721e4113c5703a51686a5f3fb8e0b$3513469021bbba20d57a57decea116b06ae77051cd912914508f00503764fc7143b28f9c0a10be6cb513f326f63a5b5ffd9aa1600dcb1111eef35fe703cd06cd",
+      "registrationTokenHash": "8f6e8597eb139156c5967d7dfcf186a0492e458c33da675e6ad7044f3a3047ca",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:32:38.356Z",
+      "expiresAt": 1797067958356
     }
   ]
 }
