@@ -3748,6 +3748,36 @@
       "createdAt": "2026-12-11T13:46:16.850Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:16:15.000Z"
+    },
+    {
+      "id": "mt_1796996890788_4f57ed92c5cfc886",
+      "registrationId": "61b7145f-9cac-4d68-b2e1-9f694fc97019",
+      "reference": "mt_1796996890788_263e6457f9",
+      "customerName": "Gift Wahid",
+      "firstName": "Gift",
+      "lastName": "Wahid",
+      "email": "giftwahid205@gmail.com",
+      "phone": "+23408139993346",
+      "username": "Gift",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6c3e2fa29a0ba987eebca33ab47fb0b3$3d989fab5c41123c517bd78c5e5eb33f83e69616864d20a1eddf7fbc5c6866b194390fb0336e6d883ff686604ae5cf16c8976e2ba1e21bd00dc24b642dec8f3f",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0625945728",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "535164ad0101108c77a10bb4948fcf1dcbb5786e42df434678a5d5a6a330c299",
+      "activation": true,
+      "createdAt": "2026-12-11T13:48:14.631Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:18:13.000Z"
     }
   ]
 }
