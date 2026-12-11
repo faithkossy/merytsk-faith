@@ -4139,6 +4139,23 @@
       "paymentId": "mt_1797013010126_f520a3e330a9d250",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T18:16:51.321Z"
+    },
+    {
+      "id": "5d743a3e-e026-4627-b5b8-38e5aa071fce",
+      "firstName": "Oluwagbemiga",
+      "lastName": "Darasimi",
+      "fullName": "Oluwagbemiga Darasimi",
+      "email": "darasimielizabeth@gmail.com",
+      "phone": "+23409074185756",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "QueenLily",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8517d4974411651533afc3d8f2db6e52$e421d5defe72cd8ce7eb882171cb10da8a29497b57365380da61b6f1b8460b1dced4822eaecb3d6cdf1d66b57a6e227733d2366bb7bd105f7ee2b2b19c166847",
+      "registrationTokenHash": "366a113aed05fdddd270887064ff63c50d05773e4f3321c4f78a2bcebc298e30",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:27:15.380Z",
+      "expiresAt": 1797100035380
     }
   ]
 }
