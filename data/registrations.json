@@ -1646,6 +1646,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:28:18.745Z",
       "expiresAt": 1797071298745
+    },
+    {
+      "id": "5a52fb7e-8853-42ee-8173-0ab4b837605f",
+      "firstName": "Chibuzor",
+      "lastName": "Emmanuel",
+      "fullName": "Chibuzor Emmanuel",
+      "email": "enicodemus31@gmail.com",
+      "phone": "+23409048023849",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nicodemus",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3cd65466cb4d80af492453dbe23a538b$3c6e65a994a4625559535156dac28bb8fb2b03ed085f9000e4711eab6a833c1355a7459bf2046c5ba044b9c74238402141d17603b1836f7656b08d986ca91f24",
+      "registrationTokenHash": "3f107d851b70d3fb761666e73ce58ab3417c273bc910b92c96759cccb42de169",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:28:24.365Z",
+      "expiresAt": 1797071304365
     }
   ]
 }
