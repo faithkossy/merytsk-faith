@@ -499,6 +499,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T18:35:19.829Z",
       "activatedAt": "2026-12-11T18:38:18.556Z"
+    },
+    {
+      "id": "mt_user_1797016382746_ebe5706b59c3",
+      "firstName": "Promise",
+      "lastName": "Wil",
+      "fullName": "Promise Wil",
+      "name": "Promise Wil",
+      "email": "promiser125@gmail.com",
+      "phone": "+23409052991796",
+      "username": "Promise",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6c7ee3cb1ec70512a6991c4fe987de93$f445896b388ea01136ec126620e897d481d21554d58818b2a358b59c6cda6fcfd2d7ec225268bbbcc1b4d8f91b183911231b7ebc536aa56fa522b0708ba71760",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797016297114_bfa15e9ae02ca9c0",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T16:38:30.093Z",
+      "activatedAt": "2026-12-11T19:13:02.746Z"
     }
   ]
 }
