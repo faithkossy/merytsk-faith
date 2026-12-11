@@ -419,6 +419,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T15:19:40.874Z",
       "activatedAt": "2026-12-11T15:25:28.823Z"
+    },
+    {
+      "id": "mt_user_1797004895067_c76da0e45e6b",
+      "firstName": "Adewuyi",
+      "lastName": "Olawumi",
+      "fullName": "Adewuyi Olawumi",
+      "name": "Adewuyi Olawumi",
+      "email": "blissfulbites46@gmail.com",
+      "phone": "+23409055105408",
+      "username": "Adewealth",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9b4d46483374a054f8d7f0a282997a68$fcc369008af70ba85e8b64bf5d8ffc0a13d33b42019cdaadad0ba0949646d855643d5b55e28169bf27eb2eeaabeefdf610567680c5e7780b125a5475f814b02b",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797004805743_8f75ae4fe8634a0f",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T15:54:53.946Z",
+      "activatedAt": "2026-12-11T16:01:35.067Z"
     }
   ]
 }
