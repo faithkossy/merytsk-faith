@@ -3383,6 +3383,36 @@
       "createdAt": "2026-12-11T13:10:44.820Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T13:40:44.000Z"
+    },
+    {
+      "id": "mt_1796994830222_5eefcbb65fcb5e36",
+      "registrationId": "c6b759d4-3670-4bb8-971d-198f67aedcd4",
+      "reference": "mt_1796994830222_6f685e3b7c",
+      "customerName": "Asekun Oluwanifemi",
+      "firstName": "Asekun",
+      "lastName": "Oluwanifemi",
+      "email": "asekunnifemi2020@gmail.com",
+      "phone": "+23407045471110",
+      "username": "niffex",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$214f7617cd04e7f208a6b271a35fb6ca$393c26c5a1fb81b28e432cc8cd4a488b3abbc8319168c7cc16da985b8507bf3a2ba212564bfba1508c172c31e68ba3d067d938baea69f0f322ffe7aebad4142b",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3817124758",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "098c8195d0c65370ccb7278ec259f44b41c14216f46d69bbbb447f8cc74ccdf6",
+      "activation": true,
+      "createdAt": "2026-12-11T13:13:51.604Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T13:43:51.000Z"
     }
   ]
 }
