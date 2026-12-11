@@ -4772,6 +4772,23 @@
       "paymentId": "mt_1797020498911_42cc6e32689a0985",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T20:21:40.432Z"
+    },
+    {
+      "id": "84349f5f-f8a4-4df2-9dc5-b50d4ee8b515",
+      "firstName": "Erikan",
+      "lastName": "Asuquo",
+      "fullName": "Erikan Asuquo",
+      "email": "asuquoerikan166@gmail.com",
+      "phone": "+23409116420443",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kagami",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0f700456e93b09c28228519d8363d432$d908a6e42b1d607720b3d48d51306be7cc4804c3570ef6b8d0bc3e14fe813445ce87546cb9283b900e3b8d39fa2bf0b3bfb6dc091aeae8c30c15032b120d0a5c",
+      "registrationTokenHash": "18de14dd60dd0fd787431e17d2a5d4968989de321bdb35ed25cac612e3d9919e",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:21:52.960Z",
+      "expiresAt": 1797106912960
     }
   ]
 }
