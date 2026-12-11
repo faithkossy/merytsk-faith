@@ -3039,6 +3039,23 @@
       "paymentId": "mt_1796998054404_506a3054f3e7561d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:07:35.725Z"
+    },
+    {
+      "id": "0cd138b7-a77f-4814-9496-f983208d4e2a",
+      "firstName": "Isaac",
+      "lastName": "Oboseaye",
+      "fullName": "Isaac Oboseaye",
+      "email": "omozogieomon8@gmail.com",
+      "phone": "+23408072699902",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "IB2011",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$314ecee417c85ab1971e7b4f0757f52a$4d7b7dfc8ff621184cded651d98f0d30670fd5d14912817edf0803f770df0a56bcba1194bc159762c232666b7f086b107f7f87b9702fca87fc675c5193e3acc5",
+      "registrationTokenHash": "f1210ea55a495a31e9a634b28c49c9cd5a0ac826081ce11ac547aadad4ab159f",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:11:48.800Z",
+      "expiresAt": 1797084708800
     }
   ]
 }
