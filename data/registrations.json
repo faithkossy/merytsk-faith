@@ -1074,6 +1074,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:40:31.983Z",
       "expiresAt": 1797068431983
+    },
+    {
+      "id": "f0f0fd6a-ace4-4b6b-b56b-ff01f4c564fc",
+      "firstName": "David",
+      "lastName": "Nodiana",
+      "fullName": "David Nodiana",
+      "email": "davidnodiana50@gmail.com",
+      "phone": "+23409021825271",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "David1234",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$00b30e58ad139470352a887b2efbda01$f063d31ea8fa5467d6fdb7a61d079ec2cca1477e18b53870b6732f28a9cdf491b64dea1ffa2df541967b5f7bac73322fa997a10d58250f86dc4addf158b6fde3",
+      "registrationTokenHash": "78be8bd7c357454361321708a78ad8c39b8222c873b8762bc9eb74254e26c1aa",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:40:53.853Z",
+      "expiresAt": 1797068453853
     }
   ]
 }
