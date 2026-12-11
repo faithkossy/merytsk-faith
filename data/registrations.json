@@ -1515,6 +1515,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:17:12.901Z",
       "expiresAt": 1797070632901
+    },
+    {
+      "id": "44407bb5-1021-44c0-8c55-9cc042cdb354",
+      "firstName": "Chiagozie",
+      "lastName": "Paulinus",
+      "fullName": "Chiagozie Paulinus",
+      "email": "chiagoziepaulinus007@gmail.com",
+      "phone": "+23408162285450",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mamimarz",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f0c6a70f7ba0668a0e33cfebba44f2b9$8fa4332a199ef90b4acf5300199bf13860c44ae49c2f13683d14d59e99dc2921fec396269b3c9f397a092be0eaf1c4926596d99c6d74bd4d771a4059c6d2064c",
+      "registrationTokenHash": "4c18182537e33ff06594e3df820b8771a34a9552f7fbe59c2ce697485e51ff30",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:18:01.276Z",
+      "expiresAt": 1797070681276
     }
   ]
 }
