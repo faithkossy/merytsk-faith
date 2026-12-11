@@ -2333,6 +2333,23 @@
       "paymentId": "mt_1796990585933_a31cc1207791ca2c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:03:07.113Z"
+    },
+    {
+      "id": "3457b1ff-a29e-4c8a-a9ef-571c2a97c90b",
+      "firstName": "Blessing",
+      "lastName": "Akpofure",
+      "fullName": "Blessing Akpofure",
+      "email": "akpofureblessing35@gmail.com",
+      "phone": "+23408112376052",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Justbless",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$52f2dd2c3b9bcfd282932986cfe014b6$9c831c438b816159cec4a5a35f8d8ec5e03b036d03019cd5abb3e82b52648d3a9a6cafb2ef81497623edcede9aba53dd3b168bc1d37d90fe1925f9a4f1d313b2",
+      "registrationTokenHash": "4c84b94b1335b3eac2cf4a3d9209959ddc4df8fc46954b4c3eb857de0e1e5c7f",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:04:29.485Z",
+      "expiresAt": 1797077069485
     }
   ]
 }
