@@ -2078,6 +2078,23 @@
       "paymentId": "mt_1796987093516_d3eaab8dc7ebc18d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:04:55.186Z"
+    },
+    {
+      "id": "06aa9b00-bb83-4fae-a0a8-866951e09bf2",
+      "firstName": "Nwankwo",
+      "lastName": "Chukwu",
+      "fullName": "Nwankwo Chukwu",
+      "email": "nwankwomakuochukwu359@gmail.com",
+      "phone": "+23407034629178",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Buggysmart",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$72549f04aa59c1d1f04a2f2e6b06dfb8$09e99c70f8af983d0652c59a0e7d49de19bce66923d5b888c9d427a6e04f71e91231ab05b1ed48509c08d3bf41e33f6a6a9a97653746476e95264b95e2d1c1e4",
+      "registrationTokenHash": "86cfcf706d726450dca957d83aa9339d47bc340eece5c10b1915fbbe70b9517e",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:06:43.240Z",
+      "expiresAt": 1797073603240
     }
   ]
 }
