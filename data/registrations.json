@@ -4946,6 +4946,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T20:50:41.741Z",
       "expiresAt": 1797108641741
+    },
+    {
+      "id": "6c69f4f5-767a-4dcb-b256-6d110050d719",
+      "firstName": "Peter",
+      "lastName": "Testimony",
+      "fullName": "Peter Testimony",
+      "email": "petertestimony138@gmail.com",
+      "phone": "+23408126813729",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "lecutti73",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$2a901bc9df21a26710f2d4ec1bd37318$143d54bfda1813d4e922136d5b84094d2bc69b7d55fd2240077c8c75bc24e1bdc18d369a987ee6dfe9f399b7ca639f4e0b3b98dc275ae09f16015b07d35c78d8",
+      "registrationTokenHash": "1c52c4018e4de0bc29922ad86f31ce43f0b8d175021ddc2af496793fa4c47ef1",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:51:18.753Z",
+      "expiresAt": 1797108678753
     }
   ]
 }
