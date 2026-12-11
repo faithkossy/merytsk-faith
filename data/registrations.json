@@ -3500,6 +3500,23 @@
       "paymentId": "mt_1797002353186_8c46e9388a3929a9",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:19:14.138Z"
+    },
+    {
+      "id": "534fa9af-dd03-439d-8321-fe9342736711",
+      "firstName": "sam",
+      "lastName": "love",
+      "fullName": "sam love",
+      "email": "samlove.miguel@gmail.com",
+      "phone": "+23408036533822",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "sammylove",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$40d2f87f3efe447e3f9b8ad36d40058a$ec8ab0bd0d400c2d3ab283585a1cf7ffd25808fc793530427308a04ef087c58c86a85f5312c5185f6947d2f09b27d14f01fa9f9ac004e65a626d52b356a05b98",
+      "registrationTokenHash": "9fcf6f5a3f603b73064aba3fb4e110f7e09f294a454ca60fa756b316ce49ade3",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:19:40.874Z",
+      "expiresAt": 1797088780874
     }
   ]
 }
