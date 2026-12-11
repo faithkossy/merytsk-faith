@@ -4156,6 +4156,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T18:27:15.380Z",
       "expiresAt": 1797100035380
+    },
+    {
+      "id": "d21acc01-7139-4fdf-9ae0-6485f3addba9",
+      "firstName": "Mbah",
+      "lastName": "Ngozi",
+      "fullName": "Mbah Ngozi",
+      "email": "ngozimbah3302@gmail.com",
+      "phone": "+23408162811579",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "LadyNG",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$877997b3bcae95ed121972e1119a6fb1$6e11978e60fb1207b8188571c8a4bbc46942483c454995ff2adc648da788eb8be8193eced2506857c62ba20bfdc2faad645d2e4a7e950d181d6591ba540b3196",
+      "registrationTokenHash": "0a219b6962139296cf33bf596f7576ebf1a23b4c748531b589f532d251ed4b9d",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:27:23.041Z",
+      "expiresAt": 1797100043041
     }
   ]
 }
