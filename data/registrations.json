@@ -2731,6 +2731,23 @@
       "paymentId": "mt_1796994062671_ed3f78841ea0bbe6",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:01:04.314Z"
+    },
+    {
+      "id": "2f6c8e3f-64ab-47b5-b059-1fef3fb03e72",
+      "firstName": "David",
+      "lastName": "Sunday",
+      "fullName": "David Sunday",
+      "email": "godsbelive3@gmail.com",
+      "phone": "+23408169763577",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Davioo333",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$09c9e3ee58842ae50efb82a6236d4ee8$654c6a0e36bc05461514b18d0c06ab6f8389f4f989e416b554ef0bc3fa4f71ee562b94791bd3a84d429a795dc6f6ab358ba32c55631a1fb3997de4a2fbe35c11",
+      "registrationTokenHash": "82ca19b5eaefe7bc0afed175a320deda391c0564467b654500189f555c73979b",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:03:05.962Z",
+      "expiresAt": 1797080585962
     }
   ]
 }
