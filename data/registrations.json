@@ -2270,6 +2270,23 @@
       "paymentId": "mt_1796989536776_cbbd794e7c80eec9",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:45:38.197Z"
+    },
+    {
+      "id": "02ee5d65-eb8a-4032-857c-9d2bb4f79dde",
+      "firstName": "Akinfenwa",
+      "lastName": "Favour",
+      "fullName": "Akinfenwa Favour",
+      "email": "asakeademi1234@gmail.com",
+      "phone": "+23409055756700",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Favy002",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7d5e5a5d3851fd9cb68bacb6aa494883$bd14b4eb6459f7e9df0453f70aabec8ad88890c7543b853b163102cf09157e8498de97a72ed8d20fca6bb5007e6dbdfac7e26886235717773bafb4e55ab878eb",
+      "registrationTokenHash": "157813f1dddceee2f1c0e8cd6c9f3c1900d55029ee8091f7412c8572d5563f3f",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:51:00.607Z",
+      "expiresAt": 1797076260607
     }
   ]
 }
