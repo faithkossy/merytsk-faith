@@ -5545,6 +5545,23 @@
       "paymentId": "mt_1797030608251_f6a8e7d68690fe92",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T23:10:09.441Z"
+    },
+    {
+      "id": "3e9f452f-6a36-482e-98ad-0a2d1ec5c4e3",
+      "firstName": "Maris",
+      "lastName": "Sidi",
+      "fullName": "Maris Sidi",
+      "email": "dirisusidi@gmail.com",
+      "phone": "+23408131667496",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Dirisu",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$885366594be4de8c1375e1846ecc3f5c$acef18c675047394e290e3b0314cb6cadb48c5e97fd8998f34dbb6751a3c9421249e9a3a88aa297d17ee38732d70c640d750641d0a81e480164443ac286bd18a",
+      "registrationTokenHash": "f57d7c3f38497acf3e4b55df07ebceb0f77588ae35ac8139451d6aacb66e29a9",
+      "status": "pending",
+      "createdAt": "2026-12-11T23:14:20.914Z",
+      "expiresAt": 1797117260914
     }
   ]
 }
