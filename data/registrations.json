@@ -5183,6 +5183,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T21:49:12.384Z",
       "expiresAt": 1797112152384
+    },
+    {
+      "id": "70774f63-7d12-4b53-a01c-d7199e29300e",
+      "firstName": "COMMISSION",
+      "lastName": "Samson",
+      "fullName": "COMMISSION Samson",
+      "email": "commissionsamson1@gmail.com",
+      "phone": "+23409160889003",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "commission",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7c56e7b1b7214885446ec62441cb30c0$8c7148dd2b44fcb4be4559fec967bdc31844efebf26415e2ce9ba25a3d5a039ba798e697160ca49494f52f31f896a2263bf9c74008fcdb838c9bd7539edde4e3",
+      "registrationTokenHash": "3cd484d46dc85b68c49d91814ecd1ab58ce108477a471cbfb02311292416dc93",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:50:12.133Z",
+      "expiresAt": 1797112212133
     }
   ]
 }
