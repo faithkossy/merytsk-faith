@@ -5480,6 +5480,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T22:43:23.391Z",
       "expiresAt": 1797115403391
+    },
+    {
+      "id": "b7a3d5c8-21f9-48ad-8af5-d631d962d945",
+      "firstName": "Jelex",
+      "lastName": "Ambriee",
+      "fullName": "Jelex Ambriee",
+      "email": "jolexambriee@gmail.com",
+      "phone": "+23409126723565",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Jolex",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7a002583ea4fe6f4b7f9392c310d04f5$b38a4601eb8f5f22ae012ec5d46834f54f431560499084c4d2cfbdac20e42f76eecfc63a0409a0c78e05048c65418fecbcb277b94827a43a5bffa40d4462c3dc",
+      "registrationTokenHash": "3a13cd64a21b720543107d46d66906b398ee1ba7ddd4327ea7f2ec7946adbbef",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:59:16.993Z",
+      "expiresAt": 1797116356993
     }
   ]
 }
