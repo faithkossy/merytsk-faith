@@ -1841,6 +1841,23 @@
       "paymentId": "mt_1796986360150_3a13133107f2f8dd",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:52:41.588Z"
+    },
+    {
+      "id": "09af7b1a-12c9-47c5-989e-8d2a7fde12ca",
+      "firstName": "Bidemi",
+      "lastName": "Oyenike",
+      "fullName": "Bidemi Oyenike",
+      "email": "oladelezaynab1@gmail.com",
+      "phone": "+23408085225499",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "zsquare",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b67637f486eac583f0f8500ccc71a837$cfd8c95729364ec93a21bd2bcec58850738f122a942dba14e8ee1ec0c4b040e3b9f5e317181deba8c4d807b5339cfb61a5f21d118b603ebae5feed2a1d022dab",
+      "registrationTokenHash": "7de3a7bf0b2f8306f6977d3be9c23d2686a467f7bd3201b0667139700e1a785d",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:53:06.922Z",
+      "expiresAt": 1797072786922
     }
   ]
 }
