@@ -975,10 +975,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-11T23:28:42.031Z"
+        },
+        {
+          "id": "earn_upload_1797031828349_25uxczocuu",
+          "reference": "upload_2026-12-12_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-11T23:30:30.396Z"
         }
       ],
-      "total": 4280,
-      "updatedAt": "2026-12-11T23:28:42.031Z"
+      "total": 5370,
+      "updatedAt": "2026-12-11T23:30:30.396Z"
     }
   }
 }
