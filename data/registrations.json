@@ -1142,6 +1142,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:50:23.138Z",
       "expiresAt": 1797069023138
+    },
+    {
+      "id": "5cfb1fb3-e53f-48df-9a00-defa715569a0",
+      "firstName": "Jennifer",
+      "lastName": "Donald",
+      "fullName": "Jennifer Donald",
+      "email": "jenniferdonald862@gmail.com",
+      "phone": "+23409022401600",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Jennifer",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ea57bbace8b965c6f1f3f3457526c044$46db421bc47f4506a017e5a9577090ac9ed77d4650feac6acf870643abfedb0d0ebc6961c9aadb626348c4f17a3914d6c7d5e955f61caec6d1a27ca1829e2b10",
+      "registrationTokenHash": "f87b66b2bca2572780b7fa2f3dd38d30fa2a8d4e5464a700f6a5a7bed7bca7ae",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:50:25.554Z",
+      "expiresAt": 1797069025554
     }
   ]
 }
