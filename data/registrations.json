@@ -4017,6 +4017,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T18:06:57.736Z",
       "expiresAt": 1797098817736
+    },
+    {
+      "id": "28a76ea3-edb9-4fb8-9f95-d8f30b05ab43",
+      "firstName": "Amadi",
+      "lastName": "Destiny",
+      "fullName": "Amadi Destiny",
+      "email": "destinyamadi044@gmail.com",
+      "phone": "+23409133827653",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "destinyvib",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$43f85ff74d4bb36e0b64b73baf212b3b$30b161498f4b12a7fc70bae441241cad5c408743724a059a7d9d463449b4846d60f1e099404d98c6599819f8bc9ec4483013d2b1e365442ef79f8c7a57b74036",
+      "registrationTokenHash": "7a6401ec4e23c745335f980d32fb0276ac5aec418282c57e3240d99fba4f1c10",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:07:06.062Z",
+      "expiresAt": 1797098826062
     }
   ]
 }
