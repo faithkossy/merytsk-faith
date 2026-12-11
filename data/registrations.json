@@ -3361,6 +3361,23 @@
       "paymentId": "mt_1797000444324_68f8678a34a3aa3b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:47:25.714Z"
+    },
+    {
+      "id": "aa0619c4-b598-4b13-bfc9-8597d8d21b4c",
+      "firstName": "Joy",
+      "lastName": "Ibe",
+      "fullName": "Joy Ibe",
+      "email": "joyibe871@gmail.com",
+      "phone": "+23409076585885",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Joyibe1234",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0ee54d1f4c246ce530da0da931a90561$afa2946cf5ca0820489b02894b198d3bc9c18e201b3f55b8058dec9513f1fb683aade3cc3a7e568f46a73ff576b225b2a95c9a5636225af97f59606279eb8b26",
+      "registrationTokenHash": "aad7648283e9c93fa045465cad4900489814f74f7dd7be6883fea847f7aac737",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:50:11.567Z",
+      "expiresAt": 1797087011567
     }
   ]
 }
