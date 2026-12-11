@@ -1342,6 +1342,23 @@
       "paymentId": "mt_1796983770643_147f6f0738f9ea52",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:09:31.767Z"
+    },
+    {
+      "id": "c343a83a-253d-4b26-a26a-1a12ae02f1f6",
+      "firstName": "Nasiru",
+      "lastName": "Muhammad",
+      "fullName": "Nasiru Muhammad",
+      "email": "myselfchaeunwoo@gmail.com",
+      "phone": "+23408101098566",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nasiru0810",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$91423c2cc4520fb79c2f46df19c1499d$3f43f360b8ceaa12e057c6da7d5f41a281cf2ced90afffb11b50e1cbacd91d03acaf0d2c94ec19cf52ef559b6bd2cb5af16f1c43a8955e88220d450e7b39d9c8",
+      "registrationTokenHash": "6ebf4ef7ae9e5f575219c64a0e69d2c34878cf3ad4d7d1c77d9082636c0b1d27",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:09:37.931Z",
+      "expiresAt": 1797070177931
     }
   ]
 }
