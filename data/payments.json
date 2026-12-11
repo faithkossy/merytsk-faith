@@ -6038,6 +6038,36 @@
       "createdAt": "2026-12-11T19:39:06.157Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T20:09:05.000Z"
+    },
+    {
+      "id": "mt_1797018297269_5a561841e5408e97",
+      "registrationId": "1f6ce4c4-5ab0-4c2a-a27f-d42e6ef4421b",
+      "reference": "mt_1797018297270_c96f450ffe",
+      "customerName": "Rex Philip",
+      "firstName": "Rex",
+      "lastName": "Philip",
+      "email": "thompsonrex916@gmail.com",
+      "phone": "+23407040026814",
+      "username": "thompson91",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5ce9c033bf2c1243a941b4385b7a935e$380d78dddd35051883be0cd32cd3ba5d29fec061d587c86a18ef142e819620e42781ef607852c6fbf0cfef687a3dd96a0b133f44577fec84df683ace1deaf6c5",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0033058621",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "6cbffb0aaf2b804987e9b15b83225290af765fd72d945d0c8bfc434167b53ebe",
+      "activation": true,
+      "createdAt": "2026-12-11T19:44:58.516Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T20:14:58.000Z"
     }
   ]
 }
