@@ -2795,6 +2795,23 @@
       "paymentId": "mt_1796994637750_a46f04b4cc343541",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:10:38.922Z"
+    },
+    {
+      "id": "20507164-7a8c-40bf-989f-ee37917cda13",
+      "firstName": "Nwajiobi",
+      "lastName": "Rita'",
+      "fullName": "Nwajiobi Rita'",
+      "email": "ritanwajiobi9@gmail.com",
+      "phone": "+23408066295603",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "blossomchi",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$df36de5df1bf0a68994adcf541c92349$ea504c4ebb543c86d5b24f8113595f40c2ebc2ddbe7a25f56e48e3f395c5407968c905472c2bb62b403f4de7e0674046d9721dc34c7c4d0c507c9e860eb8577a",
+      "registrationTokenHash": "a94e96f4f8332b0b954b363f69ae9b872f5696d1d751433f0fe6f61567c8467b",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:11:13.818Z",
+      "expiresAt": 1797081073818
     }
   ]
 }
