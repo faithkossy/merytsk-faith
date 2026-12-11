@@ -2388,6 +2388,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:08:43.624Z",
       "expiresAt": 1797077323624
+    },
+    {
+      "id": "35259dd5-64f7-4286-aada-a2d5e3f676f7",
+      "firstName": "Farida",
+      "lastName": "Musty",
+      "fullName": "Farida Musty",
+      "email": "haryomhide76@gmail.com",
+      "phone": "+23408128567485",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "faruda",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$22300944dcbb68e524a7d750050fe4e9$8be0fd79ff7755e28b914aec4e24f93febc8e023088f06af435adde2d34906cf2848b911238ec4813124fa56ce022c4c8936bd6f0517537c6e3e5800bf04bc2e",
+      "registrationTokenHash": "10eebf0a41f9ea1fef303162efddd7e9599cb591ba696d98c4cc02239895ba27",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:09:30.556Z",
+      "expiresAt": 1797077370556
     }
   ]
 }
