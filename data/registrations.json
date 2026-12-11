@@ -866,6 +866,23 @@
       "paymentId": "mt_1796981500768_77ec136a30c2c359",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:31:41.928Z"
+    },
+    {
+      "id": "0d70620e-7c05-4c41-b304-c63bacb5b97d",
+      "firstName": "Jacob",
+      "lastName": "Godswill",
+      "fullName": "Jacob Godswill",
+      "email": "jacobgodswill968@gmail.com",
+      "phone": "+23408166306424",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "god123",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d231708e7c076ef288887a25fc3702ba$c3bfd0e628ab1c8704b26039e9ba2aa4a94178e55923594e7cd72ddff83e97c262d778ea1e64e59fbc161b72915da0bcb024a75d857662f56e66baa54b6aa9d5",
+      "registrationTokenHash": "313b934a221eeead47b383c705ef79d26f629ae776c79294d4eb7f9d0ab8480d",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:32:17.197Z",
+      "expiresAt": 1797067937197
     }
   ]
 }
