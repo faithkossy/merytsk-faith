@@ -2354,6 +2354,23 @@
       "paymentId": "mt_1796990684414_5aaed05783ae8bca",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:04:45.644Z"
+    },
+    {
+      "id": "fdb0f99c-4069-4069-b18d-f4b0f6b64937",
+      "firstName": "Happiness",
+      "lastName": "Matthew",
+      "fullName": "Happiness Matthew",
+      "email": "happinessmattew154@gmail.com",
+      "phone": "+23408088393650",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Happiness",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$51f96fb771f8d18577dd98de62f9ffde$03e7c7c6f282332f310ae6e0a50ee4e147a8c67f2b6fef02ca74d1234c4fb48e621296d9195aec4ea1729c39233f9f9ceeeb110884a3d782e3ef86d10f959319",
+      "registrationTokenHash": "d2fa2cff0bcdb8cde4b44902f6e539bc542c48e6503e5b7498fcf4be226067bd",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:04:52.070Z",
+      "expiresAt": 1797077092070
     }
   ]
 }
