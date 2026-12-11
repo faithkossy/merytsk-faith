@@ -441,6 +441,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:41:05.579Z",
       "expiresAt": 1797064865579
+    },
+    {
+      "id": "f862c6f7-0a17-41ac-938d-6554025d7466",
+      "firstName": "Toheeb",
+      "lastName": "Yisa",
+      "fullName": "Toheeb Yisa",
+      "email": "yisatoheeb2007@gmail.co.com",
+      "phone": "+23407060713599",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "teeboy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d5182bcb95cadea4090e8d8f2d3c4b48$6ad45cf792b3947d018fea0d682f0119ce82d68c3d7b31458641995eb92337938b89e6ac78cf21682245270e6cbdc21fa2661d5916f85bb45eaf44e41fe1b0a4",
+      "registrationTokenHash": "432b892b7411bd91baabb072b845dc675d86d3096bd169fead147583489fe43e",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:41:58.374Z",
+      "expiresAt": 1797064918374
     }
   ]
 }
