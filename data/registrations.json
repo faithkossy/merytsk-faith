@@ -4709,6 +4709,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T20:12:25.429Z",
       "expiresAt": 1797106345429
+    },
+    {
+      "id": "2acd1e4c-4667-49fc-b0a0-4eaa6e078c83",
+      "firstName": "Victoria",
+      "lastName": "Umar",
+      "fullName": "Victoria Umar",
+      "email": "v57370813@gmail.com",
+      "phone": "+23408154555967",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Vicky",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$2cf28c06f53df0e5c90faf99423bf3ea$5aa852c8c52d7e089ef17ccfde1083592583c12c5f3e06d7138f72835b9591519452ddb29b9c38122823700af78880a3275dc6bada353840482443bbc6dcef6c",
+      "registrationTokenHash": "c8dc3d2b6690e7aa036fc8e8e81a737131dfa6aa7078f8302166ef4a78bf1fc3",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:17:09.382Z",
+      "expiresAt": 1797106629382
     }
   ]
 }
