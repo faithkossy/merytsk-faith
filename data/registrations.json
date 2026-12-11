@@ -3479,6 +3479,23 @@
       "paymentId": "mt_1797002180541_c13323eb54e08b8d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:16:21.960Z"
+    },
+    {
+      "id": "d487c3aa-ad89-4ec9-b54c-dccfe652d59c",
+      "firstName": "SIDIYA  SUNUSI",
+      "lastName": "SHARIFF",
+      "fullName": "SIDIYA  SUNUSI SHARIFF",
+      "email": "sidiyasunusishariff@gmail.com",
+      "phone": "+23408100246234",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "SIDIYA0024",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0870c5f717232b4b61deaa47ad69d391$f9dda84e80d87e7eeed19c9abddaae9af4e86d7e07f6abe6186004d338411ab4b98a67302d76de314a2911bc458f4944c6ba9d844422b7b3c1a3ec9f7997e8e6",
+      "registrationTokenHash": "6a0b86bfb2ffa3c88050e020612a3874e5dbbf88b31339a6ce6cc0e2cab8a23a",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:18:01.758Z",
+      "expiresAt": 1797088681758
     }
   ]
 }
