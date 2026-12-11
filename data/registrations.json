@@ -3619,6 +3619,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T15:48:21.468Z",
       "expiresAt": 1797090501468
+    },
+    {
+      "id": "d713b5da-7327-480e-bf53-0d1b0eac8ded",
+      "firstName": "Sandra",
+      "lastName": "Eseleose",
+      "fullName": "Sandra Eseleose",
+      "email": "azibasandra11@gmail.com",
+      "phone": "+23408169205124",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sandy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1aee28129a6fc3f99d9e650691c54b9d$aa9deef6a561bf2d1237e54e88ae925ad94080f7137e4e57e978c8d71e5dc6f0d897988e3e0fe918a3d00ddd0e1bc603ac262337fdb7c91cd6bc2e72c6ec4aa3",
+      "registrationTokenHash": "dd0e5126e2a256c9c07701b3fad44bf75dfb29ce62b4980e46814f015cba84af",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:53:53.379Z",
+      "expiresAt": 1797090833379
     }
   ]
 }
