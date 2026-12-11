@@ -3316,12 +3316,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "f8e89c8631a7680b6b7bd77e21a8544f86bf053cfcca5aa22d7ebfdc1b90c873",
       "activation": true,
       "createdAt": "2026-12-11T13:10:29.603Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T13:40:29.000Z"
+      "activationExpiresAt": "2026-12-11T13:40:29.000Z",
+      "supersededAt": "2026-12-11T13:10:44.820Z"
     },
     {
       "id": "mt_1796994637750_a46f04b4cc343541",
@@ -3352,6 +3353,36 @@
       "createdAt": "2026-12-11T13:10:38.922Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T13:40:38.000Z"
+    },
+    {
+      "id": "mt_1796994643710_9e3e854628bccc3f",
+      "registrationId": "6bacd2dc-5b8b-4f21-b56f-9365449f1744",
+      "reference": "mt_1796994643710_faa52d9680",
+      "customerName": "Kingsley Vincent",
+      "firstName": "Kingsley",
+      "lastName": "Vincent",
+      "email": "lowkeylegend40@gmail.com",
+      "phone": "+23408087650034",
+      "username": "kingvin1",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$fbdc255a3ef5d58ae5ae1a023384bf14$6d097e231082b7e1373e6b767eb952a6585eb7673d69d7011b877ba98b64d477002821a7455480dc9c85820711aed0e9facc7a41f9875536951afa5cb5d78c13",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3814644763",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "9809b5178eacce304b091be06c50388a75b14459227f0bbd21d78a987ac321a5",
+      "activation": true,
+      "createdAt": "2026-12-11T13:10:44.820Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T13:40:44.000Z"
     }
   ]
 }
