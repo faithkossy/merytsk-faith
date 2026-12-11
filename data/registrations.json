@@ -5357,6 +5357,23 @@
       "paymentId": "mt_1797027481181_e2e970aba07ddfb4",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T22:18:03.923Z"
+    },
+    {
+      "id": "08ff24ef-b015-4eb8-a6f8-bf4b1d29aefc",
+      "firstName": "Kayden",
+      "lastName": "Bliss",
+      "fullName": "Kayden Bliss",
+      "email": "afachichii@gmail.com",
+      "phone": "+23408100474203",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kaydenblis",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d102d26817a9d06b1e78a24b750007d1$242b620ed8814c05401e97b1767de24f3b4b7e7adce6f766a66837a9a10f3a0004a4ab21315717f9262068331271c0456592c33ff7a17265bcc1ebe67583c186",
+      "registrationTokenHash": "51600b71740d9f3ea7e5d514802b581b01b1a603f1e15a51cd2bcb262a362281",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:19:29.210Z",
+      "expiresAt": 1797113969210
     }
   ]
 }
