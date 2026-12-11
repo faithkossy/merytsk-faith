@@ -3653,6 +3653,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T15:54:53.946Z",
       "expiresAt": 1797090893946
+    },
+    {
+      "id": "09128a6e-91a6-4d4d-ba60-36bfebdfa41c",
+      "firstName": "Ominyi",
+      "lastName": "Francis mbam",
+      "fullName": "Ominyi Francis mbam",
+      "email": "ominyifrancismabm@gmail.com",
+      "phone": "+23408161595810",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Francis00",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7aa9c036613fd4979d2594b94904d9a7$682ad4540c59a6d87f884a35b846e5956069b10ab78e762b7997f7546f1a1ff2e13a7bea0039adf3bf2e200bacc958bec827ba05973909ea30f49f88e572347a",
+      "registrationTokenHash": "8def7b31b3b71e1b5b899422489bca27a9b8b494a8a00d51372c9583f25eb540",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:55:56.669Z",
+      "expiresAt": 1797090956669
     }
   ]
 }
