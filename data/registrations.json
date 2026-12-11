@@ -1108,6 +1108,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:45:35.194Z",
       "expiresAt": 1797068735194
+    },
+    {
+      "id": "972d431e-768e-42ff-af3a-d046b55cd904",
+      "firstName": "Coach",
+      "lastName": "Endy",
+      "fullName": "Coach Endy",
+      "email": "enduranceedem91@gmail.com",
+      "phone": "+23408104274458",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "CoachEndy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6f0280f33fe0be9f14f5decf1282ca61$8ce91bf73094972340ad4a33a759d61290b5ef646ecafa359d1ea646844e8fd178539ff49d7c73661b73390657f7a7521f24a94912c8e471c2ff4572f87bb6ff",
+      "registrationTokenHash": "bacc5aae71f56ae39938792382a9a3b98af882739fb120592655c9a7cbebea83",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:46:34.947Z",
+      "expiresAt": 1797068794947
     }
   ]
 }
