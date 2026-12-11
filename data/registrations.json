@@ -1283,6 +1283,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:03:35.978Z",
       "expiresAt": 1797069815978
+    },
+    {
+      "id": "13aaebfc-26a0-490a-b0ff-afd7cd2e5f4a",
+      "firstName": "Praise",
+      "lastName": "James",
+      "fullName": "Praise James",
+      "email": "dicksonpretty0@gmail.com",
+      "phone": "+23409135514267",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "jp",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3a77e54a93004060a9442d085bb06b1d$aa1d4b1828c633063207afcf0c8fe54f06ebc113c0ccca97582c7fcc31649ca808e530c229c20fe859c91facd033375df569b0e6028a33a29f13fa3b93a10792",
+      "registrationTokenHash": "1922e664c2784f09922b70e3a4bea55ca9cf27f609be4525229e4b978185be20",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:03:47.210Z",
+      "expiresAt": 1797069827210
     }
   ]
 }
