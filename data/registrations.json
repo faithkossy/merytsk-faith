@@ -917,6 +917,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:32:48.483Z",
       "expiresAt": 1797067968483
+    },
+    {
+      "id": "1f17d7c4-c6aa-4c3d-a48b-bf7b4fe40874",
+      "firstName": "Munachi",
+      "lastName": "Esther",
+      "fullName": "Munachi Esther",
+      "email": "munachichristian307@gmail.com",
+      "phone": "+23407070938852",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "munachi",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$701bd26dcac0a739abafd78cb7224090$8d33eee7d0a809b1b3d29b935260131cec72de4138f9d191584eab5fa55f40ab1537198c320551af6957e29c3a92e38fabfa21500b34dd78ea4adce42573f3b7",
+      "registrationTokenHash": "29300ccb99be5e22d53c3bba46c81a0955fe1acf7b0cca14ad10ce3465151329",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:32:57.317Z",
+      "expiresAt": 1797067977317
     }
   ]
 }
