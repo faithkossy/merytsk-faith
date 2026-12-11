@@ -2833,6 +2833,23 @@
       "paymentId": "mt_1796994830222_5eefcbb65fcb5e36",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:13:51.604Z"
+    },
+    {
+      "id": "03dec34e-383f-46f3-8b5a-76adedf55589",
+      "firstName": "Ayomide",
+      "lastName": "Ayo",
+      "fullName": "Ayomide Ayo",
+      "email": "aayo2688@gmail.com",
+      "phone": "+23409138708089",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayomi",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4e762638e269e9a41434cf4fc58d3038$2675a8078663d90fc1264a96feffd59c03265fae9642d9746f677df4b20ff3efebe5ecb55122824a3df33b0a56ae44cf2477a2a20810e55241c8f685de485568",
+      "registrationTokenHash": "b91681aab834e97b3b7fbb34427c8d5a692723a056e37284fe8b5c597787360c",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:23:02.169Z",
+      "expiresAt": 1797081782169
     }
   ]
 }
