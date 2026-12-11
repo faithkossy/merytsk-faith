@@ -1722,6 +1722,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:33:27.144Z",
       "expiresAt": 1797071607144
+    },
+    {
+      "id": "6ae5c4c0-8ae6-460a-8b41-3b83edc67b54",
+      "firstName": "Sksksk",
+      "lastName": "Jajsjs",
+      "fullName": "Sksksk Jajsjs",
+      "email": "iaiaus@gmail.com",
+      "phone": "+23408154645484",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kakakwnwme",
+      "referredBy": "",
+      "passwordHash": "scrypt$54457b6c7931087845035e413145992a$d2d83fdf616831dcc6d0bdce8e25338689c6e96c226a50ec9a202bd6ad322e4ccc6d58085780a7ab5659a3fb22404e5a685e884c8b99e8a712129234dc6e092a",
+      "registrationTokenHash": "e0f8add03774e4140573ef60e4c3b33784c441f196e6c76b7511c6494054e714",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:33:33.518Z",
+      "expiresAt": 1797071613518
     }
   ]
 }
