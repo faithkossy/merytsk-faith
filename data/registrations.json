@@ -4356,6 +4356,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T18:57:04.522Z",
       "expiresAt": 1797101824522
+    },
+    {
+      "id": "418e1c3a-211f-4761-958c-8155a5edbced",
+      "firstName": "Esther",
+      "lastName": "Wuese",
+      "fullName": "Esther Wuese",
+      "email": "wueseesther2@gmail.com",
+      "phone": "+23409049177286",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Esther123",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$64ae8415575a6d874a870635cfc0abde$8bbc4ec61e0d53ea3a50455199a7bec7dc0d15b145a33dae0f46e400fad9847e4de479eb68be98d8b90a2b5bc7999d70f72069be238d780e8ded816386dd5ef9",
+      "registrationTokenHash": "4c2b32531d44b180ed2c2b89ab0a1eb6cb5dcdec2f20d6d8369e00c564cea398",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:02:09.869Z",
+      "expiresAt": 1797102129869
     }
   ]
 }
