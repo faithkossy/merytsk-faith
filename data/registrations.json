@@ -3162,6 +3162,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:30:06.386Z",
       "expiresAt": 1797085806386
+    },
+    {
+      "id": "60a4b7b2-b186-4edc-8f54-addac9754af9",
+      "firstName": "Ama'aku",
+      "lastName": "Christopher",
+      "fullName": "Ama'aku Christopher",
+      "email": "amaakuchristopher@gmail.com",
+      "phone": "+23409011310156",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "amaakuagbu",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a45d0bf9a5f53ae9518ca2edf5e4e4b1$b022cd55d3d6fb681ff5dcde42c38952c67f08ae7211d7d2facaa887e0779f950ed054fc4c1d946f38d34f3b6d313fef8d4e4a2c32a519c70433d55a7e47e6d3",
+      "registrationTokenHash": "a458e87d7edc74c7a469559b29939e07ebebb22760fa437271a7c510cb959b96",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:30:10.331Z",
+      "expiresAt": 1797085810331
     }
   ]
 }
