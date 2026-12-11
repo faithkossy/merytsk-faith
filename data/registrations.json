@@ -3564,6 +3564,23 @@
       "paymentId": "mt_1797003307274_9a980684942013cd",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:35:08.765Z"
+    },
+    {
+      "id": "63ad7e6e-a2dd-4cab-8ceb-744e09c28b65",
+      "firstName": "Adeleye",
+      "lastName": "Olaiya",
+      "fullName": "Adeleye Olaiya",
+      "email": "olaiyaadeleye2@gmail.com",
+      "phone": "+23408105591780",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Olaiya",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$598d090c66f0877c61a11293bb38979e$a5405a7658a6b15d223442fb4d044d7a715009e59b18a8e8b7ce4b3ead7594cce3ee4648f240e077661f97f16c5b47bc267577a673dffafd76d5e82c318023da",
+      "registrationTokenHash": "435c175ba8882506a7af1cc0554d714de9f84a699aa025d227198e3deead9d6e",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:37:18.785Z",
+      "expiresAt": 1797089838785
     }
   ]
 }
