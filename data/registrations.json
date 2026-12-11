@@ -2489,6 +2489,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:21:43.581Z",
       "expiresAt": 1797078103581
+    },
+    {
+      "id": "a2db185e-58a0-488c-8ce3-4337b0c6f791",
+      "firstName": "Blessing",
+      "lastName": "Ayo",
+      "fullName": "Blessing Ayo",
+      "email": "christianmene112@mail.com",
+      "phone": "+23407068307362",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Blessing",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7ac85c62d96dde3be793e5482f1a7aad$b47693dba57f27f35f7d6f6dd161588c5a3a1d49f7712f20b543033e04105e5b1491f0c0a47e51ef27dd61bcf2bb3400dbb7548193c482c3224d0a8a8182a851",
+      "registrationTokenHash": "866193c4d6948a346a9034c72b80741c28dab05d0a023a012d921ec9b623d472",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:21:50.159Z",
+      "expiresAt": 1797078110159
     }
   ]
 }
