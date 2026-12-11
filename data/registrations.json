@@ -5647,6 +5647,23 @@
       "paymentId": "mt_1797031908568_31fa7cf86b211631",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T23:31:49.482Z"
+    },
+    {
+      "id": "6d7213c0-da02-4b29-a1f9-c6ae47ae87f5",
+      "firstName": "Peculiar",
+      "lastName": "Aluko",
+      "fullName": "Peculiar Aluko",
+      "email": "peculiaraluko9@gmail.com",
+      "phone": "+23409152507108",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "peculiar",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0be8300b38b2fc8eea4427532c4f17df$3e2923177dd7e577c237b7adf57d70411b3d77785a66f3713588df93c0e2ba7ea264647189e5f06dae9f3765eed7dc58105e3cce8a016d3111fb43935ce44da9",
+      "registrationTokenHash": "fcb3eac53d6d8798d3b42ff405658fc1fcfa1f09e71a1110cca1af20a5170d54",
+      "status": "pending",
+      "createdAt": "2026-12-11T23:44:35.869Z",
+      "expiresAt": 1797119075869
     }
   ]
 }
