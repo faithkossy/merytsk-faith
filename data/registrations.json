@@ -3082,6 +3082,23 @@
       "paymentId": "mt_1796998671562_22176f8ee93d90d7",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:17:53.947Z"
+    },
+    {
+      "id": "0f96ddd2-e066-4467-8e64-416aedd7c595",
+      "firstName": "Ademola",
+      "lastName": "Adenike",
+      "fullName": "Ademola Adenike",
+      "email": "adenikeabake99@gmail.com",
+      "phone": "+23409030911807",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ade",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$9496a177ea3de9128920d235afd35f79$760b0b1760c68c722c5527e596b9ca51c7cb643066091eb295dd6b4dd076ded42d0c6b4bf6e2802e72efb29f1210482f15781084ac2988e90f6e718f7a15276d",
+      "registrationTokenHash": "a8b361039662cecd71d725d6d00709647887782694e1424630b32106d4a0a763",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:24:49.391Z",
+      "expiresAt": 1797085489391
     }
   ]
 }
