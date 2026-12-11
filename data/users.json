@@ -259,6 +259,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T10:58:17.653Z",
       "activatedAt": "2026-12-11T11:03:31.436Z"
+    },
+    {
+      "id": "mt_user_1796988182076_5aadb515bf81",
+      "firstName": "Akanimoh",
+      "lastName": "Prince",
+      "fullName": "Akanimoh Prince",
+      "name": "Akanimoh Prince",
+      "email": "akanprince94@gmail.com",
+      "phone": "+23408086635628",
+      "username": "Prince",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4b0b004a7edfd1b8c453f33ae0aefffe$fb7ecdfc6d06746e2809c680333a07c79da5879c1134a971dcf86185a99b6dc7486f55cd34a48c994c071ba54b831a4f04c3042d4f2224244992a9ad51faba6f",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1796988097063_b859c3806a7c35d5",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T09:34:38.440Z",
+      "activatedAt": "2026-12-11T11:23:02.076Z"
     }
   ]
 }
