@@ -1756,6 +1756,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:33:40.021Z",
       "expiresAt": 1797071620021
+    },
+    {
+      "id": "308124e6-953b-437e-ab0e-5fc729fa1d90",
+      "firstName": "Mamsmsnma",
+      "lastName": "Mamsm",
+      "fullName": "Mamsmsnma Mamsm",
+      "email": "lakak@gmail.com",
+      "phone": "+23407087846446",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "AlaksjAoaj",
+      "referredBy": "",
+      "passwordHash": "scrypt$9382d06d1bca97e799f8cee85f9f9f37$0d51828263c2999816b7de9bcfa56850cdba68d59d6365d6fa32d5b0bf2100f13ec9ac9dff9b558c0f72727a256901fb97bba5084dc855ebcf5807345184f59c",
+      "registrationTokenHash": "0b1926f93f5290dbfa408b997a13d7fbdea8a7c5d108526d1b12fc0a302ef849",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:34:24.900Z",
+      "expiresAt": 1797071664900
     }
   ]
 }
