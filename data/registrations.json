@@ -4392,13 +4392,14 @@
       "referredBy": "Princess01",
       "passwordHash": "scrypt$43b5193cc876e42b5e087faed6e57b83$5cad29f357315f04de153d09bdd88f94964006209f586ee1b094c9adaabe16887b5887213a9627a288f9216ad1ba7df8e98cfe0dbb69ed8b7b452ac2740e38cc",
       "registrationTokenHash": "5b4dafa76c8fe3af1aff5b81789debc2f77d8183acc697fa68fb6408044bce6f",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-11T19:03:49.497Z",
       "expiresAt": 1797102229497,
       "selectedPackage": "novice",
       "paymentId": "mt_1797016437791_a48dec2c4b2acdd2",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T19:13:59.210Z"
+      "updatedAt": "2026-12-11T19:13:59.210Z",
+      "activatedAt": "2026-12-11T19:15:31.907Z"
     },
     {
       "id": "3a47baa0-a774-476d-8974-3e0e46519f0b",
