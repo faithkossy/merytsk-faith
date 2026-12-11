@@ -3208,6 +3208,23 @@
       "paymentId": "mt_1796999513291_1d04ca23adeda768",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:31:54.268Z"
+    },
+    {
+      "id": "4c2d57fd-8e43-4339-aa3a-7efdb8bff82a",
+      "firstName": "Godswill",
+      "lastName": "osim",
+      "fullName": "Godswill osim",
+      "email": "gosim9815@gmail.com",
+      "phone": "+23408025517040",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Godswill12",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e5265c271e107675f2bd66eacdb9c66b$cf0d6584f7c2f545a73c66e1194ba0134181eb2cb2eba25a05893e3a2947b49ab7b7d6643dcf8fb23defddcbb80ecb8db259aba70f98e2aa5e9339e2696dc8ec",
+      "registrationTokenHash": "18f059ae78d365655e02febedda659f28f96d5ee187186fbc41930a210ad581f",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:32:28.715Z",
+      "expiresAt": 1797085948715
     }
   ]
 }
