@@ -4628,6 +4628,23 @@
       "paymentId": "mt_1797018957702_f82321420430dbe0",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T19:55:58.721Z"
+    },
+    {
+      "id": "1be7d7a5-defa-406e-af44-67cfa27d5b4b",
+      "firstName": "Naomi",
+      "lastName": "Chinenye",
+      "fullName": "Naomi Chinenye",
+      "email": "chinenyenaomi839@gmail.com",
+      "phone": "+23409123910906",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Naomi21",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$59f634222d003efdf6264c30e2240fd1$03ed89c5a82d410378285978629d324182a090bb59b1462e3a00565db38886f8f848151d9279d911c1eda570b5cd3a43b42d3ee4cfb84e18ffd5b9e4d7c41340",
+      "registrationTokenHash": "ce46559978c8f2011ec7ce0cb386029baf6c446dd48274dba3fb495356d956b7",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:57:18.096Z",
+      "expiresAt": 1797105438096
     }
   ]
 }
