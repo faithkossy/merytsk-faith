@@ -5847,6 +5847,36 @@
       "createdAt": "2026-12-11T19:11:50.284Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T19:41:49.000Z"
+    },
+    {
+      "id": "mt_1797016437791_a48dec2c4b2acdd2",
+      "registrationId": "bc761481-02f4-4d62-90a1-04d71619b2fe",
+      "reference": "mt_1797016437792_de3ea7556f",
+      "customerName": "Uchenna Peace",
+      "firstName": "Uchenna",
+      "lastName": "Peace",
+      "email": "puchenna224@gmail.com",
+      "phone": "+23408054565530",
+      "username": "onyi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$43b5193cc876e42b5e087faed6e57b83$5cad29f357315f04de153d09bdd88f94964006209f586ee1b094c9adaabe16887b5887213a9627a288f9216ad1ba7df8e98cfe0dbb69ed8b7b452ac2740e38cc",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1969669053",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "07816c57494ed6e1bcb84ee151c8b87195fc8ce35f19dfc50c1f25b7c8d7c323",
+      "activation": true,
+      "createdAt": "2026-12-11T19:13:59.210Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T19:43:59.000Z"
     }
   ]
 }
