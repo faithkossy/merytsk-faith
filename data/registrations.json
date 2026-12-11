@@ -4806,6 +4806,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T20:21:57.741Z",
       "expiresAt": 1797106917741
+    },
+    {
+      "id": "cab3159b-dd8c-467f-bc74-36c7bd8be797",
+      "firstName": "Unoma",
+      "lastName": "Tina",
+      "fullName": "Unoma Tina",
+      "email": "dukeofwales66@gmail.com",
+      "phone": "+23409057042965",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ladytina",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6e744ace5d8c71eb9f164336f5721791$69b1870c0d6418a748c5152187c9f410d72c0a57a0234b363c948e2445f05107dc2db5c1a4cebadbc8e2093ac4ff50715a0c7f2083d22130906de5091bd176d1",
+      "registrationTokenHash": "1314284d0a44d5ebad92818eaa747b4494d99a23a642a41d9d7d1d56fc540052",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:25:22.554Z",
+      "expiresAt": 1797107122554
     }
   ]
 }
