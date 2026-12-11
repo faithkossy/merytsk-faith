@@ -4000,6 +4000,23 @@
       "paymentId": "mt_1797012280776_255bd5c5cb1481e7",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T18:04:41.754Z"
+    },
+    {
+      "id": "1dee79b6-ab33-4627-92bc-bb4fcb4444c3",
+      "firstName": "IKENYE",
+      "lastName": "MICHAEL",
+      "fullName": "IKENYE MICHAEL",
+      "email": "moneystopnonsense630@gmail.com",
+      "phone": "+23408149679710",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Michael",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b31778f2a5a6a2c3af1501d0c10f4121$10c7e27e1deba0fe661914164475a2490b30ab6733c6a6fdc8cbdde30626cce05f123c181a63b6a285af9a1a7c9e95094352f3aea05f16fbe1baea60ba446c65",
+      "registrationTokenHash": "217a730bcad3d646d52fdd1b009a72b0ac9435578aae0df2c56d881f980d7577",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:06:57.736Z",
+      "expiresAt": 1797098817736
     }
   ]
 }
