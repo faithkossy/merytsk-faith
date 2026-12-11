@@ -3281,6 +3281,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:39:27.584Z",
       "expiresAt": 1797086367584
+    },
+    {
+      "id": "23879804-ac91-4b70-8c1d-726842918d8c",
+      "firstName": "Adanna",
+      "lastName": "Adanna",
+      "fullName": "Adanna Adanna",
+      "email": "adannaanozie@gmail.com",
+      "phone": "+23408146513305",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Adanna",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8b43093c6094b1eea917050d45144ca1$c7eee86f0bbe3279852b228180ec5af47786d0128eaf619751f5c5863042056d21d5e6af1f8b017c2c5cc689f25b3a05d0130111999cf7897061ba843bff3ef0",
+      "registrationTokenHash": "6948ce40d92040bdfaa89edb104b3fd077a01d141483aecbbd0c72328f7d663c",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:39:46.399Z",
+      "expiresAt": 1797086386399
     }
   ]
 }
