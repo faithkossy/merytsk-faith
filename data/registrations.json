@@ -1397,6 +1397,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:12:09.376Z",
       "expiresAt": 1797070329376
+    },
+    {
+      "id": "4b039325-1cc6-4db9-8822-0a407e126870",
+      "firstName": "Ajah",
+      "lastName": "Lksns",
+      "fullName": "Ajah Lksns",
+      "email": "laksjsg@gmail.com",
+      "phone": "+23408124645448",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Pookjjj",
+      "referredBy": "",
+      "passwordHash": "scrypt$a342c461e5e6c0570e7d25a0d6913265$60253ba8dfc834d40aea60825992fd781466773bd4e4cda41da426cce25b146706fa93a72a7760001e172b4da3e441747e1cdf9abc0df22402a4f6c858225b53",
+      "registrationTokenHash": "6061987fa679f201f3d5482bafc611d97336d44e25c05f3f3a504f51f12bcbda",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:12:22.679Z",
+      "expiresAt": 1797070342679
     }
   ]
 }
