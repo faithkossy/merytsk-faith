@@ -1125,6 +1125,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:46:34.947Z",
       "expiresAt": 1797068794947
+    },
+    {
+      "id": "ffbf15d7-28f1-4560-bf2c-9ce03c7bfeb1",
+      "firstName": "Patricia",
+      "lastName": "Aiyedun",
+      "fullName": "Patricia Aiyedun",
+      "email": "aiyedunpatricia@gmail.com",
+      "phone": "+23408166903060",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "patty",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$38d0c45cc81856e25e14a8d4dc10a6c0$a5a0484c699a0d5d96ec7bc292d49a509ffd7e5410fa5bd818576d3bb437a79b646b1c60733467bdcd69ac25c3874300c53b870975485d57fd76af55d2b0430f",
+      "registrationTokenHash": "b85c4969101d5452071188f46fa97a3897f7ec4bc24c023d95943f17fe887d8f",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:50:23.138Z",
+      "expiresAt": 1797069023138
     }
   ]
 }
