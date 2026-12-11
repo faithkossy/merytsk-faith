@@ -1304,6 +1304,23 @@
       "paymentId": "mt_1796983442572_46c612d485ea9cc0",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:04:03.987Z"
+    },
+    {
+      "id": "c898c093-77c7-49af-afba-a97cb712e405",
+      "firstName": "Ella",
+      "lastName": "Ivy",
+      "fullName": "Ella Ivy",
+      "email": "ivye30049@gmail.com",
+      "phone": "+23407040219108",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ella",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4c0a15ba7da09e951276baa0e1a029cb$69e8dff24253225edace2cc45767f8f487171a9ef59f2d9b2ca1365a8610d4da8f725122c4782f78908dd8a3846a4c022b1ee98cc8436a9eb0a6a002fb8e4bba",
+      "registrationTokenHash": "6f47d7a29ee163d8d5a1d74dc6171282ac6960bab310727481efa1aa52792d99",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:05:16.339Z",
+      "expiresAt": 1797069916339
     }
   ]
 }
