@@ -2896,6 +2896,23 @@
       "paymentId": "mt_1796996387969_96985753d8b411de",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:39:49.684Z"
+    },
+    {
+      "id": "e8545cae-9f2a-48d2-810f-3519ed18222e",
+      "firstName": "ikime",
+      "lastName": "Oghenekomeno",
+      "fullName": "ikime Oghenekomeno",
+      "email": "ikimeoghenekomeno1@gmail.com",
+      "phone": "+23407078284032",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "komeno",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$24381a4225e5ade151c12d00a9a5ad8e$a1bb42bd7d370f7be0895a5614e37fe79c5ada755c7d1785ae63b2be69699f8018075906fb7c6bbd657c465ff38ce4929f24f6b22f235a83364ede3a6eedac7e",
+      "registrationTokenHash": "197d8e92bcf47be121d2f4ac59ac22486df01a41b7eb5a3851910badeae12ac3",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:40:49.992Z",
+      "expiresAt": 1797082849992
     }
   ]
 }
