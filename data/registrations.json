@@ -935,6 +935,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:32:57.317Z",
       "expiresAt": 1797067977317
+    },
+    {
+      "id": "a1c4c913-91a4-43f6-ac77-e18d0f449cbd",
+      "firstName": "Faith",
+      "lastName": "Agboola",
+      "fullName": "Faith Agboola",
+      "email": "faithagbooola2010@gmail.com",
+      "phone": "+23408167047625",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kayla",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a1b55cba956153a6185d988262fac47d$ea3be720b8e7c484753d855b01d9e52dda875fa11a281dc23b98532bb7c58068f0abac69d5f052cf6dfaa17a65bed93621c4dccc918a3d3d414000b2db2dcf06",
+      "registrationTokenHash": "443356837fa18a9cf7a0d67135f3a05a24bde88871b6aef6a213e8e5a84c5085",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:33:25.641Z",
+      "expiresAt": 1797068005641
     }
   ]
 }
