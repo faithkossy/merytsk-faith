@@ -519,6 +519,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T16:38:30.093Z",
       "activatedAt": "2026-12-11T19:13:02.746Z"
+    },
+    {
+      "id": "mt_user_1797016531907_76d3a61f6df6",
+      "firstName": "Uchenna",
+      "lastName": "Peace",
+      "fullName": "Uchenna Peace",
+      "name": "Uchenna Peace",
+      "email": "puchenna224@gmail.com",
+      "phone": "+23408054565530",
+      "username": "onyi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$43b5193cc876e42b5e087faed6e57b83$5cad29f357315f04de153d09bdd88f94964006209f586ee1b094c9adaabe16887b5887213a9627a288f9216ad1ba7df8e98cfe0dbb69ed8b7b452ac2740e38cc",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797016437791_a48dec2c4b2acdd2",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T19:03:49.497Z",
+      "activatedAt": "2026-12-11T19:15:31.907Z"
     }
   ]
 }
