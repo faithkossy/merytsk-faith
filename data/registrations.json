@@ -5242,6 +5242,23 @@
       "paymentId": "mt_1797025853270_02e4d55fa2ee8a01",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T21:50:54.218Z"
+    },
+    {
+      "id": "4267384b-990a-44a9-b553-e365d654f7e3",
+      "firstName": "Chime",
+      "lastName": "Chinonso",
+      "fullName": "Chime Chinonso",
+      "email": "chimevincent@gmail.com",
+      "phone": "+23408022558117",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "nonsochime",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$db0fb8dd4a3fc8c4af8a079deacb55b2$af4daf05b66fd8672fe87664ad212a8afa0ced46b3e056d6ff5178c3fe562ac4d82a9889ab9089577773d68e1d4dfb322683574356e306cf0ee429ddf65a9bb5",
+      "registrationTokenHash": "0064a20cbb0ccb015cfa845c254094b48dda8292d106f798f7a66d524f92c1a3",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:51:27.975Z",
+      "expiresAt": 1797112287975
     }
   ]
 }
