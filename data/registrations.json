@@ -1418,6 +1418,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:12:22.679Z",
       "expiresAt": 1797070342679
+    },
+    {
+      "id": "bf5dacfb-4dad-46c5-bc44-080536b39dd6",
+      "firstName": "Oaish",
+      "lastName": "Iakssj",
+      "fullName": "Oaish Iakssj",
+      "email": "iajags@gmail.com",
+      "phone": "+23408164545448",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Lkakskawnk",
+      "referredBy": "",
+      "passwordHash": "scrypt$739981e4868f5599e01af0f6242df0ed$5602a26f3b76e3de2f23c1ebe57d260988385551d313ea2e1039c70a68fc27870ca0a6faf6da43b4c38a42edc465caeffac8c305fd9eeca45e959d6a56094551",
+      "registrationTokenHash": "15bf79b8a2dc4966bedc60b34097408ff7024883aeab9fe3c08b62a609ed40ca",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:14:09.596Z",
+      "expiresAt": 1797070449596
     }
   ]
 }
