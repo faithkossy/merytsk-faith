@@ -4569,6 +4569,23 @@
       "paymentId": "mt_1797018753263_37a38a65ce58f86d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T19:52:34.628Z"
+    },
+    {
+      "id": "fb98c5a6-39ee-4890-8235-31b482c712c3",
+      "firstName": "Jason",
+      "lastName": "Ubah",
+      "fullName": "Jason Ubah",
+      "email": "adeleudokaubah@gmail.com",
+      "phone": "+23409060271845",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "JasonUbah",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d221b022ea38bb0678569dfa5743a951$f5b65728f6fec03674c08300a972114f4f0ff461525b9f035da229d75e3d9c3fd7409c9c947159cc8970f63ec73c0649911014b9e919a30a399dbf02e80c5d28",
+      "registrationTokenHash": "bd8fcc963549bb954e8b0acd7dbfc2cf1e45c5073966471840e85c7ec3a7b32b",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:54:24.906Z",
+      "expiresAt": 1797105264906
     }
   ]
 }
