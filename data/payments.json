@@ -3620,12 +3620,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1510000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "6e4c7496c5e809285ab60deacd4a833e0881097690a2e5a4734471b5142e1a8d",
       "activation": true,
       "createdAt": "2026-12-11T13:43:25.637Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T14:13:25.000Z"
+      "activationExpiresAt": "2026-12-11T14:13:25.000Z",
+      "supersededAt": "2026-12-11T13:45:38.223Z"
     },
     {
       "id": "mt_1796996627519_d1c93ef62d7e2524",
@@ -3656,6 +3657,36 @@
       "createdAt": "2026-12-11T13:43:48.568Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:13:48.000Z"
+    },
+    {
+      "id": "mt_1796996737317_eaf8ad1271fbbbc8",
+      "registrationId": "001a0e06-e17f-46d4-83b4-43e7e590b89a",
+      "reference": "mt_1796996737317_33cda0f396",
+      "customerName": "Emmanuel Bulus",
+      "firstName": "Emmanuel",
+      "lastName": "Bulus",
+      "email": "bulusemmanuel04@gmail.com",
+      "phone": "+23408077826091",
+      "username": "eminemboy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b1e26c7bbc0ec569a1f7ff2221841097$827a66024aa61eadc6b1a3d9b868c2de5b67d4a1bb1b23200862c543ad3c7b29e08109f17ad4515e07fe30b5fe57b8b45997fb69dde76081efcdfb9d905e68da",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3046121276",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "b2ebcc08ce1731c75f554d97981664ddd490da11e75bdf9a6aadf0d1679fed3f",
+      "activation": true,
+      "createdAt": "2026-12-11T13:45:38.223Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:15:38.000Z"
     }
   ]
 }
