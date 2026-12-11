@@ -3061,6 +3061,23 @@
       "paymentId": "mt_1796998348433_29aa17f17a3cf438",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:12:29.753Z"
+    },
+    {
+      "id": "4e82f037-c49c-4a96-afc9-c8e7ce4afe10",
+      "firstName": "Rose",
+      "lastName": "Peter",
+      "fullName": "Rose Peter",
+      "email": "peterosetifa@gmail.com",
+      "phone": "+23409167895889",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "rostiffa",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8df2389a3462247941a554d5a903d382$05d95bf6764ef83878d2bfeb2dcb2d618d87718bb3f6f8d5f707ef6f6830ea7c929e4ee72f54820e3ccb95fdb65c3cc240c5423c1d16895fc6c80fc3051966d6",
+      "registrationTokenHash": "92ef2c5b59feb208c1e98a1128a52241d957c2043204b7c654df8c9cf2d45f45",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:17:07.652Z",
+      "expiresAt": 1797085027652
     }
   ]
 }
