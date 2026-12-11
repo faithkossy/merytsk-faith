@@ -2666,6 +2666,23 @@
       "paymentId": "mt_1796993303309_632fbec6013b4268",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:48:24.487Z"
+    },
+    {
+      "id": "ca104d7e-8996-46e7-96b5-5a6b4fecc339",
+      "firstName": "Victoria",
+      "lastName": "Akunna",
+      "fullName": "Victoria Akunna",
+      "email": "www.vickyakunna780@gmail.com",
+      "phone": "+23407079937871",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Victoria",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$dd3321a72768444cc2aa2297e56e4a3b$18797bf22bba3a1865c2fd5ffd092d6fff0fe932f78374db4b8d1ea587a23b365bfac07af9794031ed3c42eef47fcd3b2fc421ed2191a72306ff3a31d0d1c60f",
+      "registrationTokenHash": "2d5ce491cf0863b2ef5a4de4fd2853c2ebf9aa730cd7174d042404d8c93bb19b",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:48:50.034Z",
+      "expiresAt": 1797079730034
     }
   ]
 }
