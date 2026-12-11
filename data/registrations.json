@@ -1057,6 +1057,23 @@
       "paymentId": "mt_1796981992575_63b770b3ef633d08",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:39:53.807Z"
+    },
+    {
+      "id": "3b4e9dcb-0efa-4d38-bbd2-1c28c1b1b9e7",
+      "firstName": "Olowolayemo",
+      "lastName": "Favour",
+      "fullName": "Olowolayemo Favour",
+      "email": "christianaholowo2008@gmail.com",
+      "phone": "+23408130110921",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Christiana",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$36d853fdedd5db4c2a6263f7663d61c0$7aa27330aa834dfffe5ee951ec1531206d6d817cab1d52e6b7364a176f34392a53adacb81f4a2b852546d8123658a3f1b25406929b0e1ab39b23fc93dbed1c73",
+      "registrationTokenHash": "1799b14ca99b5c012fda0d5e7d84a9b816057c6666db712b016fa9feda7bc795",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:40:31.983Z",
+      "expiresAt": 1797068431983
     }
   ]
 }
