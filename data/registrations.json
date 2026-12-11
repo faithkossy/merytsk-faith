@@ -3264,6 +3264,23 @@
       "paymentId": "mt_1796999962504_9feeee3fe7051f4f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:39:23.518Z"
+    },
+    {
+      "id": "b07a0fe2-7e22-4f18-a392-2ee8bac56f8a",
+      "firstName": "Selumun",
+      "lastName": "wisdom",
+      "fullName": "Selumun wisdom",
+      "email": "wisdomchirzendan@gmail.com",
+      "phone": "+23409124593127",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "0912459312",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6ef3e6d9ba66af937ecd0d1a73e019fd$9460569e98f01fa6de7df213786c2bc748083fbe8eb8f3284e28c65df63deade2e7836f8bf25d368230528545979cb5e5a85da45ab9da6d7aaa04c317b9eca0c",
+      "registrationTokenHash": "9a613fda13af22cbd322a48c0ca6657eb262a0ad08a943dc2df03cc8db5be3d5",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:39:27.584Z",
+      "expiresAt": 1797086367584
     }
   ]
 }
