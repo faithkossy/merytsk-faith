@@ -740,6 +740,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:26:29.353Z",
       "expiresAt": 1797067589353
+    },
+    {
+      "id": "9f250257-be9f-43be-b418-1722e636b795",
+      "firstName": "Amarachi",
+      "lastName": "Precious",
+      "fullName": "Amarachi Precious",
+      "email": "preciousamarachu258z@gmail.com",
+      "phone": "+23408161387741",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Amara333",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6178e43f7b6c23d98c5ddbf93432fd7b$61b1bb0761be8cdeab3ecbe826571c62bda92b20dde1126e4675aaadfc5a0f5d2840188f3240054d62a277a2149740009c4ff9055d235f22822bc0fb12212b65",
+      "registrationTokenHash": "05bf80370b707e27c28c4a2c78f69817039ead6d2809836d5eb49a19e4739c27",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:26:33.149Z",
+      "expiresAt": 1797067593149
     }
   ]
 }
