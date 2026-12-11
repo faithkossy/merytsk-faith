@@ -2294,12 +2294,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "b92e67a15587b1574cbab53532cd9c5bfaff793dbb61bcee80ff9123004fc1e9",
       "activation": true,
       "createdAt": "2026-12-11T11:04:14.003Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T11:34:13.000Z"
+      "activationExpiresAt": "2026-12-11T11:34:13.000Z",
+      "supersededAt": "2026-12-11T11:05:23.149Z"
     },
     {
       "id": "mt_1796987060859_dd0dcbc1c6bb3c87",
@@ -2360,6 +2361,36 @@
       "createdAt": "2026-12-11T11:04:55.186Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:34:54.000Z"
+    },
+    {
+      "id": "mt_1796987121518_4410c0707bb4a81d",
+      "registrationId": "ae6eea68-7bfc-408b-a1b1-e13cfa01ec67",
+      "reference": "mt_1796987121519_debad20590",
+      "customerName": "Humble Money",
+      "firstName": "Humble",
+      "lastName": "Money",
+      "email": "humblemoney809@gmail.com",
+      "phone": "+23409161460106",
+      "username": "soft",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3ebaacab218b0dd9f3ff0a15399fd7b5$de69402b7c6f180a0556060fde7f4f2ed69482a1e617506820a9596d6534314ad7e781f13cac504f256339c080e83918e4602fa956b311343cc34db753f9d1f0",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3285247021",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "918f47508a1cff6c24d8a13b188926da4dc99b4f3681d15fa45b9df485ee4398",
+      "activation": true,
+      "createdAt": "2026-12-11T11:05:23.149Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:35:22.000Z"
     }
   ]
 }
