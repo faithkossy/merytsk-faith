@@ -1688,6 +1688,23 @@
       "paymentId": "mt_1796984971144_f82041918571f910",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:29:32.313Z"
+    },
+    {
+      "id": "d1f6229c-27ae-4ac0-b363-31a86fd1d624",
+      "firstName": "Chirote",
+      "lastName": "Chidalu",
+      "fullName": "Chirote Chidalu",
+      "email": "daluchi042@gmail.com",
+      "phone": "+23407019284216",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Daluchi",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$aa199dacb32d78e2499b9fad7909a877$9968238254c56a13256ac4262cd23a2af387d697d414e7d2a54c7813a53efd2e7c42b078427ea166dfd6bd7a81b38ce83619a7b67cbc0053203d8d5e9963c8a5",
+      "registrationTokenHash": "8281c555cba7221d81881fa01552eb2870113e32761972726de1e195a1d7f31e",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:32:16.444Z",
+      "expiresAt": 1797071536444
     }
   ]
 }
