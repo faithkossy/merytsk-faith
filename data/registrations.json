@@ -820,6 +820,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:30:42.717Z",
       "expiresAt": 1797067842717
+    },
+    {
+      "id": "768c10f6-4646-4d61-9ec3-ffa734570925",
+      "firstName": "Chirote",
+      "lastName": "Chidalu",
+      "fullName": "Chirote Chidalu",
+      "email": "daluchi043@gmail.com",
+      "phone": "+23407019284216",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mauve210",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1ccd73973d4cababc0fa11d036b1372d$992a61ca6fc34666120b5da9fee3b97c04770d3fb98be92e0d7381ef7a9f981530c956769760e997557a644d82371685659e79531acc5792f65c91982a60d802",
+      "registrationTokenHash": "9d555e4cacb1e4f12f247edf8d4153019a3bbe0aa617880f3ba1bfb4a9f7c6cd",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:30:58.926Z",
+      "expiresAt": 1797067858926
     }
   ]
 }
