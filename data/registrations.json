@@ -2168,6 +2168,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:28:40.166Z",
       "expiresAt": 1797074920166
+    },
+    {
+      "id": "e1d0d22c-7927-4f8c-9427-679c0b015d39",
+      "firstName": "Seun",
+      "lastName": "Fami",
+      "fullName": "Seun Fami",
+      "email": "seunfami08@gmail.com",
+      "phone": "+23407067953328",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "seunfami08",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$61ca321b63578488d1f679287fff9a9c$062b2e35bd4664e96765f27bb1c8b96d6dc471d8ae82a928e9dbc2604aa6ec3dd5abe6b2fc752889dcaa8f088830f9f0fe588dd0bfc60b2f018df65a19d8e97e",
+      "registrationTokenHash": "bf345c34f1f895088d0876eb633e102b6d80cf14855ebeb84f1c1ed3583b6070",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:33:40.298Z",
+      "expiresAt": 1797075220298
     }
   ]
 }
