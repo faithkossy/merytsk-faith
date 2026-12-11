@@ -702,6 +702,23 @@
       "paymentId": "mt_1796980742753_23bb1f9fb4ce9d7a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:19:03.923Z"
+    },
+    {
+      "id": "94471451-6ee6-4f25-8466-7cdd54519d69",
+      "firstName": "Ogbodo Chibuike",
+      "lastName": "Peter",
+      "fullName": "Ogbodo Chibuike Peter",
+      "email": "ogbodochibuike001@gmail.com",
+      "phone": "+23409034314308",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chibuike",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$9d394dcd798261485c0da97a2b5cc0d0$3090aa6bf154523bdaa21b35783fe5f13a3a355de7ad0d5fbe4cf3679403675237164e626600ad12442bc0ba18041f502a9464cdb003120c35f51e8184e2516a",
+      "registrationTokenHash": "f5b98dd27fafe710a4652e7b1697452e1845402e67f4b3422d73f2348354cd34",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:21:14.771Z",
+      "expiresAt": 1797067274771
     }
   ]
 }
