@@ -5315,6 +5315,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T22:02:15.607Z",
       "expiresAt": 1797112935607
+    },
+    {
+      "id": "20b17603-65d5-4a8f-bac6-16fe82f26204",
+      "firstName": "Adeyemi",
+      "lastName": "Mistura",
+      "fullName": "Adeyemi Mistura",
+      "email": "misturaadeyemi24@gmail.com",
+      "phone": "+23408111866380",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mistuta",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$06bf651ca5ff61b16c4dac93e99efe38$3f57098980e926c08e3812254fd3e7956b27d54917580275478cbb00d346dd57986aad83ea3079098b4eeb0cedacac667d0f758284a60f67dd7c35866eb148c7",
+      "registrationTokenHash": "dce09290ea0b7b4f575ab75049b27847be08b9759a6232c726b0ffb0d9b09d72",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:04:44.258Z",
+      "expiresAt": 1797113084258
     }
   ]
 }
