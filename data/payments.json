@@ -2824,6 +2824,36 @@
       "createdAt": "2026-12-11T12:16:26.124Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:46:25.000Z"
+    },
+    {
+      "id": "mt_1796991494206_59fb44e411d8fa90",
+      "registrationId": "e245aeef-f860-4a06-9757-655b8e6ffbe0",
+      "reference": "mt_1796991494206_876b89e4d5",
+      "customerName": "Adaeze Cletus",
+      "firstName": "Adaeze",
+      "lastName": "Cletus",
+      "email": "cletusadaeze566@gmail.com",
+      "phone": "+23409161369043",
+      "username": "Ada",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2e610919f2934eda27a4d9c651f4600a$83824ecc24ba6ccc133e8fc6c3efdc984a9811cf6f8aebd6bca869caeadc5bb5729e6377ab3d47bd7ba3a11b3f2fa4d2022d10e283a99be80a341830e33eed22",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0870491678",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "f4dcf9871cb6812881af686a49716cf56f60e16d31a3d8d37aa3d498e0a6b3f3",
+      "activation": true,
+      "createdAt": "2026-12-11T12:18:16.256Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:48:15.000Z"
     }
   ]
 }
