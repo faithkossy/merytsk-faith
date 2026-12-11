@@ -3819,6 +3819,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T16:28:00.664Z",
       "expiresAt": 1797092880664
+    },
+    {
+      "id": "56efab31-6cea-4377-8814-b997fe4fbb99",
+      "firstName": "Emmanuel",
+      "lastName": "Chukwuma",
+      "fullName": "Emmanuel Chukwuma",
+      "email": "echukwuma022@gmail.com",
+      "phone": "+23408067645587",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "emmyawards",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a2e797cfd05a95bb893836ef6e62b2d3$8229964efa77b94f4ccb61290dde3627d49a9c7372cf65f94964343ce5dfc73347cfe1667b901a6fc913f315ba99b8478af5616612984c17c0df231f551ae76d",
+      "registrationTokenHash": "d4c24d88a1ac3a56ac33bf0df45de086d48111aad4e1b4765d86b1e2e516ea9f",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:29:35.404Z",
+      "expiresAt": 1797092975404
     }
   ]
 }
