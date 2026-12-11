@@ -619,6 +619,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T10:14:37.698Z",
       "activatedAt": "2026-12-11T20:58:29.101Z"
+    },
+    {
+      "id": "mt_user_1797023637149_30e245a3c94a",
+      "firstName": "Amos",
+      "lastName": "Numbok Philip",
+      "fullName": "Amos Numbok Philip",
+      "name": "Amos Numbok Philip",
+      "email": "rextaiy19@gmail.com",
+      "phone": "+23407040026814",
+      "username": "Rexphilip",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c11bf1483643ac2cd699c8dace9b6c5d$83cf09c3a9df4bc350a817df45da91435d741a92ab58fe821775244b6d825c81997d64e4972be3e472e449f9d645ad355c1f4f491b865c6a0478431f0447eea6",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797023027529_1f30bf299ceea781",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T21:00:18.290Z",
+      "activatedAt": "2026-12-11T21:13:57.149Z"
     }
   ]
 }
