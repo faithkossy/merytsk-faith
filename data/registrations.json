@@ -681,6 +681,23 @@
       "paymentId": "mt_1796980637020_df5240e0398a0191",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:17:18.624Z"
+    },
+    {
+      "id": "597de3a0-36d9-442a-a75c-471645cd043d",
+      "firstName": "COACHLEX",
+      "lastName": "COACHLEX",
+      "fullName": "COACHLEX COACHLEX",
+      "email": "effjoe76@gmail.com",
+      "phone": "+23408069494196",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "COACHLEX",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$da61c7176695eb0912b632fc1844e4da$dd0062c77bbbbaccf3aa63cb3796d6574332452d0c54c10d76a1978a915edf8c9dfcf8e31807125ea6166303922bed5ee780ccfcde2173cd406448ad4d905023",
+      "registrationTokenHash": "1941598b9d349fb939d0fe1e35b9a7ec6f63959cc5f9085f921cc0345b8c454b",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:18:10.472Z",
+      "expiresAt": 1797067090472
     }
   ]
 }
