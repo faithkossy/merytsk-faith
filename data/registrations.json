@@ -4670,6 +4670,23 @@
       "paymentId": "mt_1797019154455_cdf0354dbf2c4de5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T19:59:16.093Z"
+    },
+    {
+      "id": "04c51763-f265-451c-95b1-67a939300ee9",
+      "firstName": "Peter",
+      "lastName": "Okon",
+      "fullName": "Peter Okon",
+      "email": "okonp8727@gmail.com",
+      "phone": "+23409136918039",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "certified",
+      "referredBy": "Michael",
+      "passwordHash": "scrypt$a0022128e058c110ca4082844d47148a$81014d1de9d3125841ac3619444dcf046d96a2e49ddaf9b124d243a8543fabb7cff98377bb94925b0759b14071510178046fbb02a3f90da9753d4d9b0dbb5f82",
+      "registrationTokenHash": "a1a7b8c6fe44ac84eddad2754875e2f4c522b729fc67d3dcce93c3c5e1f61bb1",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:04:21.487Z",
+      "expiresAt": 1797105861487
     }
   ]
 }
