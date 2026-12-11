@@ -4823,10 +4823,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T20:25:22.554Z",
       "expiresAt": 1797107122554,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1797020739309_a4717972b7e1f2fb",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797020779325_5b67e19fde13810e",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T20:25:40.400Z"
+      "updatedAt": "2026-12-11T20:26:20.359Z"
     }
   ]
 }
