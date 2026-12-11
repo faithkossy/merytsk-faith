@@ -4645,10 +4645,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T19:57:18.096Z",
       "expiresAt": 1797105438096,
-      "selectedPackage": "trial",
-      "paymentId": "mt_1797019071617_9cc0fab919d3df65",
+      "selectedPackage": "master",
+      "paymentId": "mt_1797019192493_f50d007668f519e5",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T19:57:52.709Z"
+      "updatedAt": "2026-12-11T19:59:53.555Z"
     },
     {
       "id": "09c641ae-babe-49ec-8142-1ed8ae5c5acb",
