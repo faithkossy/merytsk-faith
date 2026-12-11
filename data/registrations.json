@@ -424,6 +424,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T08:38:55.425Z",
       "expiresAt": 1797064735425
+    },
+    {
+      "id": "a79016a5-b0aa-465a-b36f-a1b97fde0b9b",
+      "firstName": "Akweh",
+      "lastName": "Ijeoma divine",
+      "fullName": "Akweh Ijeoma divine",
+      "email": "akwehdivine1@gmail.com",
+      "phone": "+23408105258617",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "divine",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$02e44a492ab5c2c5a7543b3140a20072$66872930b7f41ad42a3510bf126bf2a60a54c1fa0d26271e11a3697e198909d77414b9217f81bf3a2f2fc58845d419c0745eb3aa6e3d542ba1cd5a9d47b72e42",
+      "registrationTokenHash": "051d814e69730becd2b71141dc831fbffa57dd2e05192793770bec4fa5bce59f",
+      "status": "pending",
+      "createdAt": "2026-12-11T08:41:05.579Z",
+      "expiresAt": 1797064865579
     }
   ]
 }
