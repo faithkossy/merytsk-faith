@@ -3018,6 +3018,23 @@
       "paymentId": "mt_1796996890788_4f57ed92c5cfc886",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:48:14.631Z"
+    },
+    {
+      "id": "88f4d4b3-5da0-49f7-bc16-b153e8af575c",
+      "firstName": "Wealth",
+      "lastName": "Loveth",
+      "fullName": "Wealth Loveth",
+      "email": "ayinkekolawole760@gmail.com",
+      "phone": "+23409064209935",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Dellah",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$2f5d529e392fcc9e73a1cc09b4d5f264$bb56278a3cebdd9d46d590761ec9de79c2a68979ef50e96c4d5c2fbc7e7601df5d0bbab1d13e4cd61770a15d5c0ca1f5729ffb5386a35b30cbe0527b95e50ba2",
+      "registrationTokenHash": "f388dc9438b950acf79a7cef80ddcb2620c49a4b8ae1bf5c6427cc7e4d5d3d22",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:07:24.307Z",
+      "expiresAt": 1797084444307
     }
   ]
 }
