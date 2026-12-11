@@ -679,6 +679,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T22:38:51.188Z",
       "activatedAt": "2026-12-11T22:43:06.876Z"
+    },
+    {
+      "id": "mt_user_1797030428121_157b9860700f",
+      "firstName": "Bright",
+      "lastName": "Chukwuebuka",
+      "fullName": "Bright Chukwuebuka",
+      "name": "Bright Chukwuebuka",
+      "email": "brightiheanyichukwu1@gmail.com",
+      "phone": "+23409153733798",
+      "username": "brightchuk",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7c9373ca412ba456e13cfda40847d7bf$42a696c00724672321efadf4359440398da94fcf5d0c9e42a27282a348d23acb6e391d5170c8f07b22d2d5e272186afdffaecccb1d8acb9652994e7bc8494a06",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797030287384_f75aa68067dabe01",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T23:03:51.008Z",
+      "activatedAt": "2026-12-11T23:07:08.121Z"
     }
   ]
 }
