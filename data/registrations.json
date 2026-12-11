@@ -4751,6 +4751,23 @@
       "paymentId": "mt_1797020298037_540b5d0abfd2664a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T20:18:19.159Z"
+    },
+    {
+      "id": "9cf3fca3-1460-4c23-b0c9-ccc937eda63e",
+      "firstName": "Japhet",
+      "lastName": "Michael",
+      "fullName": "Japhet Michael",
+      "email": "japhetmichael070@gmail.com",
+      "phone": "+23407048458688",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Oluwatimil",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5420cd43bdfc00c3937f9f853e4271ee$884911b8c1e3c96248ceb15274fc894af61ff4c2606532a4c8d6b4622b976f893ac1919de1fadf3fd15187cdb8050c87a59cc8299065cd59e4a34c6bc1c48dc4",
+      "registrationTokenHash": "2cc5f47ec5059dc763f3dde39cc353d2dbd08cce15c7053b1c24cda4f2e15d2d",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:21:11.943Z",
+      "expiresAt": 1797106871943
     }
   ]
 }
