@@ -5260,6 +5260,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T21:51:27.975Z",
       "expiresAt": 1797112287975
+    },
+    {
+      "id": "9bc373db-911b-4632-a82a-d26e2cb8792a",
+      "firstName": "Chidimma",
+      "lastName": "Akpaka",
+      "fullName": "Chidimma Akpaka",
+      "email": "amazoncreatorcollab@gmail.com",
+      "phone": "+23408101264623",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Qwerty1234",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5ac4e75d31b741894b998d4252126624$6a55843fa5772dc43232d03183d0df540222a5700dd0a60f478c041580d667f917017d57c97ca983fa79dbebabc9aaf12222cc99e5320a5fd2b196a7125db332",
+      "registrationTokenHash": "7229649b45d7a1b4b43ad5abb5adefd65ed8bab0482caf472f8fa266c91553fd",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:58:42.175Z",
+      "expiresAt": 1797112722175
     }
   ]
 }
