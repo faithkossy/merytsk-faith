@@ -4259,6 +4259,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T18:40:10.795Z",
       "expiresAt": 1797100810795
+    },
+    {
+      "id": "95ae24e2-20cf-443e-9935-d8ebdede3000",
+      "firstName": "Victory",
+      "lastName": "Ochaya",
+      "fullName": "Victory Ochaya",
+      "email": "princesschosen21@gmail.com",
+      "phone": "+23409031253070",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "victory",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0afe6a2f4408b2608ae214ea060904fa$12ef6f294609f1d205f40de3de42742229cd0883ef756ca2a2da20d68aafda0ff64c79c19b336b6f567030c9a9f7243aefcbc9f4e68600f0c1b9c1164c8e6d62",
+      "registrationTokenHash": "a34cf8b36877f92524bfe3136699c5dadfd74650f73acc3da1ab4945b9a69cd3",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:42:28.066Z",
+      "expiresAt": 1797100948066
     }
   ]
 }
