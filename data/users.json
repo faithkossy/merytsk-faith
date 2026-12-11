@@ -639,6 +639,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T21:00:18.290Z",
       "activatedAt": "2026-12-11T21:13:57.149Z"
+    },
+    {
+      "id": "mt_user_1797025973051_91079bd5f675",
+      "firstName": "Favour",
+      "lastName": "Onuoha",
+      "fullName": "Favour Onuoha",
+      "name": "Favour Onuoha",
+      "email": "babyfave28@gmail.com",
+      "phone": "+23408027878946",
+      "username": "BigFave",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$1c8bd343060402dd47ef155d738004c7$b32cf4176c0378f14ea6995b107aa1663265665bd8bc222b76749858a048b6d04f827396a141092529ab4f8ef7c08737f17beb0cd14ddfc23cf82beecdabb381",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797025853270_02e4d55fa2ee8a01",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T21:50:43.354Z",
+      "activatedAt": "2026-12-11T21:52:53.051Z"
     }
   ]
 }
