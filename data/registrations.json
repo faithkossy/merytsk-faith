@@ -1439,6 +1439,23 @@
       "paymentId": "mt_1796984057770_c43ef3b7ab4aecbd",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:14:19.317Z"
+    },
+    {
+      "id": "2f2c75d8-c574-4ff9-bd7f-960a5d5edf6a",
+      "firstName": "Ezea",
+      "lastName": "Damian",
+      "fullName": "Ezea Damian",
+      "email": "ezeadamian13@gmail.com",
+      "phone": "+23407049913158",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Anthony135",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$00b12b808e5cc8df2a8002a475e50636$7e3fedec5bef705cc6176dc506189389aaf923378f107891831cf48ea9bee110dce0131bdf03948fa3f7e048313fa73d5bb3f541d4a4875afc30a90a03c11433",
+      "registrationTokenHash": "cf20c537548ce86bd4bfaf3b207c4ff056c65e5a9d317b08eec33f0cc2d41540",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:14:37.698Z",
+      "expiresAt": 1797070477698
     }
   ]
 }
