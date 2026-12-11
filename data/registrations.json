@@ -1858,6 +1858,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:53:06.922Z",
       "expiresAt": 1797072786922
+    },
+    {
+      "id": "c62202e1-1d6c-4c73-a8d0-075a11fba4d6",
+      "firstName": "Gift",
+      "lastName": "Mamudu",
+      "fullName": "Gift Mamudu",
+      "email": "mamudugift60@gmail.com",
+      "phone": "+23409066853308",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gifted",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f9ed881170d3c637e90419d5ba765054$3fbdce5b3d08938397825a77cdaaa4701f264339ca6d3efb366ec19af89825b51519df31b7a28ff8b3e404935bec24d66d6268d3e2ad8f3b0ab34ef5125e9c28",
+      "registrationTokenHash": "c24845faf776541a6d72f5475c0dfb597ea57585b3de2cfe23cbb1994afcf557",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:53:55.440Z",
+      "expiresAt": 1797072835440
     }
   ]
 }
