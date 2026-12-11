@@ -3437,6 +3437,23 @@
       "paymentId": "mt_1797001553579_bd39cfedfe8c62ac",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:05:55.073Z"
+    },
+    {
+      "id": "ff30b1db-b615-4e6c-a507-b9bbc32550f9",
+      "firstName": "Abibat",
+      "lastName": "Lami",
+      "fullName": "Abibat Lami",
+      "email": "abibatlami37@gmail.com",
+      "phone": "+23408167686663",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Lamile",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0eaeaa1a1812d8fbac95be650996dd83$aefad05e2a21b8d22fec717ba73bfdc201cf69bc65820df23c50ed4a69d33f4eba3d1dda51a7a621bb8fc08385f644bef8b9a1a895138c1481257c4603377a8a",
+      "registrationTokenHash": "c6ef4ed638792303ef33aaba750e68427cb823408e53fdd0667495c96f81dc65",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:08:55.779Z",
+      "expiresAt": 1797088135779
     }
   ]
 }
