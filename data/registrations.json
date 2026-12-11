@@ -3861,6 +3861,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T16:35:23.900Z",
       "expiresAt": 1797093323900
+    },
+    {
+      "id": "f2b06bbf-420e-4b36-a338-464f17423d93",
+      "firstName": "Promise",
+      "lastName": "Wil",
+      "fullName": "Promise Wil",
+      "email": "promiser125@gmail.com",
+      "phone": "+23409052991796",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Promise",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6c7ee3cb1ec70512a6991c4fe987de93$f445896b388ea01136ec126620e897d481d21554d58818b2a358b59c6cda6fcfd2d7ec225268bbbcc1b4d8f91b183911231b7ebc536aa56fa522b0708ba71760",
+      "registrationTokenHash": "4007cf4492e64534f67ff156e6e0703c631880f31026112eac17c3ca54911c51",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:38:30.093Z",
+      "expiresAt": 1797093510093
     }
   ]
 }
