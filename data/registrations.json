@@ -1909,6 +1909,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:54:44.566Z",
       "expiresAt": 1797072884566
+    },
+    {
+      "id": "94fd0ad2-6c2c-4733-a81e-a9c0edb0a158",
+      "firstName": "Success",
+      "lastName": "Omo",
+      "fullName": "Success Omo",
+      "email": "eseoheomoigberale65@gmail.com",
+      "phone": "+23408072765234",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mhizgift",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$095c335fca72b9f99c9671cc02d53de9$01315b56aaec57708a89e3fa829e5f7c5f7ecefa978457d998d33e01b0304737c7b5fc297144b9792c87597b110e0072289392a6106666faeb6da4270ed3f841",
+      "registrationTokenHash": "43bab29566f87aed30a30c60f8c9c1f8f4ba13715934224b863ce335897d4281",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:54:47.252Z",
+      "expiresAt": 1797072887252
     }
   ]
 }
