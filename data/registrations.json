@@ -1091,6 +1091,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:40:53.853Z",
       "expiresAt": 1797068453853
+    },
+    {
+      "id": "58cf50b5-f0cc-44ff-a99b-c5bc1e7cb23a",
+      "firstName": "Akhigbe",
+      "lastName": "Dominion",
+      "fullName": "Akhigbe Dominion",
+      "email": "judyefe@gmail.com",
+      "phone": "+23409011602349",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "daxxy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1e4b3bd3d63f5813c0d241747b30da64$14e83df56709f5adb1a13513efd4b6784e110c274fd44cac409b641f69b246c49cb4de3983e46cd2872a2ca8255181a713805f410c700e7f8e61da3dcb95b6e6",
+      "registrationTokenHash": "fa1802514ab82a67337727f20d1e4c7daf448f69653b02136b23d5f4bbd97f6a",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:45:35.194Z",
+      "expiresAt": 1797068735194
     }
   ]
 }
