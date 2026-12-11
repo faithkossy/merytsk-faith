@@ -4586,6 +4586,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:54:24.906Z",
       "expiresAt": 1797105264906
+    },
+    {
+      "id": "4792ea2d-ad74-4a8d-bae6-2610baae98b6",
+      "firstName": "Samuel",
+      "lastName": "Christopher",
+      "fullName": "Samuel Christopher",
+      "email": "samuelchris058666@gmail.com",
+      "phone": "+23407053260586",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ammy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a9980c3e6880775f3b5b6ffb561aea40$bfc08b475aeae8552642920022538aba011cdf1937b4d8d5c8a6f98a93e4be22363a10a491eb2ca4f867a8640643cb58bc09b2180c55d383bc7fbe5a6993dcd6",
+      "registrationTokenHash": "5a1622ec05471daef04a34a9883d8df1b55dab0c8b9a5ab0c80b6315c32305f5",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:54:48.164Z",
+      "expiresAt": 1797105288164
     }
   ]
 }
