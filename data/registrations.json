@@ -1739,6 +1739,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:33:33.518Z",
       "expiresAt": 1797071613518
+    },
+    {
+      "id": "80f27ddf-b705-4ed3-a1bf-b3813289f50e",
+      "firstName": "Christian",
+      "lastName": "Obongha",
+      "fullName": "Christian Obongha",
+      "email": "christianobongha74@gmail.com",
+      "phone": "+23409033229431",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chris",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6b6a3c2c0b800f50053b4a69900370c7$e5d7b09ae0cac0230519856794a78728b89a22133417a812ba940d855a9bf4e538fca55b51428a0f47812e1367131be9433beae6541c9d2b4f590ace4bc978fb",
+      "registrationTokenHash": "87e7d82bdff9bf113b570ac2b68ed789c6279794e90a9757d55fb2abbb66fee8",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:33:40.021Z",
+      "expiresAt": 1797071620021
     }
   ]
 }
