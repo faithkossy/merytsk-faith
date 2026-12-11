@@ -3226,6 +3226,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:32:28.715Z",
       "expiresAt": 1797085948715
+    },
+    {
+      "id": "656432e6-eaab-4f48-a8fc-b998a6e626df",
+      "firstName": "Jounghan",
+      "lastName": "Grace",
+      "fullName": "Jounghan Grace",
+      "email": "jounghantamaramiyensinteigrace@gmail.com",
+      "phone": "+23470679936262",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "jounghanta",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$55dd9be8f8014659fd50dea17418b348$8ad3994f383387377125a14e3e6887660eaed74431cde1d5751017169034c965ec23cfe3dbdeed643d27e0b8e597eb5011bdc3e9d594e64bde79b0f1d8341ee8",
+      "registrationTokenHash": "43915703fe702f93965eb41da17dd12676b774416d5a32091e66a92758a68c0c",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:36:35.600Z",
+      "expiresAt": 1797086195600
     }
   ]
 }
