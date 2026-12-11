@@ -4242,6 +4242,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T18:35:34.356Z",
       "activatedAt": "2026-12-11T18:38:18.556Z"
+    },
+    {
+      "id": "4cc8c4d8-54de-4569-97e2-ae234d7c0efd",
+      "firstName": "Oko",
+      "lastName": "Ugwu",
+      "fullName": "Oko Ugwu",
+      "email": "zealoussanctus@gmail.com",
+      "phone": "+23481387412587",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "okougwu",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e0336ad1de633f47a9f034aab5a2e19a$f470f2a80001bbe18daa4536c381b15d1d0b80504004bb462af1527537ba806ff6a1df2e440f5caf05c48cb11e8470a65da25a63f3e952e5c86b8e813ed22e54",
+      "registrationTokenHash": "d19e4dc0e551bf846a91575169f8c2cd4e9f919c075c22b40cbca5adbf1c9423",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:40:10.795Z",
+      "expiresAt": 1797100810795
     }
   ]
 }
