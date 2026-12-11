@@ -4273,6 +4273,36 @@
       "createdAt": "2026-12-11T14:40:08.852Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T15:10:08.000Z"
+    },
+    {
+      "id": "mt_1797000229089_af4b2d06f4711479",
+      "registrationId": "b142a6d2-33fc-430b-be71-17d5309bc23b",
+      "reference": "mt_1797000229090_6f096fe42b",
+      "customerName": "Aguma Amarachi",
+      "firstName": "Aguma",
+      "lastName": "Amarachi",
+      "email": "ifeanyiaffinity@gmail.com",
+      "phone": "+23409014164750",
+      "username": "Minwa",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5d5c7da84d21149b1d4e893204b87ca2$ef32c71e10026f65233a8deb4820be7d26604451f8bb6dff44e62145b5edfeb17c9c50bdfb4b9af9d02781dfb1d6e16ebd8ea3bc8610fd652e06ba9b9359bb4d",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0562939857",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "3e3b41eb42dd2a156207c336dc1814474ca402748fd45360496b5b3d3764d86e",
+      "activation": true,
+      "createdAt": "2026-12-11T14:43:50.508Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T15:13:50.000Z"
     }
   ]
 }
