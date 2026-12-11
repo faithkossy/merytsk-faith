@@ -559,6 +559,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:07:18.712Z",
       "expiresAt": 1797066438712
+    },
+    {
+      "id": "82261234-0af6-46aa-aa8d-841c11c074e8",
+      "firstName": "Blessing",
+      "lastName": "Chukwuemeka",
+      "fullName": "Blessing Chukwuemeka",
+      "email": "blessingchiamakachukwuemeka@gmail.com",
+      "phone": "+23407076379454",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sapphira",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5d52c989e3514a65a8dbf4f18d1cd678$ad33aa9a8cade8b1f7d30946c0609c91652104fabd4b0d69194a1bc1e11e2d8d82d07ca847f495b471e01a41df95f111958d1478e613ac898a9c7c7f988aa0b1",
+      "registrationTokenHash": "895cc5b093cf2c6dbdd273e647e62053de1ebc2a0d5f12b3434f848a5242a981",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:10:12.616Z",
+      "expiresAt": 1797066612616
     }
   ]
 }
