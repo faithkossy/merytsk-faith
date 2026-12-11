@@ -4038,6 +4038,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T18:07:06.062Z",
       "expiresAt": 1797098826062
+    },
+    {
+      "id": "7c7d9390-8b9b-4cf3-b703-29eb729c3cfc",
+      "firstName": "Jonathan",
+      "lastName": "Isaiah",
+      "fullName": "Jonathan Isaiah",
+      "email": "isaiahjonathan81@gmail.com",
+      "phone": "+23407075282431",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Zion",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ff1e2176e4f0e34859929430d179bf55$8638860c2e646fd2364070184f2ba493b0ed96487a426c7e2e831000c53872b6c2bb7c0dc589c78ca6545b4cda813357966b7ea5745f4a34d810250accdd1a99",
+      "registrationTokenHash": "f2abaa4496f28c923450c8538eaed3e24696dd390c784bc56b09dcf2f1f5ffa0",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:10:47.247Z",
+      "expiresAt": 1797099047247
     }
   ]
 }
