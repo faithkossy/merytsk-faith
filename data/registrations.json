@@ -2955,6 +2955,23 @@
       "paymentId": "mt_1796996627519_d1c93ef62d7e2524",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:43:48.568Z"
+    },
+    {
+      "id": "a60a599c-53b8-4d70-ba2d-67f14d6cd98a",
+      "firstName": "Ominyi",
+      "lastName": "Francis mbam",
+      "fullName": "Ominyi Francis mbam",
+      "email": "ominyifrancis646@gmail.com",
+      "phone": "+23408161595810",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Francis00",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f0386809107ddde564cc9db713dc182c$76b91e30bc30002274dcc3be820e75f11d448f90309a656143571968b526e4bfa9ebf65713a873f8c5f8a7144ae1ef5b5dd8c3324362c2f00fa9d9be007b1e0a",
+      "registrationTokenHash": "1b32997887e2fa8f96613f0f0e9efd930dfbb1e8d267738262738e71dd8c4422",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:45:28.682Z",
+      "expiresAt": 1797083128682
     }
   ]
 }
