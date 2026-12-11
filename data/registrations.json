@@ -3937,6 +3937,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T17:30:04.233Z",
       "expiresAt": 1797096604233
+    },
+    {
+      "id": "5f2d0fda-fd8a-4dce-b6fb-8eaa51d8d42b",
+      "firstName": "Abdullahi",
+      "lastName": "Opeyemi",
+      "fullName": "Abdullahi Opeyemi",
+      "email": "opeyemiabdullah701@gmail.com",
+      "phone": "+23408108601356",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "JargoDc",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1f9a52897be6439d920352f52f463c42$52ce600c74e15b03db3997a1192d2b1d6defd0b1ff5d9c20f5fb439c42b3c56ff371546f75905e1e110b3489bbed4a9ff62091419104e3c070d3c77899657589",
+      "registrationTokenHash": "70919d5d141cd05b7af23ed92afc589b971308bfea9d39a0776a49492efac64f",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:39:13.492Z",
+      "expiresAt": 1797097153492
     }
   ]
 }
