@@ -3458,6 +3458,23 @@
       "paymentId": "mt_1797001765148_1fcea45e59807b49",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:09:26.301Z"
+    },
+    {
+      "id": "70511939-aff2-4725-9a7b-3d98b2c678c5",
+      "firstName": "Evelyn",
+      "lastName": "Bassey",
+      "fullName": "Evelyn Bassey",
+      "email": "senoeverest@gmail.com",
+      "phone": "+23409066905811",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Everest",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ecef00e65f062d6c167fba78db505851$17866bd730566b03857eded2e0be8437ed10436c8e0d75e6027f1e01adffe84775ce9fb6956df0915ec95d2c19a5385b5b31cccd8d1745e2ad9bf14f7d233700",
+      "registrationTokenHash": "570cc85745198d0bbd55c7a5ae7410ad9bd4af049368ee68803357a5351c4de2",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:15:47.992Z",
+      "expiresAt": 1797088547992
     }
   ]
 }
