@@ -4394,6 +4394,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:03:49.497Z",
       "expiresAt": 1797102229497
+    },
+    {
+      "id": "3a47baa0-a774-476d-8974-3e0e46519f0b",
+      "firstName": "Omeke",
+      "lastName": "Daniel",
+      "fullName": "Omeke Daniel",
+      "email": "chinweoku93@gmail.com",
+      "phone": "+23409016481123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chinweokwu",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$62f4a70cf87003ec3f0dc013e3ffd814$adbfda431de922111d9071d4d934c89915f36c015481a7a499cb340e78d541ee221dc27c4f7b04c2acb89507d5cf4a89685dc9d6527ca1a7df108e8862bb8293",
+      "registrationTokenHash": "3c76a581bf6a2dae0daced4997ced71b407cfd41bb92dbe2ad01b0b3d37b797e",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:10:11.288Z",
+      "expiresAt": 1797102611288
     }
   ]
 }
