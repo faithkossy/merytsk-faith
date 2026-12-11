@@ -2763,6 +2763,36 @@
       "createdAt": "2026-12-11T12:10:03.916Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:40:02.000Z"
+    },
+    {
+      "id": "mt_1796991256279_512642f2637aceca",
+      "registrationId": "c2a2927d-13c7-466a-84bd-169bbd931c51",
+      "reference": "mt_1796991256280_8ca50a48ab",
+      "customerName": "Ridwanullahi Babatunde",
+      "firstName": "Ridwanullahi",
+      "lastName": "Babatunde",
+      "email": "ridwanullahitolanibabatunde9@gmail.com",
+      "phone": "+23409138473999",
+      "username": "Ridwanull",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b27a042c933ce1066b45afdd3074917a$4a2922cb4d06cad291d9b69bc48959f183a56254a89e93c444ba7162006d397508fc137623ace00577813f6b648609a02aaf71226f2f76523bb6747acf533d05",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0484481904",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "df347d52ee655c7775a591a59bdffb1950a28b25d8963c3743194923bea938bd",
+      "activation": true,
+      "createdAt": "2026-12-11T12:14:17.390Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:44:17.000Z"
     }
   ]
 }
