@@ -5523,6 +5523,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T23:04:48.788Z",
       "activatedAt": "2026-12-11T23:07:08.121Z"
+    },
+    {
+      "id": "2ad79806-572f-4eef-b88b-f156c5467ee2",
+      "firstName": "Ezekiel",
+      "lastName": "Daniel",
+      "fullName": "Ezekiel Daniel",
+      "email": "d66194653@gmail.com",
+      "phone": "+23408161152916",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "danny",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$af0c35608d912108ee3f65c0b44a00af$4d9efe496cb052a8ada199884730e06bf3942448245aead74e24dd693513fb549c4f0bb6f07949f0dad080d1b5dd6e488ed8c2e81ae0a38d6c79478a79e6cc78",
+      "registrationTokenHash": "67611082bef5bbdfcfed72bdc224ea09500874c33a9bd0cf289f86bbd2a13e78",
+      "status": "pending",
+      "createdAt": "2026-12-11T23:09:28.966Z",
+      "expiresAt": 1797116968966
     }
   ]
 }
