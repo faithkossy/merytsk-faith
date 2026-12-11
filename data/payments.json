@@ -5222,12 +5222,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "043fde9f7878155661c90260d1e1a78674aff9d5c8de845467243de7ee59a3df",
       "activation": true,
       "createdAt": "2026-12-11T18:04:41.754Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T18:34:41.000Z"
+      "activationExpiresAt": "2026-12-11T18:34:41.000Z",
+      "supersededAt": "2026-12-11T19:39:06.157Z"
     },
     {
       "id": "mt_1797012530033_758f77737086207d",
@@ -6008,6 +6009,36 @@
       "createdAt": "2026-12-11T19:38:21.653Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T20:08:21.000Z"
+    },
+    {
+      "id": "mt_1797017944963_8c074f9fe92f3955",
+      "registrationId": "692e60f0-2935-4c19-977e-10df180bd64c",
+      "reference": "mt_1797017944963_5c59dea244",
+      "customerName": "Okorie Princess",
+      "firstName": "Okorie",
+      "lastName": "Princess",
+      "email": "princessokorie959@gmail.com",
+      "phone": "+23408121813542",
+      "username": "princess",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$146e7356a8fbf312f4c43586cae1c859$9cf482261aee101d82928fa379adfa39df76dab4ad05179ec849f73ec60f3d1616a76cabc1a8e92f5fe20addba80dd2b1fc69539766b00c1d279a94a20274ee3",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0879008170",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "a6e936d65d713a00fcc9f7edd0741ec6b3aacd6fab5690eb51247a4ceda7f62b",
+      "activation": true,
+      "createdAt": "2026-12-11T19:39:06.157Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T20:09:05.000Z"
     }
   ]
 }
