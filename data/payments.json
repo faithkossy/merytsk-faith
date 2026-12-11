@@ -2914,6 +2914,36 @@
       "createdAt": "2026-12-11T12:24:43.770Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:54:43.000Z"
+    },
+    {
+      "id": "mt_1796991983378_1617f4c66686130b",
+      "registrationId": "fa3ba0d3-c3ce-4159-95e7-cfe1b63a7896",
+      "reference": "mt_1796991983378_05e7073052",
+      "customerName": "Precision Bitcoin",
+      "firstName": "Precision",
+      "lastName": "Bitcoin",
+      "email": "preciouscrypto07@gmail.com",
+      "phone": "+23408104050966",
+      "username": "Bitcoin12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a2b717235a964e91152faeec6007e8e6$b06365e7d8173165dda69ee70dd2fc47811561884b8eb7452c4e46f778a9a8c258581b2196cdfcfffd647b6d4bdf88e01e709a3eee81574f4568cc2283727827",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0651312501",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "5d5389e2e136c78f8668dbbcc488c065b295cfcc68549c093a3708ab979424e6",
+      "activation": true,
+      "createdAt": "2026-12-11T12:26:25.231Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:56:24.000Z"
     }
   ]
 }
