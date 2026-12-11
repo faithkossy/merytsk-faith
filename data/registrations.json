@@ -3399,6 +3399,23 @@
       "paymentId": "mt_1797000749508_67eae24129309b42",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:52:30.698Z"
+    },
+    {
+      "id": "4b4ff42c-cd90-4680-8718-4a3126f6aa80",
+      "firstName": "CHIDERA",
+      "lastName": "DORATHY",
+      "fullName": "CHIDERA DORATHY",
+      "email": "chideradora123@gmail.com",
+      "phone": "+23409169649474",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chidera202",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f5a7d0c2c85c5df8117f8dba813b6662$af9263cb56a183e63e0378115be553fdc3f89f8671b7dd9c2dcb0943b6a86ef3af86675af46d4ae9f219cf2bdbf5691aabe89ea32118597576896fd977ba8f14",
+      "registrationTokenHash": "db2043c8892d262aeec92709835a471bb04fbb0d768f30b5072c37bd2009ad46",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:03:55.460Z",
+      "expiresAt": 1797087835460
     }
   ]
 }
