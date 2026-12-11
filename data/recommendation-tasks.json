@@ -1,133 +1,133 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-10T23:29:14.429Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-11T23:29:13.761Z",
   "source": "dummyjson",
   "tasks": [
     {
-      "id": "2026-12-11-product-67-18",
+      "id": "2026-12-12-product-163-12",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Mug Tree Stand",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Cat Food",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/cat-food/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-11-product-183-163",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Green Oval Earring",
-        "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
         "name": "Girl Summer Dress",
         "image": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/thumbnail.webp",
         "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-11-product-6-88",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Calvin Klein CK One",
-        "image": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp",
-        "emoji": "📦"
       },
       "productB": {
-        "name": "Nike Air Jordan 1 Red And Black",
-        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
+        "name": "Annibale Colombo Sofa",
+        "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-11-product-185-57",
+      "id": "2026-12-12-product-117-180",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Black & Brown Slipper",
-        "image": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/thumbnail.webp",
+        "name": "Sportbike Motorcycle",
+        "image": "https://cdn.dummyjson.com/product-images/motorcycle/sportbike-motorcycle/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Fine Mesh Strainer",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/thumbnail.webp",
+        "name": "Dress Pea",
+        "image": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-11-product-74-49",
+      "id": "2026-12-12-product-140-130",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Spoon",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/thumbnail.webp",
+        "name": "Basketball",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Black Aluminium Cup",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp",
+        "name": "Realme XT",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-11-product-175-37",
+      "id": "2026-12-12-product-82-42",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "White Faux Leather Backpack",
-        "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp",
+        "name": "New DELL XPS 13 9300 Laptop",
+        "image": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Red Onions",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/red-onions/thumbnail.webp",
+        "name": "Water",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/water/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-11-product-27-84",
+      "id": "2026-12-12-product-151-104",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Honey Jar",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/thumbnail.webp",
+        "name": "Tennis Ball",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Gigabyte Aorus Men Tshirt",
-        "image": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/thumbnail.webp",
+        "name": "Apple iPhone Charger",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-11-product-106-193",
+      "id": "2026-12-12-product-24-69",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Apple Watch Series 4 Gold",
-        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp",
+        "name": "Fish Steak",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Watch Gold for Women",
-        "image": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/thumbnail.webp",
+        "name": "Plate",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-12-product-36-141",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Protein Powder",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/protein-powder/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Basketball Rim",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-12-product-188-148",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Pampi Shoes",
+        "image": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Golf Ball",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/thumbnail.webp",
         "emoji": "📦"
       }
     }
