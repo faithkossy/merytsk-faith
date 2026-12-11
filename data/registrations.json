@@ -778,10 +778,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T09:28:15.283Z",
       "expiresAt": 1797067695283,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1796985228908_e5ceb88bd59e4fd7",
+      "selectedPackage": "master",
+      "paymentId": "mt_1796985246156_2743c81904bd663c",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T10:33:49.895Z"
+      "updatedAt": "2026-12-11T10:34:07.747Z"
     },
     {
       "id": "e426c9f5-3888-4df6-86ac-715858967ce8",
