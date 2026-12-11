@@ -3035,6 +3035,36 @@
       "createdAt": "2026-12-11T12:32:18.722Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T13:02:18.000Z"
+    },
+    {
+      "id": "mt_1796993172342_83f263fe12793022",
+      "registrationId": "04199ada-38b3-41a5-a249-4ba012f9a5da",
+      "reference": "mt_1796993172342_3d84593c44",
+      "customerName": "Cosmos Favour",
+      "firstName": "Cosmos",
+      "lastName": "Favour",
+      "email": "cosmosmunachi00@gmail.com",
+      "phone": "+23408038726579",
+      "username": "luna",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9caf8607731f62bf4912636b2ac495dd$98794e48c1b22875f60cbfbdaa7eae0dd856bcebd613706bbf3bb1b9d5b629c77c8721be88bb4d5c7a4d4e9ce6b4e93503fcb05c58781d964a50f8e55742a5ef",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2481242319",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "8c114bda918ce3ca3f3baee703e8b5db31d3eef8c8893882e260dff1f96c43b7",
+      "activation": true,
+      "createdAt": "2026-12-11T12:46:13.483Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T13:16:13.000Z"
     }
   ]
 }
