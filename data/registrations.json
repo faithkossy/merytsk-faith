@@ -956,6 +956,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:33:25.641Z",
       "expiresAt": 1797068005641
+    },
+    {
+      "id": "c1d903d2-2a9d-4cef-b361-bad206881587",
+      "firstName": "Akanimoh",
+      "lastName": "Prince",
+      "fullName": "Akanimoh Prince",
+      "email": "akanprince94@gmail.com",
+      "phone": "+23408086635628",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Prince",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4b0b004a7edfd1b8c453f33ae0aefffe$fb7ecdfc6d06746e2809c680333a07c79da5879c1134a971dcf86185a99b6dc7486f55cd34a48c994c071ba54b831a4f04c3042d4f2224244992a9ad51faba6f",
+      "registrationTokenHash": "90d96e93d7f45cb5f8ba62b1a6e84355d4b872ad4ec21d517fd3406e50c24a3b",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:34:38.440Z",
+      "expiresAt": 1797068078440
     }
   ]
 }
