@@ -3780,6 +3780,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T16:16:36.387Z",
       "expiresAt": 1797092196387
+    },
+    {
+      "id": "5cdbec89-be40-4bc9-8013-33aed1c0a36e",
+      "firstName": "Amina",
+      "lastName": "Ahmed",
+      "fullName": "Amina Ahmed",
+      "email": "ahmedaminat143@gmail.com",
+      "phone": "+23407038507646",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ahmedamina",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0d8f115079f8735da2a788bd0d35f77f$39191eadf8fa424cd4c298769d32b6380ff5f536e4cdf7119d08a59f64d91387e7474e652b7f8cc9eb18534f26bfbbfb4a926ecbba7b40b22e052aa795e6e945",
+      "registrationTokenHash": "93dfcb0c43b9e97017f38256ef616425553e85ba2cc3109d64ee6822b868e30f",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:21:54.070Z",
+      "expiresAt": 1797092514070
     }
   ]
 }
