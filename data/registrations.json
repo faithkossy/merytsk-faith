@@ -2189,6 +2189,23 @@
       "paymentId": "mt_1796988874637_3eea9ef037391849",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:34:35.920Z"
+    },
+    {
+      "id": "71fb1382-13bb-4802-8cb9-a699d2ef792a",
+      "firstName": "Wealth",
+      "lastName": "Loveth",
+      "fullName": "Wealth Loveth",
+      "email": "wealtharchitectacademy13@gmail.com",
+      "phone": "+23409064209935",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "wealth",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$96180b923d7fdccd1d33f81c7e941490$ab3c54f430db8b24997241f6014afe74705b64079c48237fbb954ff751deda7907daca6464e4da11f77936794d4fd53663f080aea608d73ec1eb4d9d34e88150",
+      "registrationTokenHash": "a2f560646024d22cd1f898b2bd68366d4ea526b86b825946369455cede454ebe",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:36:50.750Z",
+      "expiresAt": 1797075410750
     }
   ]
 }
