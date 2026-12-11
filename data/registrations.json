@@ -3319,6 +3319,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:42:00.453Z",
       "expiresAt": 1797086520453
+    },
+    {
+      "id": "16b23257-a12f-4a6d-b4e8-afabdb299cb7",
+      "firstName": "Gideon",
+      "lastName": "Oduma",
+      "fullName": "Gideon Oduma",
+      "email": "gideonoche3@gmail.com",
+      "phone": "+23409076746989",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gideonoche",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$595dffcc41ea02b7443bf74e34226b4e$86ea5d39666fd216146fc7673d443210e3b1d990f1e56011643e136485f243a8f7e21a9866defc8ce4443e3cd99236b10e09eb64c41f8966bfe81da806e0b6d5",
+      "registrationTokenHash": "9785c3e10e724a059d8100f8a1873ba5bb9ba54f74d76664d17e7ca86a16112b",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:43:27.119Z",
+      "expiresAt": 1797086607119
     }
   ]
 }
