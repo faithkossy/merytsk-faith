@@ -5166,6 +5166,23 @@
       "paymentId": "mt_1797025733098_114873a6c34a2f17",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T21:48:54.333Z"
+    },
+    {
+      "id": "0d5148c8-c329-4c10-9e65-5afd2a2b0dfe",
+      "firstName": "Idris",
+      "lastName": "Abdulkabir",
+      "fullName": "Idris Abdulkabir",
+      "email": "idrisabdulkabir22@gmail.com",
+      "phone": "+23408060465920",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "khasfat",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6f8812057cead550c41965fa23238a70$218c4caeb283e53dfd6b4561ae8e540ebb715879146459b119254864a78d8f0ee4f2834ff98230d845f1790f9bf4c836de7f10177dc0ac48661290e73bfc378d",
+      "registrationTokenHash": "cfb398f125a1fd4aac599aff41f142a59f25d6dcdadc0237ac0ce815a394aa8f",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:49:12.384Z",
+      "expiresAt": 1797112152384
     }
   ]
 }
