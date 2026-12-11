@@ -2643,6 +2643,36 @@
       "createdAt": "2026-12-11T11:51:32.106Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:21:31.000Z"
+    },
+    {
+      "id": "mt_1796990251214_173d75b8940cb4a2",
+      "registrationId": "d2e81d36-2ac5-436b-a410-80898939fc65",
+      "reference": "mt_1796990251214_88966bbca3",
+      "customerName": "Jessie Peter",
+      "firstName": "Jessie",
+      "lastName": "Peter",
+      "email": "jessieosas88@email.com",
+      "phone": "+23407034388513",
+      "username": "Jessie123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$72d8b0f38b67827e6a49e752b63f86cd$4094ad928dd9a7e84a0003f669717c5a0308cf8d2576b1824c91109712c5e231644d12c570daf43b35086f321f16b615657f244cf6515488927329cb3e88ffb6",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3337015558",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "16c4fdf18cdee16f5133b0d0fcd34804c0a17a0951249978cb5cd2505693b9e8",
+      "activation": true,
+      "createdAt": "2026-12-11T11:57:32.270Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:27:32.000Z"
     }
   ]
 }
