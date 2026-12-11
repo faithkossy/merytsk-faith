@@ -994,6 +994,23 @@
       "paymentId": "mt_1796981832292_85bebd3e51e375da",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:37:13.577Z"
+    },
+    {
+      "id": "358d5588-5ed1-428b-b942-71884be8b498",
+      "firstName": "John",
+      "lastName": "Sunday",
+      "fullName": "John Sunday",
+      "email": "davidjosephsunday123@gmail.com",
+      "phone": "+23409028511099",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "donecome",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$71e2aebe0c9285288f9003aacc2f6e6e$7dfda7971314bc8d96be3fdf8c1641188a58be17f82440482c1498e3e94ff5e78a89348e207962307555062a6802ea3758d3de681481f7d47aa4108811cb44da",
+      "registrationTokenHash": "bc24b7054e828e2dfbca5a650639e5d90c9be38427c041b350b46066bb8db942",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:39:06.188Z",
+      "expiresAt": 1797068346188
     }
   ]
 }
