@@ -1608,6 +1608,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:25:19.867Z",
       "expiresAt": 1797071119867
+    },
+    {
+      "id": "dc3a986b-96d6-4b1f-9bb5-32a652e8a6af",
+      "firstName": "Chimezie",
+      "lastName": "Miracle",
+      "fullName": "Chimezie Miracle",
+      "email": "chimeziemiraclenmesoma@gmail.com",
+      "phone": "+23408123406867",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "miracle",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5ca2f376bf3645ce7718f60589220c87$c4039f0e60b2d1c5f9f53cce5f4a84eea17433a17fed6dc0b7b24e0b4e94ace191121fbbd6e105de2a2a14674dd9ae14ec18a9faa1a89895509b7623ab95ef00",
+      "registrationTokenHash": "197fd9774ffd07cb33b2919021485cfb19a7146c0768a10f7fd23f2d0df5c78a",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:25:33.890Z",
+      "expiresAt": 1797071133890
     }
   ]
 }
