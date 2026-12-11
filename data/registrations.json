@@ -2151,6 +2151,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:25:30.506Z",
       "expiresAt": 1797074730506
+    },
+    {
+      "id": "46637380-b1c4-4203-9f4e-aa034f127106",
+      "firstName": "Emmanuel",
+      "lastName": "Oyebade",
+      "fullName": "Emmanuel Oyebade",
+      "email": "emixbrown13@gmail.com",
+      "phone": "+23480233940856",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Emixbrown",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$98dbf76d9a9a24a28991a98d261e3361$38f760e572d2f98f0acb05421bce026bfc628eb6e88d67d4b559ada50e8d665b8d8f31490377375c11bad6beeb59e83da7377ae0dbafbad8ae1cca432ec1edb9",
+      "registrationTokenHash": "a5ed97c3eab99e357cf9254545dddce21a2182b15ada225bccb17a7dfb80332b",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:28:40.166Z",
+      "expiresAt": 1797074920166
     }
   ]
 }
