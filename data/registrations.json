@@ -2371,6 +2371,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:04:52.070Z",
       "expiresAt": 1797077092070
+    },
+    {
+      "id": "ac6e6381-0ba4-4817-91b9-a76415f50385",
+      "firstName": "Ikenna",
+      "lastName": "Ugwu",
+      "fullName": "Ikenna Ugwu",
+      "email": "ugwuikennadaniel@gmail.com",
+      "phone": "+23409067328555",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Daniel1314",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$14c3db0f4587e93e2b82a5df20b18b28$dbbf154e1a8885702eee8f0495b93d012c0610bac5b4ac122624cd9404aeb2662affa18de37a7254cbee40e45505a981f597ac582072e4986e5feac6374ac1dd",
+      "registrationTokenHash": "4a6d7f73e36723bb5680f482bf6aa3d012ade9189d8bffa65ffc3717197cc950",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:08:43.624Z",
+      "expiresAt": 1797077323624
     }
   ]
 }
