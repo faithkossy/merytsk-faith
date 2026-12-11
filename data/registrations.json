@@ -5445,6 +5445,23 @@
       "paymentId": "mt_1797028738528_3a2f3b5dd4dcf218",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T22:38:59.776Z"
+    },
+    {
+      "id": "605c7d0e-a374-4d0f-a9bc-316d15c54da5",
+      "firstName": "Peter",
+      "lastName": "Oteikwu",
+      "fullName": "Peter Oteikwu",
+      "email": "peteroteikwu00@gmail.com",
+      "phone": "+23408133472223",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "oteikwupet",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8af0a1c0eb56988f38e93e2703e0eccd$b105093bb6a2f7864e7ea30d57e79097dda1921c1c53b7759c846283a987b8b6fe7d3a15f42e90e626ceff47b6c0469335b787ff677ea20dd82dd8f4578ae8b9",
+      "registrationTokenHash": "5429ab6c167b370275ae7017fa8283940e4c95c26b76adb6f9d6ace4589ca4de",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:42:35.769Z",
+      "expiresAt": 1797115355769
     }
   ]
 }
