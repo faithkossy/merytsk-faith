@@ -559,6 +559,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T10:03:35.978Z",
       "activatedAt": "2026-12-11T19:39:12.899Z"
+    },
+    {
+      "id": "mt_user_1797019778242_bb1282eab468",
+      "firstName": "Peter",
+      "lastName": "Okon",
+      "fullName": "Peter Okon",
+      "name": "Peter Okon",
+      "email": "okonp8727@gmail.com",
+      "phone": "+23409136918039",
+      "username": "certified",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a0022128e058c110ca4082844d47148a$81014d1de9d3125841ac3619444dcf046d96a2e49ddaf9b124d243a8543fabb7cff98377bb94925b0759b14071510178046fbb02a3f90da9753d4d9b0dbb5f82",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797019498275_a691b268d28b97c5",
+      "referredBy": "Michael",
+      "createdAt": "2026-12-11T20:04:21.487Z",
+      "activatedAt": "2026-12-11T20:09:38.242Z"
     }
   ]
 }
