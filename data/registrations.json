@@ -2548,6 +2548,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:25:52.361Z",
       "expiresAt": 1797078352361
+    },
+    {
+      "id": "fa3ba0d3-c3ce-4159-95e7-cfe1b63a7896",
+      "firstName": "Precision",
+      "lastName": "Bitcoin",
+      "fullName": "Precision Bitcoin",
+      "email": "preciouscrypto07@gmail.com",
+      "phone": "+23408104050966",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bitcoin12",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a2b717235a964e91152faeec6007e8e6$b06365e7d8173165dda69ee70dd2fc47811561884b8eb7452c4e46f778a9a8c258581b2196cdfcfffd647b6d4bdf88e01e709a3eee81574f4568cc2283727827",
+      "registrationTokenHash": "1c6ded1c278dccdd0cb3f8f52290ec0cfc37314378b95dbe79a3803544f7e3de",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:26:09.321Z",
+      "expiresAt": 1797078369321
     }
   ]
 }
