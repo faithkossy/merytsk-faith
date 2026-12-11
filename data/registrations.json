@@ -2451,6 +2451,23 @@
       "paymentId": "mt_1796991384956_3e8b7706c83bf8fc",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:16:26.124Z"
+    },
+    {
+      "id": "e245aeef-f860-4a06-9757-655b8e6ffbe0",
+      "firstName": "Adaeze",
+      "lastName": "Cletus",
+      "fullName": "Adaeze Cletus",
+      "email": "cletusadaeze566@gmail.com",
+      "phone": "+23409161369043",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ada",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$2e610919f2934eda27a4d9c651f4600a$83824ecc24ba6ccc133e8fc6c3efdc984a9811cf6f8aebd6bca869caeadc5bb5729e6377ab3d47bd7ba3a11b3f2fa4d2022d10e283a99be80a341830e33eed22",
+      "registrationTokenHash": "0e78d8717ed5155678874df539e58901cfe929467d62a43fbf28039b7a19b99a",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:17:23.175Z",
+      "expiresAt": 1797077843175
     }
   ]
 }
