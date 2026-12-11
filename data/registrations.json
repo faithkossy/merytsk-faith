@@ -3602,6 +3602,23 @@
       "paymentId": "mt_1797003703833_d0e1d5e57168b248",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:41:44.696Z"
+    },
+    {
+      "id": "70f26075-4687-4621-a820-1008b4c7e667",
+      "firstName": "Joshua",
+      "lastName": "Joseph",
+      "fullName": "Joshua Joseph",
+      "email": "josephjoshuadumlebabari@gmail.com",
+      "phone": "+23408143663332",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Joshua",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8dc34bb947743ac78ed6679ac0671a63$42b53a73382aaaeb6402d7343535bc3ece1f904f6fd092debe4e5bb03a36f744c90c7aa58e705b2dfc2b2407726a347611b0bb1c1bdb370be32706e54927ce9d",
+      "registrationTokenHash": "50bc84369a0fcf519e231c234ab4c7d2de169ea33224e789e9072fd81fda7d4f",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:48:21.468Z",
+      "expiresAt": 1797090501468
     }
   ]
 }
