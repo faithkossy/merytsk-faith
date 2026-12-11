@@ -671,6 +671,36 @@
       "createdAt": "2026-12-11T09:17:18.624Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T09:47:18.000Z"
+    },
+    {
+      "id": "mt_1796980708014_5941ce7b8934cc77",
+      "registrationId": "597de3a0-36d9-442a-a75c-471645cd043d",
+      "reference": "mt_1796980708014_b25e5a6e52",
+      "customerName": "COACHLEX COACHLEX",
+      "firstName": "COACHLEX",
+      "lastName": "COACHLEX",
+      "email": "effjoe76@gmail.com",
+      "phone": "+23408069494196",
+      "username": "COACHLEX",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$da61c7176695eb0912b632fc1844e4da$dd0062c77bbbbaccf3aa63cb3796d6574332452d0c54c10d76a1978a915edf8c9dfcf8e31807125ea6166303922bed5ee780ccfcde2173cd406448ad4d905023",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3800540846",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "db3aab25f21e73a7bb43ab490c399bbb1442fece97586a47a15f78ddfcf55c20",
+      "activation": true,
+      "createdAt": "2026-12-11T09:18:29.055Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T09:48:28.000Z"
     }
   ]
 }
