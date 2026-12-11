@@ -6308,12 +6308,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "ba675523c7f4cb6442cbe8aae15a4aedadd0080a9127b330769e526ebe5540b3",
       "activation": true,
       "createdAt": "2026-12-11T20:17:35.563Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T20:47:35.000Z"
+      "activationExpiresAt": "2026-12-11T20:47:35.000Z",
+      "supersededAt": "2026-12-11T20:18:19.159Z"
     },
     {
       "id": "mt_1797020257326_011e8c70e1b69161",
@@ -6375,6 +6376,36 @@
       "createdAt": "2026-12-11T20:17:44.930Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T20:47:44.000Z"
+    },
+    {
+      "id": "mt_1797020298037_540b5d0abfd2664a",
+      "registrationId": "575e5906-8ed5-467c-b994-f30b0ae3d7a2",
+      "reference": "mt_1797020298037_fbcb7b8dc0",
+      "customerName": "Aponku Halimat Temitope",
+      "firstName": "Aponku",
+      "lastName": "Halimat Temitope",
+      "email": "maniquilfh@gmail.com",
+      "phone": "+23409137722375",
+      "username": "Arike",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$931c50678a9a4c197433f1b8872481cb$274c49555b2d2cb137086a1a8bb36d0112310983362b3844b240f284081f62613e37b8fe3817a20e2bacf940a4c9f24c92cef4c9ac99b85c42963da721822157",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1271706936",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "020307074cd1e4904164a70903f6809d6e9421c4560fe3d96e846d92123936ae",
+      "activation": true,
+      "createdAt": "2026-12-11T20:18:19.159Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T20:48:18.000Z"
     }
   ]
 }
