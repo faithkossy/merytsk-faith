@@ -4086,6 +4086,36 @@
       "createdAt": "2026-12-11T14:30:37.357Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T15:00:37.000Z"
+    },
+    {
+      "id": "mt_1796999483079_efb69bd117d836ff",
+      "registrationId": "645f8e63-3497-4181-8cfa-fef2d0f08052",
+      "reference": "mt_1796999483079_cab64b69ce",
+      "customerName": "Price Less",
+      "firstName": "Price",
+      "lastName": "Less",
+      "email": "lesslove582@gmail.com",
+      "phone": "+23408140442641",
+      "username": "priceless",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6bab4fc05ff824b25c452eb0f19980dd$0f8335cbbfe169ff702795f9a90154495473f19ac0b65adcfa2e0c80d1fe80a51e8888d2f9715770904ca9372308fd10c65c4dd14163e876ff1b7fad50473cce",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1687921262",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "96aff90ef5c8a7e13c94817d1c4ce3f53a5761d6a9f6dc3693231786f0d958ee",
+      "activation": true,
+      "createdAt": "2026-12-11T14:31:24.432Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T15:01:24.000Z"
     }
   ]
 }
