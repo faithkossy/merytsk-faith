@@ -2510,6 +2510,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:21:50.159Z",
       "expiresAt": 1797078110159
+    },
+    {
+      "id": "a2cadaab-04c1-4cc6-83fa-a9b4f3a735f6",
+      "firstName": "Onwuyhali",
+      "lastName": "Blessing",
+      "fullName": "Onwuyhali Blessing",
+      "email": "blessingonwunali00@gmail.com",
+      "phone": "+23408068652474",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Blessing",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$56a238b0b10a4d972552068b2f9f4e7d$2563f98e27f98fd1f4cc65cf2991fec10e77bc10577d4f8a1a8f42765579b06a9154c598a8ca6904121081bc9f1ae0143811d4bd215d0b805a49a13df35807a1",
+      "registrationTokenHash": "ef35ebfa8253836403b955e084e92c2657480c53f48310596009e229ae6e0c13",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:22:43.544Z",
+      "expiresAt": 1797078163544
     }
   ]
 }
