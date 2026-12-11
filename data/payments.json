@@ -6068,6 +6068,36 @@
       "createdAt": "2026-12-11T19:44:58.516Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T20:14:58.000Z"
+    },
+    {
+      "id": "mt_1797018753263_37a38a65ce58f86d",
+      "registrationId": "e60cd1da-0c6b-44c9-b250-8a1e179a712c",
+      "reference": "mt_1797018753263_5ecd83ae40",
+      "customerName": "Favour Purity",
+      "firstName": "Favour",
+      "lastName": "Purity",
+      "email": "onyebuchif935@gmail.com",
+      "phone": "+23408103592466",
+      "username": "Godsfavour",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$1cb8da01013c5179440414611a969866$17f2051ee75958c465f37e7f37ed71ca02b86e94c48ef5d18a280b7aaf31da0105dfe5a3a725e67e5df14a2d0a1491a9ebc39ba497edad700978fb46bd14c38c",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0763759470",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "98f5c6e55e3e9fdcf7c317fd93c1fbb371f5d0d26d711bb6cb76f617b2b47a83",
+      "activation": true,
+      "createdAt": "2026-12-11T19:52:34.628Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T20:22:34.000Z"
     }
   ]
 }
