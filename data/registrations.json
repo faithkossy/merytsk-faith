@@ -4339,6 +4339,23 @@
       "paymentId": "mt_1797015377330_8431ab6917174b76",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T18:56:18.532Z"
+    },
+    {
+      "id": "33befbbf-deb6-43c3-9cf1-a8ee103ccb62",
+      "firstName": "Joe",
+      "lastName": "Lee",
+      "fullName": "Joe Lee",
+      "email": "joeleeph2026@gmail.com",
+      "phone": "+23409013173194",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "NwaG",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$9365a573b358bca1f08fb2d406b876f8$5c324bf98275b242be54d66ba25956d022dc805f0c3c927b239f523f22fe73fb2d1b4f43ee6c5eb54b08a074b9548a92112429173166e0afcf17f10a33b5d8cc",
+      "registrationTokenHash": "e6f00af58fa2911e7b39ee82bc4be88a8557aaafeef8ce72a505a951bb022b51",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:57:04.522Z",
+      "expiresAt": 1797101824522
     }
   ]
 }
