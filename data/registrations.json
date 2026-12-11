@@ -1473,6 +1473,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:15:16.463Z",
       "expiresAt": 1797070516463
+    },
+    {
+      "id": "2743cd6d-6084-4323-a28c-055e8a2f35fb",
+      "firstName": "Lora",
+      "lastName": "Pea",
+      "fullName": "Lora Pea",
+      "email": "peaceosiele65@gmail.com",
+      "phone": "+23407046715096",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "pea",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$fc421c170584607bcf53b0aa3d792fb2$31a8de9f37cf07775bd9a2c2ce24d60f7b15f7aa56222761bb93320f4b267a59dab6b18912d76e4780213e851a3ce4503cfc1af63c63ea07e2d426a191368b5b",
+      "registrationTokenHash": "0c12f913948f2911437e2da8e5edc971d528c09558a4df5af47ef5ceaad32b73",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:16:08.861Z",
+      "expiresAt": 1797070568861
     }
   ]
 }
