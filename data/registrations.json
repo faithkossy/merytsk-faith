@@ -521,6 +521,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:00:20.191Z",
       "expiresAt": 1797066020191
+    },
+    {
+      "id": "7fcf586f-277f-4455-80a5-1831368654a1",
+      "firstName": "Darlinton",
+      "lastName": "Nwaneri",
+      "fullName": "Darlinton Nwaneri",
+      "email": "nickymin113@icloud.com",
+      "phone": "+23408079522435",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Emmy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$31a5846ece2e98c72723c8bb5aa2e009$9b285bd84ac22fc5069998a47f4eaa47e27e1b94fe1d2a55d6307bba6c2b5a30906482e397ef695a657c578e7b14685011ec407d6a3230bde73c0f1e4443fef4",
+      "registrationTokenHash": "3d5b99eea54f1c5873e884c6b3996369c8b2adbc4bd5bca4b4dd45f29f28711a",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:05:35.612Z",
+      "expiresAt": 1797066335612
     }
   ]
 }
