@@ -1011,6 +1011,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:39:06.188Z",
       "expiresAt": 1797068346188
+    },
+    {
+      "id": "30aa2609-8179-4369-bedb-4115d3ae0a32",
+      "firstName": "Tunde",
+      "lastName": "Ayomide",
+      "fullName": "Tunde Ayomide",
+      "email": "ta3093320@gmail.com",
+      "phone": "+23409132815595",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Oladeji",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$19f4132cd217e4503a4d9fdfc99a7b58$8857984f714dbf4ece1479f613106d93706a7ca5fa4dec48958062f5854a29c09b30a685a03e92915a8624e0f7b614c8be20b9bcd15387320ca4b4ee3c267398",
+      "registrationTokenHash": "c11c72e053a5f9cdfec82eebca791c0eafad76afe0245185caae3d235ddefedb",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:39:22.569Z",
+      "expiresAt": 1797068362569
     }
   ]
 }
