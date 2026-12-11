@@ -6066,12 +6066,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "6cbffb0aaf2b804987e9b15b83225290af765fd72d945d0c8bfc434167b53ebe",
       "activation": true,
       "createdAt": "2026-12-11T19:44:58.516Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T20:14:58.000Z"
+      "activationExpiresAt": "2026-12-11T20:14:58.000Z",
+      "supersededAt": "2026-12-11T21:03:48.693Z"
     },
     {
       "id": "mt_1797018753263_37a38a65ce58f86d",
@@ -6966,6 +6967,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 550000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797023027529_1f30bf299ceea781",
+      "registrationId": "bfb2f3b4-8657-4b38-a73d-97521802d543",
+      "reference": "mt_1797023027529_0863a26fa3",
+      "customerName": "Amos Numbok Philip",
+      "firstName": "Amos",
+      "lastName": "Numbok Philip",
+      "email": "rextaiy19@gmail.com",
+      "phone": "+23407040026814",
+      "username": "Rexphilip",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c11bf1483643ac2cd699c8dace9b6c5d$83cf09c3a9df4bc350a817df45da91435d741a92ab58fe821775244b6d825c81997d64e4972be3e472e449f9d645ad355c1f4f491b865c6a0478431f0447eea6",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3006127490",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "7363a337525898167c5634c215ea823fa0a678499bceb8afe67937b0940a8024",
+      "activation": true,
+      "createdAt": "2026-12-11T21:03:48.693Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T21:33:48.000Z"
     }
   ]
 }
