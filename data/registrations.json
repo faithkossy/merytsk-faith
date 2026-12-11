@@ -4001,10 +4001,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T18:03:55.744Z",
       "expiresAt": 1797098635744,
-      "selectedPackage": "novice",
-      "paymentId": "mt_1797012280776_255bd5c5cb1481e7",
+      "selectedPackage": "master",
+      "paymentId": "mt_1797017944963_8c074f9fe92f3955",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T18:04:41.754Z"
+      "updatedAt": "2026-12-11T19:39:06.157Z"
     },
     {
       "id": "1dee79b6-ab33-4627-92bc-bb4fcb4444c3",
