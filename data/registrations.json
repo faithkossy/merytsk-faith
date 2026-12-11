@@ -542,6 +542,23 @@
       "paymentId": "mt_1796979967349_17905fed1e806746",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:06:08.753Z"
+    },
+    {
+      "id": "fe258ff1-3659-4745-a9ba-381055c276d2",
+      "firstName": "Wisdom",
+      "lastName": "Odion",
+      "fullName": "Wisdom Odion",
+      "email": "odionwisdom608@gmail.com",
+      "phone": "+23409044829438",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Wisdom001",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e8e49f3c0c50b84cd55cb71bccda7b25$59b35472278500159fc68d2b59dac00a7bc0c5aeb33f72e14c63a0f46e5049098dada929a707138c8d5c95b51d48fc7564d3278bf9c387d67bebdbe2911962fc",
+      "registrationTokenHash": "048ffacc7b98e7fa110dedddecaf3450fb2105ab3fc711c31c673e077ae62cf9",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:07:18.712Z",
+      "expiresAt": 1797066438712
     }
   ]
 }
