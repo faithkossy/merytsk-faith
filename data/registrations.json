@@ -3802,6 +3802,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T16:22:31.983Z",
       "activatedAt": "2026-12-11T16:24:46.487Z"
+    },
+    {
+      "id": "6be01b36-7952-4b67-a423-658a078c1305",
+      "firstName": "Favour",
+      "lastName": "Oluebube",
+      "fullName": "Favour Oluebube",
+      "email": "favouroluebube202@gmail.com",
+      "phone": "+23408063174170",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Favy001",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$aa2e75506c6b45d1f2bc0173ca0519ce$f031c57756d4eed856a38f63862669bc87141988d9623bc2e05e0e9f0ed73f6b58b1adb9d1749e9983ff3156f807c7e894cf3c039b9ee99446970c3440e9f890",
+      "registrationTokenHash": "be67ebce7a515419910ceac0fb2eff028396b4bf6a0dbaaad3a63528f28e2906",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:28:00.664Z",
+      "expiresAt": 1797092880664
     }
   ]
 }
