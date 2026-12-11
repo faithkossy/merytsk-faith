@@ -1951,6 +1951,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:55:44.383Z",
       "expiresAt": 1797072944383
+    },
+    {
+      "id": "6e5f99ae-a6c0-498f-adc2-810fca01987d",
+      "firstName": "JJ",
+      "lastName": "Emmanuel",
+      "fullName": "JJ Emmanuel",
+      "email": "oluwabamiseemmanuel36@gmail.com",
+      "phone": "+23409131702815",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "EMMANUEL",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$15dc2365224aa42acac556fc75ce1db9$cb4dd1ef6626e3424e5433804f52671ce36a799b63b3436b14a6516f641dbd3733e147263b64d0ef54f834a7adfaad7482443449c19c4c11804d95182194ad3e",
+      "registrationTokenHash": "d927feb7ef14c17efb43d8987c73ae2b476e691ec9a94f219520bfc135e299fe",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:56:50.831Z",
+      "expiresAt": 1797073010831
     }
   ]
 }
