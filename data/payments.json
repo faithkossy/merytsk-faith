@@ -5282,12 +5282,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "2abdb105205b9549467ab34b503d1e83b7c60297e2109b0963fb45a832c552e5",
       "activation": true,
       "createdAt": "2026-12-11T18:09:52.087Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T18:39:51.000Z"
+      "activationExpiresAt": "2026-12-11T18:39:51.000Z",
+      "supersededAt": "2026-12-11T18:29:24.950Z"
     },
     {
       "id": "mt_1797012694233_82f7c7e16c72b739",
@@ -5468,6 +5469,36 @@
       "createdAt": "2026-12-11T18:28:28.396Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T18:58:28.000Z"
+    },
+    {
+      "id": "mt_1797013763632_d8bdc97b5eed50bc",
+      "registrationId": "1dee79b6-ab33-4627-92bc-bb4fcb4444c3",
+      "reference": "mt_1797013763633_c7d893f240",
+      "customerName": "IKENYE MICHAEL",
+      "firstName": "IKENYE",
+      "lastName": "MICHAEL",
+      "email": "moneystopnonsense630@gmail.com",
+      "phone": "+23408149679710",
+      "username": "Michael",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b31778f2a5a6a2c3af1501d0c10f4121$10c7e27e1deba0fe661914164475a2490b30ab6733c6a6fdc8cbdde30626cce05f123c181a63b6a285af9a1a7c9e95094352f3aea05f16fbe1baea60ba446c65",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3101895748",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "11281319443ed96ba56374dc3378a94c6322c4f7480e1e896782359b55fc91b0",
+      "activation": true,
+      "createdAt": "2026-12-11T18:29:24.950Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T18:59:24.000Z"
     }
   ]
 }
