@@ -6523,12 +6523,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "9de4aef0bc73f4942528581ae86259d33183f96c185ff6bf253ca44bfcf5ed0c",
       "activation": true,
       "createdAt": "2026-12-11T20:25:40.400Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T20:55:40.000Z"
+      "activationExpiresAt": "2026-12-11T20:55:40.000Z",
+      "supersededAt": "2026-12-11T20:26:20.359Z"
     },
     {
       "id": "mt_1797020763838_27c7d5823603f109",
@@ -6559,6 +6560,36 @@
       "createdAt": "2026-12-11T20:26:06.576Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T20:56:06.000Z"
+    },
+    {
+      "id": "mt_1797020779325_5b67e19fde13810e",
+      "registrationId": "cab3159b-dd8c-467f-bc74-36c7bd8be797",
+      "reference": "mt_1797020779325_8bd4f788ec",
+      "customerName": "Unoma Tina",
+      "firstName": "Unoma",
+      "lastName": "Tina",
+      "email": "dukeofwales66@gmail.com",
+      "phone": "+23409057042965",
+      "username": "Ladytina",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6e744ace5d8c71eb9f164336f5721791$69b1870c0d6418a748c5152187c9f410d72c0a57a0234b363c948e2445f05107dc2db5c1a4cebadbc8e2093ac4ff50715a0c7f2083d22130906de5091bd176d1",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3530366776",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "b5721bb4f5de1aa8191ccbfb56cddfca55c4f1d09fe35d8b956bf9cc91543469",
+      "activation": true,
+      "createdAt": "2026-12-11T20:26:20.359Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T20:56:20.000Z"
     }
   ]
 }
