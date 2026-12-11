@@ -1244,6 +1244,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:57:38.762Z",
       "expiresAt": 1797069458762
+    },
+    {
+      "id": "bb7a586a-b01a-4238-a545-fac8159dfbe9",
+      "firstName": "Anthony",
+      "lastName": "Udoh",
+      "fullName": "Anthony Udoh",
+      "email": "udohanthony646@gmail.com",
+      "phone": "+23408075402025",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "tonaeudoh",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f90f96057b7b2c73abfd22ac3cf2e108$ef5aad98bb079d6b54aa01b186d419fe88159bad5d5f0be9fb0bd17cc8d1e2ef6bb728cd1ee2f396930f6f540f44d64d860d125abe606f7c431b6fded70dd7fc",
+      "registrationTokenHash": "8fdacef0eb94be340f038e671eb14699dd6224bd3763310ca3c30e3930c6f30c",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:59:10.522Z",
+      "expiresAt": 1797069550522
     }
   ]
 }
