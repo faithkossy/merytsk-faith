@@ -4726,6 +4726,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T20:17:09.382Z",
       "expiresAt": 1797106629382
+    },
+    {
+      "id": "575e5906-8ed5-467c-b994-f30b0ae3d7a2",
+      "firstName": "Aponku",
+      "lastName": "Halimat Temitope",
+      "fullName": "Aponku Halimat Temitope",
+      "email": "maniquilfh@gmail.com",
+      "phone": "+23409137722375",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Arike",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$931c50678a9a4c197433f1b8872481cb$274c49555b2d2cb137086a1a8bb36d0112310983362b3844b240f284081f62613e37b8fe3817a20e2bacf940a4c9f24c92cef4c9ac99b85c42963da721822157",
+      "registrationTokenHash": "8b95f3105f8d8dfc5cbd806d8ce60b450e2100b02fa4c1bb683aba4127f62437",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:17:13.974Z",
+      "expiresAt": 1797106633974
     }
   ]
 }
