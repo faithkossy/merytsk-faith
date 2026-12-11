@@ -7337,6 +7337,36 @@
       "createdAt": "2026-12-11T21:48:54.333Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T22:18:54.000Z"
+    },
+    {
+      "id": "mt_1797025743419_4a1c9399d1573bd4",
+      "registrationId": "6110de2a-5d54-48df-9b57-1a030e56a841",
+      "reference": "mt_1797025743419_8ece0384ac",
+      "customerName": "Rofiat Olanrewaju",
+      "firstName": "Rofiat",
+      "lastName": "Olanrewaju",
+      "email": "rofiatventures@gmail.com",
+      "phone": "+23409039492538",
+      "username": "Rofia001",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$747241cf926886aaa79ce0c21e60f3fb$0ce69038c0803eaec6a2bb2abad07c38dac84fb6ece738ab7f80ca5382ef712fd4e462a1c927c453085c53e79ed4651eadf82d6562ccbf5afa93f9fd378d7eed",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0596716312",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "0e8796bbf9865f8b3157b09b2562402347d379569a63af11737898aa61fd39bc",
+      "activation": true,
+      "createdAt": "2026-12-11T21:49:04.770Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T22:19:04.000Z"
     }
   ]
 }
