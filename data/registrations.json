@@ -782,6 +782,23 @@
       "paymentId": "mt_1796981309730_45e7d9ea041614f3",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T09:28:32.198Z"
+    },
+    {
+      "id": "e426c9f5-3888-4df6-86ac-715858967ce8",
+      "firstName": "Patience",
+      "lastName": "Silas",
+      "fullName": "Patience Silas",
+      "email": "patiencesilas158@gmail.com",
+      "phone": "+23408137284585",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sharon",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8df489b8a4f9d03358ec36de43769a05$00e62bb93046fe97e6deaf9a5054c388bec0d97b545b87d2f0f9f911b145d35a8b853fd0b6422e43ce2c1fe1a5ada203753976a74e804ec40748b2ad1d004111",
+      "registrationTokenHash": "113c41e24dcb01433931684522bb86be95e4647debb33bb923eea5d236615773",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:29:35.366Z",
+      "expiresAt": 1797067775366
     }
   ]
 }
