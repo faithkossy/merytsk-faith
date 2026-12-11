@@ -3808,6 +3808,36 @@
       "createdAt": "2026-12-11T14:07:35.725Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:37:35.000Z"
+    },
+    {
+      "id": "mt_1796998321833_6fb3e3c49527a933",
+      "registrationId": "0cd138b7-a77f-4814-9496-f983208d4e2a",
+      "reference": "mt_1796998321834_07387c4bf7",
+      "customerName": "Isaac Oboseaye",
+      "firstName": "Isaac",
+      "lastName": "Oboseaye",
+      "email": "omozogieomon8@gmail.com",
+      "phone": "+23408072699902",
+      "username": "IB2011",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$314ecee417c85ab1971e7b4f0757f52a$4d7b7dfc8ff621184cded651d98f0d30670fd5d14912817edf0803f770df0a56bcba1194bc159762c232666b7f086b107f7f87b9702fca87fc675c5193e3acc5",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2980338810",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "2d2132362e34bb5003bd6fca600dc0b27d6fa3d39e17f925c2f09945077e39de",
+      "activation": true,
+      "createdAt": "2026-12-11T14:12:03.832Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:42:03.000Z"
     }
   ]
 }
