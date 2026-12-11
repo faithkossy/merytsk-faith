@@ -4865,6 +4865,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T20:29:26.509Z",
       "expiresAt": 1797107366509
+    },
+    {
+      "id": "96b24c9c-b48d-49e2-86fe-29f2961b29c3",
+      "firstName": "Chijioke",
+      "lastName": "Nnejinnam",
+      "fullName": "Chijioke Nnejinnam",
+      "email": "wajeworldgames@gmail.com",
+      "phone": "+23408167045756",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gleamg111",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8f5947c8a44d4394cb7a4066d418e128$71320a74d0da05521d4ec0ab7e200b29d8d7b1ef783771709a8fb22a1ddde59d125ded7378a2fc67f8d698a8c9b8232f22d1a504fe371bb9241c28c73ce9549a",
+      "registrationTokenHash": "40c7f10f5a08b43073243a8940c0dec11af037eb493f71af5e2cab5f1998cce8",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:30:00.324Z",
+      "expiresAt": 1797107400324
     }
   ]
 }
