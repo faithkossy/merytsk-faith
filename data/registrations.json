@@ -1532,6 +1532,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:18:01.276Z",
       "expiresAt": 1797070681276
+    },
+    {
+      "id": "4a901329-08e2-4c19-be00-9fe1eca2bd10",
+      "firstName": "Anyika",
+      "lastName": "Chinyere",
+      "fullName": "Anyika Chinyere",
+      "email": "anyikachinyere40@gmail.com",
+      "phone": "+23409067051132",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mahbestie",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6c522d91fe06ca0c6610eb283d4e2a3a$3e44163c3e472f5092bc08318e9b44472f2732c2dfd6b9969fbdd1d6a689112ab6a9f21eba7fe0cf49af391cb0d49dbf98c8350a928b0d3af1034203f9ac7e09",
+      "registrationTokenHash": "36742294c1112167a76e89d9c16ce62b4e87a03af1919470dc9f6d4022106685",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:19:39.893Z",
+      "expiresAt": 1797070779893
     }
   ]
 }
