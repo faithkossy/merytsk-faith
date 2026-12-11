@@ -2206,6 +2206,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:36:50.750Z",
       "expiresAt": 1797075410750
+    },
+    {
+      "id": "5b666ef2-2b75-4a7b-b7c7-86c1a5d19c58",
+      "firstName": "Omonkhodion",
+      "lastName": "Beatrice",
+      "fullName": "Omonkhodion Beatrice",
+      "email": "omonkhodionb@gmail.com",
+      "phone": "+23408142535203",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "beatrice",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0f306ee630b37a99e96eca5de82b8ebf$ce969e5a5f849b9ba9e344195786a688fd9a502e5b858b741557afbf7dc748c849ffa2758c37eeee459e817d07275041ced9bac4907a5fbfbeee34d07397c215",
+      "registrationTokenHash": "076004fbad7288106d16935543f44cf7d942ea44b04910ce5cc7104f45ba3b2d",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:41:21.102Z",
+      "expiresAt": 1797075681102
     }
   ]
 }
