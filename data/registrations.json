@@ -3700,6 +3700,23 @@
       "paymentId": "mt_1797004944107_7a8bead0e967365d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T16:02:25.345Z"
+    },
+    {
+      "id": "fd256586-b716-4215-93a5-2a8eba153676",
+      "firstName": "Tokoni",
+      "lastName": "John",
+      "fullName": "Tokoni John",
+      "email": "tokonij22@mail.com",
+      "phone": "+23408166129756",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Tokoni1234",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4e99c4afaffbc5c744fb604254befe1f$74a9014972c0863240317f303e00c5ec2aa97331fb51a8e8fc6ba1c4c81bc4f7b73a0776d52a0289bc774cea8ca80faf0b1decbdc72748460fc58015238d6ec9",
+      "registrationTokenHash": "9380677a2b8cf54132f534c2a023137020d4d33de4ef879cadad81bde5ea4da0",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:05:25.811Z",
+      "expiresAt": 1797091525811
     }
   ]
 }
