@@ -4184,10 +4184,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T18:27:23.041Z",
       "expiresAt": 1797100043041,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1797020793174_5bd7670f59143540",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797020817650_eb38e1f0150f1ad9",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T20:26:34.627Z"
+      "updatedAt": "2026-12-11T20:26:58.759Z"
     },
     {
       "id": "1454b91d-1ed4-40fc-b0c7-c0e83b3c5ec7",
