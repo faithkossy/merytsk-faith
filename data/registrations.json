@@ -3302,6 +3302,23 @@
       "paymentId": "mt_1797000007652_6bde00ca8bb63434",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:40:08.852Z"
+    },
+    {
+      "id": "b142a6d2-33fc-430b-be71-17d5309bc23b",
+      "firstName": "Aguma",
+      "lastName": "Amarachi",
+      "fullName": "Aguma Amarachi",
+      "email": "ifeanyiaffinity@gmail.com",
+      "phone": "+23409014164750",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Minwa",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5d5c7da84d21149b1d4e893204b87ca2$ef32c71e10026f65233a8deb4820be7d26604451f8bb6dff44e62145b5edfeb17c9c50bdfb4b9af9d02781dfb1d6e16ebd8ea3bc8610fd652e06ba9b9359bb4d",
+      "registrationTokenHash": "1fe6304c4d23feaa5e8fa19349562c99c1b07270416da1308594126588e368fd",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:42:00.453Z",
+      "expiresAt": 1797086520453
     }
   ]
 }
