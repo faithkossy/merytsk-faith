@@ -2609,12 +2609,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "b351dedae8cb6f9805c70b7c279fd4fd428ad32f5e90657fc7db02c875f3c8a1",
       "activation": true,
       "createdAt": "2026-12-11T11:45:38.197Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T12:15:37.000Z"
+      "activationExpiresAt": "2026-12-11T12:15:37.000Z",
+      "supersededAt": "2026-12-11T18:27:34.135Z"
     },
     {
       "id": "mt_1796989890521_4b22d3819f26ed08",
@@ -5407,6 +5408,36 @@
       "createdAt": "2026-12-11T18:16:51.321Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T18:46:51.000Z"
+    },
+    {
+      "id": "mt_1797013652942_69dd962979088e0a",
+      "registrationId": "5d743a3e-e026-4627-b5b8-38e5aa071fce",
+      "reference": "mt_1797013652942_fb5a19299e",
+      "customerName": "Oluwagbemiga Darasimi",
+      "firstName": "Oluwagbemiga",
+      "lastName": "Darasimi",
+      "email": "darasimielizabeth@gmail.com",
+      "phone": "+23409074185756",
+      "username": "QueenLily",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8517d4974411651533afc3d8f2db6e52$e421d5defe72cd8ce7eb882171cb10da8a29497b57365380da61b6f1b8460b1dced4822eaecb3d6cdf1d66b57a6e227733d2366bb7bd105f7ee2b2b19c166847",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0737199848",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "2b8e0cc412bb9c4b6a73e387a2b47ad47208b87c067ce99f1a27a91ac3ebb9b8",
+      "activation": true,
+      "createdAt": "2026-12-11T18:27:34.135Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T18:57:33.000Z"
     }
   ]
 }
