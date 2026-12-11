@@ -4415,6 +4415,23 @@
       "paymentId": "mt_1797016229962_37383218dc5d014a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T19:10:31.282Z"
+    },
+    {
+      "id": "99fd5201-d48a-41e3-80e3-20fb833b24a1",
+      "firstName": "Odeh",
+      "lastName": "Praise",
+      "fullName": "Odeh Praise",
+      "email": "odehpraise5@gmail.com",
+      "phone": "+23408163384960",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "praiseee",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4fd55da7682d240e2b5c447682ea84d0$492b95fe1ab72dbe88fbd621c51635fd21a1e5859d25b8bead2ad67e575ec083d4ca14092e2b32663a565f501c0297d559a54859e77c4a668c6750872873325f",
+      "registrationTokenHash": "3eafccda0e95c5879e1f5afaa44ee785a01d7a1732618b0bfb013b12ccd99c84",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:11:26.261Z",
+      "expiresAt": 1797102686261
     }
   ]
 }
