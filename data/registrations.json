@@ -5605,6 +5605,23 @@
       "paymentId": "mt_1797031242316_25e3c2e217ff18a7",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T23:20:43.347Z"
+    },
+    {
+      "id": "34f40aa8-a8c9-44cf-8153-4206bc37dd4b",
+      "firstName": "Abudurasheed",
+      "lastName": "Rukayat",
+      "fullName": "Abudurasheed Rukayat",
+      "email": "romokeashabi060@gmail.com",
+      "phone": "+23408132765679",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Rukayat12",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$949874419244d773357eaef0e85adcb5$5f71de182846a74ff10c44c1111255c8c9c3d81aa3060bb05605fd284f5337187e4a1b0797495acebfc2182e2d5d9086c286b78e0af6c4faa2f19698499990ac",
+      "registrationTokenHash": "8c1878506ac2686ee61fd362530e3bfae694f18355c81c39765960d1b19f3565",
+      "status": "pending",
+      "createdAt": "2026-12-11T23:28:03.335Z",
+      "expiresAt": 1797118083335
     }
   ]
 }
