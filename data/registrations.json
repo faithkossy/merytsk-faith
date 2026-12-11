@@ -4692,6 +4692,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T20:04:59.472Z",
       "activatedAt": "2026-12-11T20:09:38.242Z"
+    },
+    {
+      "id": "d1fe015f-5137-4970-a482-76f32cf872c8",
+      "firstName": "Amos",
+      "lastName": "Numbok Philip",
+      "fullName": "Amos Numbok Philip",
+      "email": "rexphilip85@gmail.com",
+      "phone": "+23407040026814",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "thompson91",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$762d65dc878bbb6580ca54dc676f3d5a$34c21163651afbaf0066769dbbed6c204e75035e673421844d3aa308de60301384c5250b4c604aebfeab89b50a43bb80bea4b78b7991a6482a42ca82819cb54b",
+      "registrationTokenHash": "a02d47c41adfb11e9e0b88c76cdaf9f0fee0a70452de93efdc17a8f3dc60659e",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:12:25.429Z",
+      "expiresAt": 1797106345429
     }
   ]
 }
