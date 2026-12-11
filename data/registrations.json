@@ -3920,6 +3920,23 @@
       "paymentId": "mt_1797008651380_c1011d544deb1688",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T17:04:12.574Z"
+    },
+    {
+      "id": "e10e33c4-ee44-4c88-8cfb-02b93576c994",
+      "firstName": "Tony",
+      "lastName": "Chukwuekwu",
+      "fullName": "Tony Chukwuekwu",
+      "email": "adutony80@gmail.com",
+      "phone": "+23409036115994",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Tony",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b1a9341aacb6b25ede6c53b416c8fe1e$eaa76452f070388f6c73254575538ecc985a03224813897782f9ebc6faa106651c5d647a0099ab5cb6c74ebbc1a3d85c02ec62717ff48676446752b98606701a",
+      "registrationTokenHash": "78d5f5bcaa41ff34e65f98299e7f9dd79b9b435037579cb463a63951ad6d434f",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:30:04.233Z",
+      "expiresAt": 1797096604233
     }
   ]
 }
