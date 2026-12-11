@@ -3844,6 +3844,23 @@
       "paymentId": "mt_1797006664318_82be2c9f7e72bae2",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T16:31:05.618Z"
+    },
+    {
+      "id": "2f3600d7-c95a-4bb2-8435-9f0b9377e900",
+      "firstName": "sylvia",
+      "lastName": "nwako",
+      "fullName": "sylvia nwako",
+      "email": "snwako358@gmail.com",
+      "phone": "+23408135156688",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gifty",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e240079b890489d161f7d9ed69df0d38$b89cda784c80ab98f5ba7d6b2a548702de285eed0027046fc4d70daca162f1090ae7c760b93f1896e735f57e8f5e871b4b184c75ee8c81554bbdbddb59aab080",
+      "registrationTokenHash": "9d653ab2726a1a94c3add446e9dfbc645ac4c8b94f9290c331d76f58c2cb31a2",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:35:23.900Z",
+      "expiresAt": 1797093323900
     }
   ]
 }
