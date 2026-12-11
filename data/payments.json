@@ -430,6 +430,36 @@
       "createdAt": "2026-12-11T08:42:58.709Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T09:12:58.000Z"
+    },
+    {
+      "id": "mt_1796978650882_8270aa4f0540dcc8",
+      "registrationId": "9b4e796f-41ff-4bd4-b4de-c75fe5bf6b92",
+      "reference": "mt_1796978650882_7ec54575f5",
+      "customerName": "Sandra Odigili",
+      "firstName": "Sandra",
+      "lastName": "Odigili",
+      "email": "sandrankem05@gmail.com",
+      "phone": "+23407067487746",
+      "username": "sandra",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$688ace3025d5c4a7fedeccedb9306723$86dd441328b0d4bc51712c8231a266e35eb4f544a1d8240e4ae8c6e47adb5653f1c068404564f9810f7f89943d5cd6c1f70af144d81f6b71e90f23674073f50a",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2781138671",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "2b3bb4fb48f94d887b3ba539715a74852519b61420a8130f757a279dc809c278",
+      "activation": true,
+      "createdAt": "2026-12-11T08:44:12.097Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T09:14:11.000Z"
     }
   ]
 }
