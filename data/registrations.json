@@ -5298,6 +5298,23 @@
       "paymentId": "mt_1797026391823_ed677175b640405a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T21:59:53.313Z"
+    },
+    {
+      "id": "65ddc09f-280f-486c-b547-3a96e5286d32",
+      "firstName": "Anjola",
+      "lastName": "Sofoluwe",
+      "fullName": "Anjola Sofoluwe",
+      "email": "sofoluweanjola@gmail.com",
+      "phone": "+23408135513707",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Anjola",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f63f33ee1cdbef56d070f30e0c65e677$e306e0ae5a41cd68fd101fc9af109a691e138a60c5e8aa2db73b2efdb97ec3eae792cb876d31ef0d2dab8a4bffb5c1a4f7b6d0e2883bc299f6288088269a8ad2",
+      "registrationTokenHash": "30e2098ca93172ba7918c58fa0702aac6949dcc9676b2199532c75ef3f0650d1",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:02:15.607Z",
+      "expiresAt": 1797112935607
     }
   ]
 }
