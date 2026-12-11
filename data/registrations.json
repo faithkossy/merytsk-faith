@@ -1380,6 +1380,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:11:59.048Z",
       "expiresAt": 1797070319048
+    },
+    {
+      "id": "187e4a28-0c77-4fe9-8789-ce9c80527671",
+      "firstName": "Kingsley",
+      "lastName": "Loveday",
+      "fullName": "Kingsley Loveday",
+      "email": "kingsleyloveday518@gmail.com",
+      "phone": "+23408133897374",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "King1960",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$998171a115a45218bb43b2474f84aa04$380a6ae7ba8d53247881dd79a9b083b4ef0ec1ca86e496dd25845bd90199b4f7a59352f72100990de999d355c6fe527020ff16df3dcf4fea4fece31708260c77",
+      "registrationTokenHash": "3505c4ee388ceb3b3979332a8dfafe4ba4dc348428954e692c006974f5b9ab65",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:12:09.376Z",
+      "expiresAt": 1797070329376
     }
   ]
 }
