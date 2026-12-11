@@ -900,6 +900,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T09:32:38.356Z",
       "expiresAt": 1797067958356
+    },
+    {
+      "id": "787cb128-90bb-4634-8f81-7d9b1b86731f",
+      "firstName": "Ujunwa",
+      "lastName": "Precious",
+      "fullName": "Ujunwa Precious",
+      "email": "preciousujunwa489@gmail.com",
+      "phone": "+23407033596492",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "preciousuj",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$2a2cf0cee647a4e4d8fb4cc4ef9fa568$c24546aede177df3a1226c84a38a311289d5ac6f65ecc43daa7c447b340164f837c023ef71cbb7d630241d884e72b627dc45cef5629505ad84aa296006b3cea0",
+      "registrationTokenHash": "c1dc0ec4edeab00a8d282ad0a0061902f53db85c51928cf79a711d13cf1f3b87",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:32:48.483Z",
+      "expiresAt": 1797067968483
     }
   ]
 }
