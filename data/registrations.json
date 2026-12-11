@@ -2582,6 +2582,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:26:15.276Z",
       "expiresAt": 1797078375276
+    },
+    {
+      "id": "aeaee1b5-7511-4d18-a492-a0da722824e3",
+      "firstName": "James",
+      "lastName": "John",
+      "fullName": "James John",
+      "email": "chinwokwuonyekachi@gmail.com",
+      "phone": "+23409044810811",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "silas",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a2e68aea4addfeaa3a03b1c9fa07b46c$e19473e9d54f8142e30f096030f76112114edc606f6ed31d79ad8f9e6707eeb132c44d399a13b077a326fb2d6f168d6366931aee98715e649dd1a3402c3817e9",
+      "registrationTokenHash": "4e6211af480de6dd861f649d256bc144d08c7843d410c6491231d3eead044e59",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:26:23.756Z",
+      "expiresAt": 1797078383756
     }
   ]
 }
