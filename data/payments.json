@@ -7988,12 +7988,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "4b98ff762aef543873d8f34cede3e455e3076c745d10c134d43d41e114ddd69d",
       "activation": true,
       "createdAt": "2026-12-11T23:19:14.554Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T23:49:14.000Z"
+      "activationExpiresAt": "2026-12-11T23:49:14.000Z",
+      "supersededAt": "2026-12-11T23:24:59.660Z"
     },
     {
       "id": "mt_1797031242316_25e3c2e217ff18a7",
@@ -8024,6 +8025,36 @@
       "createdAt": "2026-12-11T23:20:43.347Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T23:50:43.000Z"
+    },
+    {
+      "id": "mt_1797031498653_15b6961ef3a0074f",
+      "registrationId": "4f608f30-e844-45be-b2ab-32d90556c570",
+      "reference": "mt_1797031498653_dda69ee4ac",
+      "customerName": "Musliyat OLAITAN",
+      "firstName": "Musliyat",
+      "lastName": "OLAITAN",
+      "email": "olaitanmusliyat@gmail.com",
+      "phone": "+23408168016453",
+      "username": "olaitan",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cd9c057e0cc5ad64ceafc1f5d7856909$30e9987779f6de158e1b0d5bbdba23999c05e07628adbfd4c3f655d01d9e1de4ca44e543824af31d041fc84f604b187a2e49f275961697ad0467b6e3f0c64560",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0195910623",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "2f3d4f57fd5e75b164267d59c8e0fd74727929b64d2225e19b5a665091d5ea3e",
+      "activation": true,
+      "createdAt": "2026-12-11T23:24:59.660Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T23:54:59.000Z"
     }
   ]
 }
