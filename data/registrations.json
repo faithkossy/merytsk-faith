@@ -3378,6 +3378,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:50:11.567Z",
       "expiresAt": 1797087011567
+    },
+    {
+      "id": "3ff90e7f-7725-4859-8eaa-10ed9a9d432b",
+      "firstName": "Elizabeth",
+      "lastName": "Bose",
+      "fullName": "Elizabeth Bose",
+      "email": "boseelizabeth28@gmail.com",
+      "phone": "+23407031843719",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Elizabeth",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8cb31b670be530fc50a0387486fb4f6a$c9ccb8de003c87b876ed8385c04f14e95c7eace22de92f2c74f40cf9bf6e5a80c43cae88444a25da16f9d2c7ee5692cb2b1c427bc656c4392c444c4d0dbc62e1",
+      "registrationTokenHash": "ac7542b487a0cd9fb2dfe8c77ad69a2308915842c1dd52706a44a5c91d633033",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:52:13.563Z",
+      "expiresAt": 1797087133563
     }
   ]
 }
