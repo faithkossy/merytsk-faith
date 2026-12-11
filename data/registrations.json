@@ -4093,6 +4093,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T18:13:16.884Z",
       "expiresAt": 1797099196884
+    },
+    {
+      "id": "9bd5038d-fc56-4c86-90c4-c0a1285739bf",
+      "firstName": "Grace",
+      "lastName": "Ukweni",
+      "fullName": "Grace Ukweni",
+      "email": "graceukweni896@gmail.com",
+      "phone": "+23409024153273",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Grace",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c8e98c3de8b2ba8d2f3667761f0d54cb$78c8993adb9f5baed091d6a7f2048f049c243727b393ba9a7ad71a9d87ab4e3e027d410b50c4165ab633ac300ec79b142adb6b3b3b946ee5133f007c74c74c7a",
+      "registrationTokenHash": "464e4089f8c562e1b3b3e0a3ef97a59f2a1539b8cafc69609a70cdb8c2eb6853",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:13:42.558Z",
+      "expiresAt": 1797099222558
     }
   ]
 }
