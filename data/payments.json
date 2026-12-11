@@ -1378,6 +1378,36 @@
       "createdAt": "2026-12-11T10:10:16.146Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T10:40:15.000Z"
+    },
+    {
+      "id": "mt_1796983965613_9eb41ad18ce3ee68",
+      "registrationId": "187e4a28-0c77-4fe9-8789-ce9c80527671",
+      "reference": "mt_1796983965613_af92aa1e32",
+      "customerName": "Kingsley Loveday",
+      "firstName": "Kingsley",
+      "lastName": "Loveday",
+      "email": "kingsleyloveday518@gmail.com",
+      "phone": "+23408133897374",
+      "username": "King1960",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$998171a115a45218bb43b2474f84aa04$380a6ae7ba8d53247881dd79a9b083b4ef0ec1ca86e496dd25845bd90199b4f7a59352f72100990de999d355c6fe527020ff16df3dcf4fea4fece31708260c77",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2904344653",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "48a3fd00969280a1f1242b1c9cd5ddfa460dee70aa2d19d56d758d5d63ce1ece",
+      "activation": true,
+      "createdAt": "2026-12-11T10:12:46.864Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T10:42:46.000Z"
     }
   ]
 }
