@@ -2291,6 +2291,23 @@
       "paymentId": "mt_1796989890521_4b22d3819f26ed08",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:51:32.106Z"
+    },
+    {
+      "id": "d2e81d36-2ac5-436b-a410-80898939fc65",
+      "firstName": "Jessie",
+      "lastName": "Peter",
+      "fullName": "Jessie Peter",
+      "email": "jessieosas88@email.com",
+      "phone": "+23407034388513",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Jessie123",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$72d8b0f38b67827e6a49e752b63f86cd$4094ad928dd9a7e84a0003f669717c5a0308cf8d2576b1824c91109712c5e231644d12c570daf43b35086f321f16b615657f244cf6515488927329cb3e88ffb6",
+      "registrationTokenHash": "9163bfecd3b32c3dd7b3197ba3c9cf81c4f545c16e1882e77fba402e980d0030",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:57:05.090Z",
+      "expiresAt": 1797076625090
     }
   ]
 }
