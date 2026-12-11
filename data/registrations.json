@@ -5014,6 +5014,23 @@
       "paymentId": "mt_1797023380233_4e0f8d197a1cc2b4",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T21:09:43.295Z"
+    },
+    {
+      "id": "8c7e657f-6646-4fc9-84ce-2ddbbd317972",
+      "firstName": "Felix",
+      "lastName": "Onwnjekwa",
+      "fullName": "Felix Onwnjekwa",
+      "email": "gladysmarcelemmanuel@gmail.com",
+      "phone": "+23409135037621",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Emmanuel",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$357be2d184f1a6795dbf06cbd4a0b85f$97644787cd9e2ee6f0b0a0728f836e5b89ac33d36487cb786b9a95eed7e05523789bd8ffd259f2e37f5810a122a3b797747cf2ea14b1df7659aab496bd3f6e92",
+      "registrationTokenHash": "645d969272fce763fd2f09ac441103288b69b4fa8db4cab8239fbac0643dc604",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:10:09.947Z",
+      "expiresAt": 1797109809947
     }
   ]
 }
