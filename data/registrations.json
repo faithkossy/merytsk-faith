@@ -2913,6 +2913,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:40:49.992Z",
       "expiresAt": 1797082849992
+    },
+    {
+      "id": "fd1802c5-b061-4d9c-91b6-44623d6c1b06",
+      "firstName": "Emmanuel",
+      "lastName": "Bulus",
+      "fullName": "Emmanuel Bulus",
+      "email": "bulusemmanuel6@gmail.com",
+      "phone": "+23408077826091",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "eminemboy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d1f2842cc6924ee121f306c6e1e9012a$936af1939f9769f1f4711f190e81daba8d5cfc8bbf8659043f25b0d6126d399c9db8abd27d9daa9eb68a4f15615785667f26b9c17138669ee4a93ec93f0b6d00",
+      "registrationTokenHash": "8d729d785e6353802b9d24af277a2dca83ca06939ddf2c3d461f519ce88706c9",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:42:58.579Z",
+      "expiresAt": 1797082978579
     }
   ]
 }
