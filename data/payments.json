@@ -977,6 +977,36 @@
       "createdAt": "2026-12-11T09:33:54.251Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T10:03:53.000Z"
+    },
+    {
+      "id": "mt_1796981832292_85bebd3e51e375da",
+      "registrationId": "349e9d49-17b7-4130-a979-b05b1a1b43af",
+      "reference": "mt_1796981832293_047b3dbb2f",
+      "customerName": "Ogechi Emele",
+      "firstName": "Ogechi",
+      "lastName": "Emele",
+      "email": "ogechiemele48@gmail.com",
+      "phone": "+23407038480945",
+      "username": "ogechi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4c70c44ea96c3916bbf62acc180cbdf2$8d7eeb5b254794f7c7368aa4e1a22086ea2439c422624ed310bc4dbddc44d9937060fbeff6313624e494b4b9f759844edcb21df742dfca1067c6d8279b6dfc5d",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1187476358",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "970b6a67eeb3ac8d50bfa5b5e629b17b63e79370ece3aa75375d44f55eab20f4",
+      "activation": true,
+      "createdAt": "2026-12-11T09:37:13.577Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T10:07:13.000Z"
     }
   ]
 }
