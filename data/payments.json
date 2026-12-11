@@ -2703,6 +2703,36 @@
       "createdAt": "2026-12-11T12:03:07.113Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:33:06.000Z"
+    },
+    {
+      "id": "mt_1796990684414_5aaed05783ae8bca",
+      "registrationId": "3457b1ff-a29e-4c8a-a9ef-571c2a97c90b",
+      "reference": "mt_1796990684414_59d81278c8",
+      "customerName": "Blessing Akpofure",
+      "firstName": "Blessing",
+      "lastName": "Akpofure",
+      "email": "akpofureblessing35@gmail.com",
+      "phone": "+23408112376052",
+      "username": "Justbless",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$52f2dd2c3b9bcfd282932986cfe014b6$9c831c438b816159cec4a5a35f8d8ec5e03b036d03019cd5abb3e82b52648d3a9a6cafb2ef81497623edcede9aba53dd3b168bc1d37d90fe1925f9a4f1d313b2",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3644319457",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "331ee38bff0d30e596dfc9015d43fc7669a6fddb0f91db30742b0ab889f22000",
+      "activation": true,
+      "createdAt": "2026-12-11T12:04:45.644Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:34:45.000Z"
     }
   ]
 }
