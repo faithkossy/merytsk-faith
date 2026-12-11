@@ -2057,6 +2057,23 @@
       "paymentId": "mt_1796987060859_dd0dcbc1c6bb3c87",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:04:22.258Z"
+    },
+    {
+      "id": "c266b68b-472c-4a75-9d21-a990c8f1b6a2",
+      "firstName": "Alpha",
+      "lastName": "Victor",
+      "fullName": "Alpha Victor",
+      "email": "praiseikechukwu95@gmail.com",
+      "phone": "+23408034662929",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "AlphaIn",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$06340a619e9021a89bf655a4a342c804$a89ff3a16a33b988ccb5e3eeec09f06513c25741e6de287cfd520125742ca2f7f2fb4d04c91b9c06685a3ea500d3bd39eb52f546aec4c3963d1e3bc4e3bed69c",
+      "registrationTokenHash": "aab866c1ce772ceb0019c76727cce0cc424d810217cc2fc25dff8961e03d8e40",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:04:37.989Z",
+      "expiresAt": 1797073477989
     }
   ]
 }
