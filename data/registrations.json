@@ -2134,6 +2134,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:24:17.201Z",
       "expiresAt": 1797074657201
+    },
+    {
+      "id": "3dbfe27c-0047-4f2b-aba8-4c09e172349f",
+      "firstName": "Bolaji",
+      "lastName": "Sanni",
+      "fullName": "Bolaji Sanni",
+      "email": "ambaliidera@gmail.com",
+      "phone": "+23407077581923",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bignee",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7d743a6e4a62b5756ae9ebf1f8f37dfb$cd7062c5423237460e4472646d8d66abbae4937a187716a9478e532172b5740dff62161d21bb21ed100af82f952a850fabc9e35f86e0ca52eb7ff73897f0cb34",
+      "registrationTokenHash": "1ad1cedbcac34f0523bd3cbd61363e21f710331d06d9b4a5e34c12333a305db0",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:25:30.506Z",
+      "expiresAt": 1797074730506
     }
   ]
 }
