@@ -579,6 +579,26 @@
       "referredBy": "Michael",
       "createdAt": "2026-12-11T20:04:21.487Z",
       "activatedAt": "2026-12-11T20:09:38.242Z"
+    },
+    {
+      "id": "mt_user_1797021014757_4d28de901f97",
+      "firstName": "Mbah",
+      "lastName": "Ngozi",
+      "fullName": "Mbah Ngozi",
+      "name": "Mbah Ngozi",
+      "email": "ngozimbah3302@gmail.com",
+      "phone": "+23408162811579",
+      "username": "LadyNG",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$877997b3bcae95ed121972e1119a6fb1$6e11978e60fb1207b8188571c8a4bbc46942483c454995ff2adc648da788eb8be8193eced2506857c62ba20bfdc2faad645d2e4a7e950d181d6591ba540b3196",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797020817650_eb38e1f0150f1ad9",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T18:27:23.041Z",
+      "activatedAt": "2026-12-11T20:30:14.757Z"
     }
   ]
 }
