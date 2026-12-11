@@ -4929,6 +4929,23 @@
       "paymentId": "mt_1797022146837_c2542dfb2f5fbfbc",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T20:49:07.936Z"
+    },
+    {
+      "id": "c9194b32-220f-4edd-a102-b091d819d56b",
+      "firstName": "Samuel",
+      "lastName": "Edem",
+      "fullName": "Samuel Edem",
+      "email": "samueluwem82@gmail.com",
+      "phone": "+23408027040899",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "uwem",
+      "referredBy": "Michael",
+      "passwordHash": "scrypt$6ff900d2868a8fc933722aad85eabf9b$2100d34476d0decc8995a72b8e14713fac9d837d5e6f855acc823732a3086e12326f35d21f07bba46baabb0a61755d9865cb44fd73da80f6f60312a6535d564b",
+      "registrationTokenHash": "e136b5fe0cab57ee88ef4f72024e0919be3975acf570e06a157c20504481377d",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:50:41.741Z",
+      "expiresAt": 1797108641741
     }
   ]
 }
