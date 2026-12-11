@@ -2095,6 +2095,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:06:43.240Z",
       "expiresAt": 1797073603240
+    },
+    {
+      "id": "cb7cfe54-5ba5-44b6-a273-df57becbc89a",
+      "firstName": "Faith",
+      "lastName": "Munachi",
+      "fullName": "Faith Munachi",
+      "email": "onahf0611@gmail.com",
+      "phone": "+23408161718884",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "faith",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$eac041e21fab74f42af20b589a2d5a13$cc1f981bce67ffda3cbc2ede1429363f6653cd9b482ea7f82519d68825bf19cd02f9948e2029ae69d213975ab6007560bc6b84c693a008c9346de252f982d20d",
+      "registrationTokenHash": "ae7a4efa2acfeb1325a44fe8c3fe0e41b9bf0d0cf05cc4a6b4126fe59ddbf5ec",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:09:12.750Z",
+      "expiresAt": 1797073752750
     }
   ]
 }
