@@ -4480,6 +4480,23 @@
       "paymentId": "mt_1797017620208_9cfc4d77733f174b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T19:33:41.593Z"
+    },
+    {
+      "id": "6d22b399-1822-454f-a0a3-718e4e925cce",
+      "firstName": "Abimbola",
+      "lastName": "olubukonla",
+      "fullName": "Abimbola olubukonla",
+      "email": "carolinasingeruk@gmail.com",
+      "phone": "+23409169820301",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Becky",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$9c6a45ec5c9bca9ea0218d2979019c02$5b788fc79bbae717e50788cc3bbd6d2806c947d6ff751a5481986e3bab87f3c2cf741e0d782d654ad2d2ad4fa3eb813af8ef04c8e7b73d57221bba154d69a64f",
+      "registrationTokenHash": "8cf9dd04a42f3745a33d62416eddea54c34792c8b1d815f048804a7e9cde23c7",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:34:30.643Z",
+      "expiresAt": 1797104070643
     }
   ]
 }
