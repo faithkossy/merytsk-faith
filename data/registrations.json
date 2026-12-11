@@ -5622,6 +5622,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T23:28:03.335Z",
       "expiresAt": 1797118083335
+    },
+    {
+      "id": "533643c2-c8a6-48fd-aaa0-1c59b944cd24",
+      "firstName": "Gilbert",
+      "lastName": "Favor",
+      "fullName": "Gilbert Favor",
+      "email": "gilbertfavor563@gmail.com",
+      "phone": "+23408056577593",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "oma",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3025c5f1d8689a0aa45335d37ca825a8$df3428e034b0bb0d357577e1ef7af883a93d64eefc37a9d728453ed5e7f88899129be96f46a75fa530e491f14909423003304dd3aba20166b0dc55c627a87f79",
+      "registrationTokenHash": "77dee429ce1a0cf88502bea82c532fa1c257bb5f8b5f2b3dff061e3dc857a519",
+      "status": "pending",
+      "createdAt": "2026-12-11T23:31:18.321Z",
+      "expiresAt": 1797118278321
     }
   ]
 }
