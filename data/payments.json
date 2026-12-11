@@ -762,6 +762,36 @@
       "createdAt": "2026-12-11T09:21:23.615Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T09:51:23.000Z"
+    },
+    {
+      "id": "mt_1796981223870_488bfaf6b3b50db8",
+      "registrationId": "9f250257-be9f-43be-b418-1722e636b795",
+      "reference": "mt_1796981223871_db7df1134e",
+      "customerName": "Amarachi Precious",
+      "firstName": "Amarachi",
+      "lastName": "Precious",
+      "email": "preciousamarachu258z@gmail.com",
+      "phone": "+23408161387741",
+      "username": "Amara333",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6178e43f7b6c23d98c5ddbf93432fd7b$61b1bb0761be8cdeab3ecbe826571c62bda92b20dde1126e4675aaadfc5a0f5d2840188f3240054d62a277a2149740009c4ff9055d235f22822bc0fb12212b65",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2547673385",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "e5c8c0aff886243dee079ce18fe43e6283e73b812127d1ae12d1bd1ffd4b7880",
+      "activation": true,
+      "createdAt": "2026-12-11T09:27:04.875Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T09:57:04.000Z"
     }
   ]
 }
