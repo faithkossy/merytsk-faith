@@ -2624,6 +2624,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:31:20.563Z",
       "expiresAt": 1797078680563
+    },
+    {
+      "id": "04199ada-38b3-41a5-a249-4ba012f9a5da",
+      "firstName": "Cosmos",
+      "lastName": "Favour",
+      "fullName": "Cosmos Favour",
+      "email": "cosmosmunachi00@gmail.com",
+      "phone": "+23408038726579",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "luna",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$9caf8607731f62bf4912636b2ac495dd$98794e48c1b22875f60cbfbdaa7eae0dd856bcebd613706bbf3bb1b9d5b629c77c8721be88bb4d5c7a4d4e9ce6b4e93503fcb05c58781d964a50f8e55742a5ef",
+      "registrationTokenHash": "29ac92dfb21d55fad93b50a4caa97f147e6bcabbc54ec13ef1ec49bb1e2df843",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:45:50.406Z",
+      "expiresAt": 1797079550406
     }
   ]
 }
