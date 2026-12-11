@@ -550,6 +550,36 @@
       "createdAt": "2026-12-11T09:12:20.769Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T09:42:20.000Z"
+    },
+    {
+      "id": "mt_1796980360052_9a32750dc0dbe291",
+      "registrationId": "c6493dab-6b1f-4685-8b37-40489e837c77",
+      "reference": "mt_1796980360052_0ec213d297",
+      "customerName": "Wasiu Ibrahim",
+      "firstName": "Wasiu",
+      "lastName": "Ibrahim",
+      "email": "ibrahimwasiu213@gmail.com",
+      "phone": "+23409132330802",
+      "username": "wasiuIbra",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d11b0184c998973ab5e6e8f0b2753f73$39ea1c88971c5bbb540b598dcbab3343e2244f81f64c158f50eca7c21d2562e26fb04246f3c133cc9b33195fa5c2bed42ffae0d90aa89847be5a38c00eb5d5a7",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1981858541",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "d1e4dd2a59f05aa272de71eff617a3e0aa52e74e3946e09d72a429bbb2ddb9d6",
+      "activation": true,
+      "createdAt": "2026-12-11T09:12:41.424Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T09:42:41.000Z"
     }
   ]
 }
