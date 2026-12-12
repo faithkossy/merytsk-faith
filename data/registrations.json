@@ -5952,6 +5952,23 @@
       "paymentId": "mt_1797059537686_3c2405d957ac86b7",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T07:12:19.190Z"
+    },
+    {
+      "id": "b030f9f4-a591-424f-8a89-82ed70aacc6c",
+      "firstName": "Oghenekparobor",
+      "lastName": "Stephen",
+      "fullName": "Oghenekparobor Stephen",
+      "email": "danielbryne28@gmail.com",
+      "phone": "+23409029617318",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mike",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$962498eee8eebf152ecfb5b80f1510bd$6759b6560144ef9946a10f4558e85730e5fc4ba4d8c6e66ca40c23a483c5df31959f1d1d15de801f9f762d186ff7d4141893b0d347c39b2e3e5a613a6f328d25",
+      "registrationTokenHash": "2bf07f22cf12f8b0fbf555c0beee87c88730c90dac1f61c6f2529b7a6e2fd3c6",
+      "status": "pending",
+      "createdAt": "2026-12-12T07:21:07.735Z",
+      "expiresAt": 1797146467735
     }
   ]
 }
