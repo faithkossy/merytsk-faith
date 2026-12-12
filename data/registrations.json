@@ -6674,6 +6674,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T18:07:21.952Z",
       "expiresAt": 1797185241952
+    },
+    {
+      "id": "e3a09f94-e1f9-45b1-a332-1e0b128154d1",
+      "firstName": "Quamdeen",
+      "lastName": "Odunbaku",
+      "fullName": "Quamdeen Odunbaku",
+      "email": "quamdeenodunbaku@gmail.com",
+      "phone": "+23408029549407",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "quatai07",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$bc4233155895157ff6b4a474e4e8045b$d1d3580d848e2a0072833d3fbc5eddf50af7bcdbfa619ddc99f9030aff516c0214e1d22a23e7b2a7582045f900e32264e312f3f76da5a1a21279ca6d496da614",
+      "registrationTokenHash": "66970ad3996f36d875b9116e8efae5cb2bebc46c92c8c9401338469f5e20ae69",
+      "status": "pending",
+      "createdAt": "2026-12-12T18:25:33.890Z",
+      "expiresAt": 1797186333890
     }
   ]
 }
