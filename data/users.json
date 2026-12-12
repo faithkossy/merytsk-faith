@@ -739,6 +739,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T12:25:52.361Z",
       "activatedAt": "2026-12-11T23:25:55.700Z"
+    },
+    {
+      "id": "mt_user_1797047153749_99a2056cff34",
+      "firstName": "Favour",
+      "lastName": "Oluebube",
+      "fullName": "Favour Oluebube",
+      "name": "Favour Oluebube",
+      "email": "favouroluebube202@gmail.com",
+      "phone": "+23408063174170",
+      "username": "Favy001",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$aa2e75506c6b45d1f2bc0173ca0519ce$f031c57756d4eed856a38f63862669bc87141988d9623bc2e05e0e9f0ed73f6b58b1adb9d1749e9983ff3156f807c7e894cf3c039b9ee99446970c3440e9f890",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797046915964_4706d68320d7555a",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T16:28:00.664Z",
+      "activatedAt": "2026-12-12T03:45:53.749Z"
     }
   ]
 }
