@@ -6872,9 +6872,13 @@
       "referredBy": "victorysta",
       "passwordHash": "scrypt$738d2f70b0fe57cd5f6c847d39b1d205$246e647b7b645fd58ec67966f8f685f2723f9166c539ef2c6293e694f2b3ab3374059136e52452e873284cada70238dfc708b1a4c071fb28cf1d723f7318e99d",
       "registrationTokenHash": "3d0e2513824a91a8203059b4b29051cb43571442de28b1c357af1e718d055c5b",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-12T22:34:19.637Z",
-      "expiresAt": 1797201259637
+      "expiresAt": 1797201259637,
+      "selectedPackage": "creator",
+      "paymentId": "mt_1797114874112_dc5abd8589c61061",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-12T22:34:38.154Z"
     }
   ]
 }
