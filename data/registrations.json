@@ -6632,10 +6632,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-12T15:54:00.652Z",
       "expiresAt": 1797177240652,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1797090848187_e6a964b540d6fca2",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797090877477_2b71b1654cb82bd9",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-12T15:54:09.151Z"
+      "updatedAt": "2026-12-12T15:54:38.920Z"
     }
   ]
 }
