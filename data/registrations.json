@@ -6084,6 +6084,23 @@
       "paymentId": "mt_1797065141187_7313d6a968f3b9eb",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T08:45:42.570Z"
+    },
+    {
+      "id": "8e8a0409-55cd-47d3-967d-791255691396",
+      "firstName": "Adaugo",
+      "lastName": "Angel",
+      "fullName": "Adaugo Angel",
+      "email": "angeladaugo63@gmail.com",
+      "phone": "+23408117365673",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "angel",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$18bc51841511e65152f11804e7395aed$31ced9e4bcae19c23e02e538a13fdce4cccfc43a316b0e3516ce025f633b7d0e88f448460682e774beee022d261ac5ae7b1cadcc232a00c38f16158b30e10a30",
+      "registrationTokenHash": "6d126bd4d46ba206e21bcd9d4064f996e9a61f2c27999ddf61002a0d280dd33d",
+      "status": "pending",
+      "createdAt": "2026-12-12T08:46:22.652Z",
+      "expiresAt": 1797151582652
     }
   ]
 }
