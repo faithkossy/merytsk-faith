@@ -839,6 +839,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T15:55:56.669Z",
       "activatedAt": "2026-12-12T09:12:32.732Z"
+    },
+    {
+      "id": "mt_user_1797070846299_811dbc0c09d3",
+      "firstName": "Isah",
+      "lastName": "Garba",
+      "fullName": "Isah Garba",
+      "name": "Isah Garba",
+      "email": "forestd906@gmail.com",
+      "phone": "+23409114346160",
+      "username": "manga",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d6ff89f6ac7df931ca5a9038f79acce4$3af3ccc2a4371173058fce7e010cbf75c9e97676a402d523217f28f03bc40a69eee787bad633e73a27bc7de1ba5e0c8f66cf5b2ed77966274a203c0c72ad61ca",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797070651079_d8931ef17e440e62",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-12T10:16:48.084Z",
+      "activatedAt": "2026-12-12T10:20:46.299Z"
     }
   ]
 }
