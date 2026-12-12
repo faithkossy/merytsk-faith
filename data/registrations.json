@@ -5821,6 +5821,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T05:27:42.978Z",
       "expiresAt": 1797139662978
+    },
+    {
+      "id": "770516c4-c445-49b7-be66-f16e4598d0d2",
+      "firstName": "Zumayyah",
+      "lastName": "kuku",
+      "fullName": "Zumayyah kuku",
+      "email": "kukusubrin@gmail.com",
+      "phone": "+23409164568294",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Zummy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$79c75820877ed8c85346607b34aa292b$6ea953e7695651b4309454e8ae74dfabb9036161e081a9c60601a8e2f7e3a28004a9bc4ffa4ee2f6c90429a34b1ca105a9d9c40d33bbf98712f85d7a5f07cc73",
+      "registrationTokenHash": "459008a362d7d11bf2748d93cbebdd700823db9c00129efc34a1af8bb5d20e24",
+      "status": "pending",
+      "createdAt": "2026-12-12T06:15:44.115Z",
+      "expiresAt": 1797142544115
     }
   ]
 }
