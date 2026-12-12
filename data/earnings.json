@@ -1517,10 +1517,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-12T09:19:37.012Z"
+        },
+        {
+          "id": "earn_recommendation_1797067182355_slixm7iawl",
+          "reference": "recommendation_2026-12-12_2026-12-12-product-24-69",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-12T09:19:43.424Z"
         }
       ],
-      "total": 6340,
-      "updatedAt": "2026-12-12T09:19:37.012Z"
+      "total": 7390,
+      "updatedAt": "2026-12-12T09:19:43.424Z"
     }
   }
 }
