@@ -6165,6 +6165,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T09:43:23.463Z",
       "expiresAt": 1797155003463
+    },
+    {
+      "id": "9efcf378-1ca9-4e8a-9c13-becce1d7796b",
+      "firstName": "Molly",
+      "lastName": "Molly",
+      "fullName": "Molly Molly",
+      "email": "praiseifunanya413@gmail.com",
+      "phone": "+23407033069191",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Molly",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a173759794c87d47ac35303f40eab468$2f2db6148dd6c2677ee5b23f7e1645abdba64119c6e78ce85b97e30f2cebd9c6e6530e21e91b092db53e455adeafde337b6d25601fc6162b0eb07fb90fd21251",
+      "registrationTokenHash": "308c6e94e7841ef880658cf32961aefa2dd1531f30457fd4ac781db36b7649c1",
+      "status": "pending",
+      "createdAt": "2026-12-12T09:55:13.164Z",
+      "expiresAt": 1797155713164
     }
   ]
 }
