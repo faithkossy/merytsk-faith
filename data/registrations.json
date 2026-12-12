@@ -5867,6 +5867,23 @@
       "paymentId": "mt_1797056452709_2eaf32a45f335b5f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T06:20:54.264Z"
+    },
+    {
+      "id": "571f695d-ac62-4ebd-82bf-bc94593fc0f7",
+      "firstName": "Bassey",
+      "lastName": "Francis",
+      "fullName": "Bassey Francis",
+      "email": "promisefrancis095@gmail.com",
+      "phone": "+23409073155339",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Francis17",
+      "referredBy": "Prince",
+      "passwordHash": "scrypt$0749b122c6bbf0bfd3f738968fbe4016$78fc61b9db4ca6b1740a1e3757c365728113becadb4966a4a749fe0a066b441e1433899c1e2cf2e3af0303b20d76a2fe585ccb36f4c1763e7b1c3369f716e1aa",
+      "registrationTokenHash": "5dd16dce06ce99a4a12a013fce29dfd6ab54d62bc5522545c7a39c28af07a4bb",
+      "status": "pending",
+      "createdAt": "2026-12-12T06:48:28.066Z",
+      "expiresAt": 1797144508066
     }
   ]
 }
