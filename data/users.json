@@ -779,6 +779,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T09:57:38.762Z",
       "activatedAt": "2026-12-12T06:54:03.361Z"
+    },
+    {
+      "id": "mt_user_1797062704192_0332a5d1084b",
+      "firstName": "Oki",
+      "lastName": "Mola Duncan",
+      "fullName": "Oki Mola Duncan",
+      "name": "Oki Mola Duncan",
+      "email": "davidoki950@gmail.com",
+      "phone": "+23408165341142",
+      "username": "Lamac",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$73553388162705037930be70ea869f40$85697671f729285950e4b90b3d4932954d63bfbf19a8ad2c5cddd2e2577e445dcff6738ba4e37571273de14c80bac2bec38e1dc43e474ea9bfbe8033d018b7f6",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797062351501_faa848b6d677cac6",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T10:11:59.048Z",
+      "activatedAt": "2026-12-12T08:05:04.192Z"
     }
   ]
 }
