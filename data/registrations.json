@@ -6220,6 +6220,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T09:59:47.446Z",
       "expiresAt": 1797155987446
+    },
+    {
+      "id": "ac00b900-7e44-491e-b013-f1be61f7816c",
+      "firstName": "Victoria Samuel",
+      "lastName": "Victoria",
+      "fullName": "Victoria Samuel Victoria",
+      "email": "sv08144293268@gmail.com",
+      "phone": "+23408144354775",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "victorysmi",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ca60db01dff23cf603037dc08dc17d37$360da1c93c8b6ffdadf2efd2d0bb0ab84e82b13c76975d643b8d04c8bcac698ceabbe3c7b1525e2fab2c1744e9aeeb1b6c9ac440939834fd07927fe1c9caae77",
+      "registrationTokenHash": "487d35cb7d8b738f0d50eddc43a91ac5e0cefc2c199c96fd9862ee0086987c5d",
+      "status": "pending",
+      "createdAt": "2026-12-12T10:02:30.048Z",
+      "expiresAt": 1797156150048
     }
   ]
 }
