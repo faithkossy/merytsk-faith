@@ -799,6 +799,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T10:11:59.048Z",
       "activatedAt": "2026-12-12T08:05:04.192Z"
+    },
+    {
+      "id": "mt_user_1797064310361_f8933ab5cfe0",
+      "firstName": "Adekuside",
+      "lastName": "Semilore",
+      "fullName": "Adekuside Semilore",
+      "name": "Adekuside Semilore",
+      "email": "sammiesemilore@gmail.com",
+      "phone": "+23407037021796",
+      "username": "Marcco",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3ea157081757e159e3734e76ce5f593d$f13a2c9c5a08841398de0020582b72a14c05821e1139fef441ab0633911a64df1295bb392e5fa4a05d6cc4e469cc0a451374e0253fe6ff5e09453767f99e66ba",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797064188970_8d4efd9514c15ef6",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-12T08:28:15.210Z",
+      "activatedAt": "2026-12-12T08:31:50.361Z"
     }
   ]
 }
