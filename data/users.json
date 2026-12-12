@@ -859,6 +859,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-12T10:16:48.084Z",
       "activatedAt": "2026-12-12T10:20:46.299Z"
+    },
+    {
+      "id": "mt_user_1797074805313_3734637d921c",
+      "firstName": "Abdulganiyu",
+      "lastName": "Rukayat omowumi",
+      "fullName": "Abdulganiyu Rukayat omowumi",
+      "name": "Abdulganiyu Rukayat omowumi",
+      "email": "rukayatomowumi91@gmail.com",
+      "phone": "+23408035060517",
+      "username": "omowumi91",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e7f184c91a128cf93574cf742525a5cf$b7db98ee71c72ec39344b58922cc06c4e8053b258ccd01708e7268d449add05b10c9665b298ff4d07fb2f0e71a69a60f784438815f8d188569180233a7888032",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797074666244_8fae6578138dee48",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-12T11:24:07.226Z",
+      "activatedAt": "2026-12-12T11:26:45.313Z"
     }
   ]
 }
