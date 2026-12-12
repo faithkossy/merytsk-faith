@@ -6148,6 +6148,23 @@
       "paymentId": "mt_1797067781205_bf66f4ec128c4e00",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T09:29:42.304Z"
+    },
+    {
+      "id": "cfaa437e-4252-4bbd-bbf2-d80802bf8b03",
+      "firstName": "Marina",
+      "lastName": "Kramer",
+      "fullName": "Marina Kramer",
+      "email": "marinawkramer.talentacquisition@gmail.com",
+      "phone": "+23409048681725",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "GABRIELJR",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e8d18d41716212e0d2015415abdd3d8d$e9a9336f6cfc130f0d17eb6956f2c4dd9dfe10bff41c69fcc6e6c76afa073c3669799188e1308ff97850ed4838c134ee5058d5fbb6c51fcbed0a9493e7583cbe",
+      "registrationTokenHash": "5ef570e3bcbcb0accd05f6814dba04834674a88a3bb62501faa2d007fb22e877",
+      "status": "pending",
+      "createdAt": "2026-12-12T09:43:23.463Z",
+      "expiresAt": 1797155003463
     }
   ]
 }
