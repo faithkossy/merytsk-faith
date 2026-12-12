@@ -6365,6 +6365,23 @@
       "paymentId": "mt_1797076709086_f306017e0fb4c14b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T11:58:30.185Z"
+    },
+    {
+      "id": "5afb489a-97e2-4723-94c1-6353280c0ef8",
+      "firstName": "Onah",
+      "lastName": "Franklin",
+      "fullName": "Onah Franklin",
+      "email": "franklinonah701@gmail.com",
+      "phone": "+23408105739954",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Franklin45",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$857dbf4d17bdd8c1cc18c85e6ddcbee0$1bf0b050137d4bb205eeafb35643b30cb1f6565a90b5cffe0ca9a34136df52446af5bf852b66b15e2067f01b82444eaa7f6985f50e9abf11457f11f851a55f99",
+      "registrationTokenHash": "0ffd633059bd7260d366b86408d2a37f0a87539ef9eacadd2aaa80e1a4bc807c",
+      "status": "pending",
+      "createdAt": "2026-12-12T12:02:58.683Z",
+      "expiresAt": 1797163378683
     }
   ]
 }
