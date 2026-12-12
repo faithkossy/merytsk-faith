@@ -5804,6 +5804,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T05:14:48.546Z",
       "expiresAt": 1797138888546
+    },
+    {
+      "id": "0d7150c4-3709-472e-a067-f869a8d3d752",
+      "firstName": "Daniel",
+      "lastName": "Oluwasegun",
+      "fullName": "Daniel Oluwasegun",
+      "email": "danieloluwasegun012@gmail.com",
+      "phone": "+23407073675067",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "dannycom",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$56e941e8c577ecd9089cfe5e3d5492b1$ae52e1f29c3e7477570f644ea59102639b18f1aec14cd661495e36bff6f6c5dc13b6450622e52d9a386c7e45de26cc563a6cfadaaaf28b777d70dd6b74db1d72",
+      "registrationTokenHash": "503ef52a7511f8fcbc11a1c629264aa808f2b5b1da6537a03e1a967d01e4c593",
+      "status": "pending",
+      "createdAt": "2026-12-12T05:27:42.978Z",
+      "expiresAt": 1797139662978
     }
   ]
 }
