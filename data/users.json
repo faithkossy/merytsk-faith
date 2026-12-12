@@ -819,6 +819,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-12T08:28:15.210Z",
       "activatedAt": "2026-12-12T08:31:50.361Z"
+    },
+    {
+      "id": "mt_user_1797066752732_c1dd1af7b5a6",
+      "firstName": "Ominyi",
+      "lastName": "Francis mbam",
+      "fullName": "Ominyi Francis mbam",
+      "name": "Ominyi Francis mbam",
+      "email": "ominyifrancismabm@gmail.com",
+      "phone": "+23408161595810",
+      "username": "Francis00",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7aa9c036613fd4979d2594b94904d9a7$682ad4540c59a6d87f884a35b846e5956069b10ab78e762b7997f7546f1a1ff2e13a7bea0039adf3bf2e200bacc958bec827ba05973909ea30f49f88e572347a",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797066649768_6005e4aff9df22bc",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T15:55:56.669Z",
+      "activatedAt": "2026-12-12T09:12:32.732Z"
     }
   ]
 }
