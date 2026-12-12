@@ -9143,12 +9143,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "dcc64c96fe29319ef4a56c0c24612cec729961ceb737744eebc93a43b4f7ed89",
       "activation": true,
       "createdAt": "2026-12-12T09:29:42.304Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-12T09:59:42.000Z"
+      "activationExpiresAt": "2026-12-12T09:59:42.000Z",
+      "supersededAt": "2026-12-12T15:02:23.552Z"
     },
     {
       "id": "mt_1797069345115_b5fa453439417647",
@@ -9645,6 +9646,36 @@
       "createdAt": "2026-12-12T14:41:37.910Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-12T15:11:37.000Z"
+    },
+    {
+      "id": "mt_1797087741044_b99fa2266c5819f3",
+      "registrationId": "be482ed4-8109-469d-bff6-e675350e264e",
+      "reference": "mt_1797087741044_2dec711c52",
+      "customerName": "Ariyo Esther",
+      "firstName": "Ariyo",
+      "lastName": "Esther",
+      "email": "ariyoesther171@gmail.com",
+      "phone": "+23407086901106",
+      "username": "Bigfish",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$aea03dccefeddb3cb785c35be7d54050$ccc936cee4b0b1ff8141bb632cadca5a5e0c57754410adb848ba415fd14eef61187629569ffd813e8a72b28bf69d410e6fc009b940a21c887305c82a5b7b8e11",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0221587924",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "2aee0ad02f65d77123104901d3ae450b22e52e624fb5c8c52597868f5b6f05b8",
+      "activation": true,
+      "createdAt": "2026-12-12T15:02:23.552Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T15:32:23.000Z"
     }
   ]
 }
