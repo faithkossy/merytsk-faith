@@ -939,6 +939,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-12T14:37:27.198Z",
       "activatedAt": "2026-12-12T18:33:14.914Z"
+    },
+    {
+      "id": "mt_user_1797109112300_c12a6388c4c3",
+      "firstName": "James",
+      "lastName": "Emmanuel",
+      "fullName": "James Emmanuel",
+      "name": "James Emmanuel",
+      "email": "je9211789@gmail.com",
+      "phone": "+23409071761527",
+      "username": "ceekay",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$be50c7ddbea85e9d819450780a00d444$867eae1faa10723e68722059b2c2d5894d011abd9940aa8f71c05335555250b6ee5345b11e9fc849371189fc2265ace71f820c2e381c03310de8251c7570b182",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797108917207_bc3b6774583e07e2",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-12T00:37:04.892Z",
+      "activatedAt": "2026-12-12T20:58:32.300Z"
     }
   ]
 }
