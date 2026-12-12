@@ -959,6 +959,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-12T00:37:04.892Z",
       "activatedAt": "2026-12-12T20:58:32.300Z"
+    },
+    {
+      "id": "mt_user_1797111004674_2a43d55c7f2f",
+      "firstName": "Victory starboy",
+      "lastName": "Ndimkaoha",
+      "fullName": "Victory starboy Ndimkaoha",
+      "name": "Victory starboy Ndimkaoha",
+      "email": "victorystarboy931@gmail.com",
+      "phone": "+23409011528308",
+      "username": "victorysta",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0dcf48d593c02ab915ee5f2f9c2c0cb2$e31488ebf383107aabc8166eaa033e950c0b11a83aa0ebb71bf8304afad0ec3b38545e61fa5bd38623ce9c27f7d0c458219f706ae8811f9fab40f84de4b67ab0",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797110869102_25beaf73a1b9fe32",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-12T21:27:38.094Z",
+      "activatedAt": "2026-12-12T21:30:04.674Z"
     }
   ]
 }
