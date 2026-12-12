@@ -6657,6 +6657,23 @@
       "paymentId": "mt_1797098604917_f936670bb1e4d771",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T18:03:26.177Z"
+    },
+    {
+      "id": "afe81c55-7094-42cc-b191-0ac4eaeb14d0",
+      "firstName": "Praise",
+      "lastName": "Ivie",
+      "fullName": "Praise Ivie",
+      "email": "praisewinner105@gmail.com",
+      "phone": "+23408167302529",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Praiz",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e869a5a8a64993710dbf595dd63336b2$2c9807e28258880e2ac9c679b0c14e01d135d0cdf48583a92ff4e5d45b6c2797f94d24321210c19a80cbc02d6559a553058e458e59d4922cd357c5ded0cbb09d",
+      "registrationTokenHash": "696c45f1edec63ea4db7f6158f23d139c0b4272e868049045bd3198e8192630f",
+      "status": "pending",
+      "createdAt": "2026-12-12T18:07:21.952Z",
+      "expiresAt": 1797185241952
     }
   ]
 }
