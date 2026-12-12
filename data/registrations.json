@@ -6820,6 +6820,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T21:27:50.292Z",
       "activatedAt": "2026-12-12T21:30:04.674Z"
+    },
+    {
+      "id": "3fded7c6-13e7-4f01-b300-9c94931c785c",
+      "firstName": "David",
+      "lastName": "Chijoke",
+      "fullName": "David Chijoke",
+      "email": "shashaboychijoke@gmail.com",
+      "phone": "+23409036599509",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "davocool",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f4e3d1e535cd96914c5f9ccd8a817cdf$a4793cc45b1c634912511582f543af33808d84c1b3b9fc16432ffe30b496b4e12db80e82dd6ab00bb33ee30dac1a5da2af239e87d1ce57d549c7718d0506c3d8",
+      "registrationTokenHash": "391788986d9ff930da605bf1ecbc5a77dd7654138e05ad3bdd35d98621a3ecf7",
+      "status": "pending",
+      "createdAt": "2026-12-12T21:58:39.996Z",
+      "expiresAt": 1797199119996
     }
   ]
 }
