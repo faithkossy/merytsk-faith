@@ -10143,6 +10143,36 @@
       "createdAt": "2026-12-12T19:23:29.534Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-12T19:53:29.000Z"
+    },
+    {
+      "id": "mt_1797106232345_768dc2122f951407",
+      "registrationId": "189c630b-9bc8-4031-b802-d8ab22f290c9",
+      "reference": "mt_1797106232345_6bcd62c4bb",
+      "customerName": "Kenneth Okosun",
+      "firstName": "Kenneth",
+      "lastName": "Okosun",
+      "email": "kennethokosun308@gmail.com",
+      "phone": "+23408037152166",
+      "username": "kennethoko",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$07f6e01db480709ade0503629111f74b$89d57d04c84d7740f994ba67e31f671a2edc59788560a281461200cd86a9e300c4a8ae0e71e04a30e229bef0abfbb9d060976f698d4cab9bf53049ea3c476191",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2001970955",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "a951ac31505ac6dfcdecb6559336e3dd196bef26919d60fe046a684b6617995d",
+      "activation": true,
+      "createdAt": "2026-12-12T20:10:34.287Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T20:40:33.000Z"
     }
   ]
 }
