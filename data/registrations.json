@@ -5668,6 +5668,23 @@
       "paymentId": "mt_1797032703470_ef2bf3a399ae9a82",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T23:45:04.795Z"
+    },
+    {
+      "id": "5e744dfa-9b6e-4100-85b1-d128b30a968c",
+      "firstName": "Youssuf",
+      "lastName": "Ngobeh",
+      "fullName": "Youssuf Ngobeh",
+      "email": "youssufsheriffngobeh@gmail.com",
+      "phone": "+232232074005920",
+      "country": "Sierra Leone",
+      "countryCode": "+232",
+      "username": "Sheriff",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a12e063ca6998f8e673e3388515ff0dd$39937f51f3e72d74cf28bbe93ac879bac7bcc1ad5edfe0dbae9c9af278a64184b0c703519c91dbcde646a39a78e9f44d53f3b290b1152b87b14466953026b4ff",
+      "registrationTokenHash": "6584e75f11aea2f01776d66e893ec503730360867b2d04f9c10e198b13265f5e",
+      "status": "pending",
+      "createdAt": "2026-12-12T00:09:56.826Z",
+      "expiresAt": 1797120596826
     }
   ]
 }
