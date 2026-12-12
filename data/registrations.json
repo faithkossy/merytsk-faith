@@ -5718,10 +5718,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-12T00:37:04.892Z",
       "expiresAt": 1797122224892,
-      "selectedPackage": "master",
-      "paymentId": "mt_1797035883013_cf475625f2b2ed56",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797108895315_ac9579db3bde909e",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-12T00:38:04.284Z"
+      "updatedAt": "2026-12-12T20:54:56.419Z"
     },
     {
       "id": "7c25d336-ae5d-4435-ae5f-3dcac9ed0eb2",
