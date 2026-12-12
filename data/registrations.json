@@ -5842,6 +5842,23 @@
       "paymentId": "mt_1797056189638_9a0d5bd095a260c1",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T06:16:31.022Z"
+    },
+    {
+      "id": "5fd32e3c-f694-4d09-b9f8-60ca3db49833",
+      "firstName": "Grace",
+      "lastName": "Udoesu",
+      "fullName": "Grace Udoesu",
+      "email": "graceeylove2025@gmail.com",
+      "phone": "+23408152446405",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "graceey",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$42a811e05e4bc58c6d266c231b665a3e$a13059954c6afd67d8459012f64350ef3d8473334a0b93c5a621c12410337a4491f407e32fb73f9aa11ea0599e0febf35359f31a7aa32798fe4efebe13e8efe5",
+      "registrationTokenHash": "563b3e38bb38c9914fb26fed764a383cdf2d3713f7d236f3c08af340af090185",
+      "status": "pending",
+      "createdAt": "2026-12-12T06:20:32.824Z",
+      "expiresAt": 1797142832824
     }
   ]
 }
