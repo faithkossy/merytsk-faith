@@ -5685,6 +5685,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T00:09:56.826Z",
       "expiresAt": 1797120596826
+    },
+    {
+      "id": "fe43f9b2-d31e-41e0-b9fd-2ddf66d2331a",
+      "firstName": "James",
+      "lastName": "Emmanuel",
+      "fullName": "James Emmanuel",
+      "email": "je9211789@gmail.com",
+      "phone": "+23409071761527",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ceekay",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$be50c7ddbea85e9d819450780a00d444$867eae1faa10723e68722059b2c2d5894d011abd9940aa8f71c05335555250b6ee5345b11e9fc849371189fc2265ace71f820c2e381c03310de8251c7570b182",
+      "registrationTokenHash": "c5a8b69287d3ee816d2f71122c6d9d06c84d5612f8a5862e8256fa7c200d07cc",
+      "status": "pending",
+      "createdAt": "2026-12-12T00:37:04.892Z",
+      "expiresAt": 1797122224892
     }
   ]
 }
