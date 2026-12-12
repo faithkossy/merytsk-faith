@@ -6837,6 +6837,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T21:58:39.996Z",
       "expiresAt": 1797199119996
+    },
+    {
+      "id": "f9dfc4a8-2648-42ae-9297-7068e688b472",
+      "firstName": "imisioluwa",
+      "lastName": "Ajibade",
+      "fullName": "imisioluwa Ajibade",
+      "email": "imisioluwaajibade8@gmail.com",
+      "phone": "+23407048592949",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Imisioluwa",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$660775fe226911118e0c321cf33906ae$a1a9fe2134dafa6a33a3befa9e59e98cb7945f4ffd4d8215c350c46eea55742c5ab87ad77bd6d073ea8a6867c0f73594cea407ccb4cafb6b4a984e503ebcacfe",
+      "registrationTokenHash": "5052d743279c1866e80897755d209b95ed218247d1f4b741c0912e3499a82ee8",
+      "status": "pending",
+      "createdAt": "2026-12-12T22:09:19.222Z",
+      "expiresAt": 1797199759222
     }
   ]
 }
