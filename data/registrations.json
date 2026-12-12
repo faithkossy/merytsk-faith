@@ -6127,6 +6127,23 @@
       "paymentId": "mt_1797067144610_44c4af85fa63a58d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T09:19:06.078Z"
+    },
+    {
+      "id": "aa8e8839-b13d-441f-a71b-11683c7a700b",
+      "firstName": "Esther",
+      "lastName": "Ariyo",
+      "fullName": "Esther Ariyo",
+      "email": "ariyoesther17@gmail.com",
+      "phone": "+23407086901106",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bigfish",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f82cf89ba51a7bfcee40e7574e849017$cf803fb4ce00acfe408b30b7b64d61d1317012d4aed9b729150bdcc9ef92b532e834eb4eabf2657d721f8998054bc45e4449ce726325532efc0310cf19c5de80",
+      "registrationTokenHash": "441b2432ef08fd999b83a62fc6c78cfb386b0093f4f4512a275167710920d7ca",
+      "status": "pending",
+      "createdAt": "2026-12-12T09:20:01.264Z",
+      "expiresAt": 1797153601264
     }
   ]
 }
