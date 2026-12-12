@@ -2207,12 +2207,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "86d6be8db826a30b70ef9b8a15506172e9d7c1a174b831bfe091dedd76a0c157",
       "activation": true,
       "createdAt": "2026-12-11T10:58:22.525Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T11:28:22.000Z"
+      "activationExpiresAt": "2026-12-11T11:28:22.000Z",
+      "supersededAt": "2026-12-12T21:27:50.292Z"
     },
     {
       "id": "mt_1796986727059_632f7163dae4971f",
@@ -10271,6 +10272,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 350000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797110869102_25beaf73a1b9fe32",
+      "registrationId": "365b1866-c487-42f7-8b08-16bf9b3c37ac",
+      "reference": "mt_1797110869102_12ccf618b2",
+      "customerName": "Victory starboy Ndimkaoha",
+      "firstName": "Victory starboy",
+      "lastName": "Ndimkaoha",
+      "email": "victorystarboy931@gmail.com",
+      "phone": "+23409011528308",
+      "username": "victorysta",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0dcf48d593c02ab915ee5f2f9c2c0cb2$e31488ebf383107aabc8166eaa033e950c0b11a83aa0ebb71bf8304afad0ec3b38545e61fa5bd38623ce9c27f7d0c458219f706ae8811f9fab40f84de4b67ab0",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2717020403",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "6e08357071a6cc16b067a94f8a37df33420b39045db802fc86bea3996528b9e8",
+      "activation": true,
+      "createdAt": "2026-12-12T21:27:50.292Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T21:57:50.000Z"
     }
   ]
 }
