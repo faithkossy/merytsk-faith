@@ -6403,10 +6403,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-12T12:04:02.934Z",
       "expiresAt": 1797163442934,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1797077063722_0c669a905f29e00b",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797077088714_439121a99d65c6b3",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-12T12:04:25.414Z"
+      "updatedAt": "2026-12-12T12:04:49.908Z"
     }
   ]
 }
