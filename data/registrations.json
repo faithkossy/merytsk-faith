@@ -5787,6 +5787,23 @@
       "paymentId": "mt_1797047990836_4cc5992b86564339",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T03:59:52.411Z"
+    },
+    {
+      "id": "2195a988-9b6b-45b7-9978-5572e6ea2ce9",
+      "firstName": "Falade",
+      "lastName": "Damilare",
+      "fullName": "Falade Damilare",
+      "email": "damilarefalade137@gmail.com",
+      "phone": "+23409134362705",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "dammy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$130c362f7b8cd226844725012832bfb4$50da297d3e9d5e3c022cb1d5f5003ba22d9abc047e8018020acfc3a67dd2c1eaa27ab27929bb96d3bca8f20ba84b648589df9b4314eb4845b04e901043a79d75",
+      "registrationTokenHash": "3ff617f3c6ac62125b188ede47735da5f23e6f8e0a764b0662035c55dc83440b",
+      "status": "pending",
+      "createdAt": "2026-12-12T05:14:48.546Z",
+      "expiresAt": 1797138888546
     }
   ]
 }
