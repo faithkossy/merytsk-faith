@@ -1677,10 +1677,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-12T09:19:52.260Z"
+        },
+        {
+          "id": "earn_upload_1797103927994_vnoxibmkep",
+          "reference": "upload_2026-12-12_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-12T19:32:08.997Z"
         }
       ],
-      "total": 9490,
-      "updatedAt": "2026-12-12T09:19:52.260Z"
+      "total": 10580,
+      "updatedAt": "2026-12-12T19:32:08.997Z"
     },
     "mt_user_1797070846299_811dbc0c09d3": {
       "transactions": [
