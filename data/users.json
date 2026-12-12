@@ -919,6 +919,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-12T15:02:16.117Z",
       "activatedAt": "2026-12-12T15:06:22.111Z"
+    },
+    {
+      "id": "mt_user_1797100394914_7b6647670e19",
+      "firstName": "Mbama",
+      "lastName": "Kelechi",
+      "fullName": "Mbama Kelechi",
+      "name": "Mbama Kelechi",
+      "email": "dtrhgmudftjgh@gmail.com",
+      "phone": "+23409016724526",
+      "username": "Kelechi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5e11b14d73a44866854f4b84f271bae6$a6af667b7daad15706f562d69a40bc4b28cc64f0af19cc6648ea62da8980836123c969436cf317041cd03c809b3f6df6b8d8be04a7583ac76382466845d68d06",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797100273313_ddf58e94d234188b",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-12T14:37:27.198Z",
+      "activatedAt": "2026-12-12T18:33:14.914Z"
     }
   ]
 }
