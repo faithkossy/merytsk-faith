@@ -6858,6 +6858,23 @@
       "paymentId": "mt_1797113508879_9a3657a6f67a1e05",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T22:11:50.196Z"
+    },
+    {
+      "id": "de1ddb51-48db-4c96-952f-4a56e00d830c",
+      "firstName": "Chimeremeze",
+      "lastName": "Moses",
+      "fullName": "Chimeremeze Moses",
+      "email": "moseschimee282@gmail.com",
+      "phone": "+23407067351238",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chimee",
+      "referredBy": "victorysta",
+      "passwordHash": "scrypt$738d2f70b0fe57cd5f6c847d39b1d205$246e647b7b645fd58ec67966f8f685f2723f9166c539ef2c6293e694f2b3ab3374059136e52452e873284cada70238dfc708b1a4c071fb28cf1d723f7318e99d",
+      "registrationTokenHash": "3d0e2513824a91a8203059b4b29051cb43571442de28b1c357af1e718d055c5b",
+      "status": "pending",
+      "createdAt": "2026-12-12T22:34:19.637Z",
+      "expiresAt": 1797201259637
     }
   ]
 }
