@@ -6587,9 +6587,13 @@
       "referredBy": "QueenJJ",
       "passwordHash": "scrypt$e2f1472521c733da107202d8dfda1806$732aeb33bf3f49ea547a7541b4bd13997bec13d84213eb95cade76ac96b9e7b2c99f1b5dcd8b976b3c77471daca7bc45db17ff142c493cdfac021e9db4d92114",
       "registrationTokenHash": "56a1d863a3c403ca0dca6b5d3ee48d4b6ab4c8ef69fcbaa992fcab5be9bf01b4",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-12T15:33:02.508Z",
-      "expiresAt": 1797175982508
+      "expiresAt": 1797175982508,
+      "selectedPackage": "creator",
+      "paymentId": "mt_1797089610648_ecf6abbfd2ef8291",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-12T15:33:31.998Z"
     }
   ]
 }
