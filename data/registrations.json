@@ -6344,6 +6344,23 @@
       "paymentId": "mt_1797074714457_889a18d93edd05f1",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T11:25:15.885Z"
+    },
+    {
+      "id": "9a20b052-21a3-43da-a9e0-b96a863768f4",
+      "firstName": "Opeyemi",
+      "lastName": "Ajayi",
+      "fullName": "Opeyemi Ajayi",
+      "email": "opeyemiajayiiii2008@gmail.com",
+      "phone": "+23409167486933",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "opeyemiiii",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c181d15c5737965be663edcc394a1a32$b4db66baa5c69015c3473c321733f10e8ba21a41303a2ee27e8ca0070724d7a4e96868e1d596957942b00b7cf67a16b1846fa80a840a97ebf060d5f18948c2f9",
+      "registrationTokenHash": "69b5ee57e83eeafc7d2247be168252c1a6e7262ddcf805318cc17c1feb17dcf0",
+      "status": "pending",
+      "createdAt": "2026-12-12T11:58:09.142Z",
+      "expiresAt": 1797163089142
     }
   ]
 }
