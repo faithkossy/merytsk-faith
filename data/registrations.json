@@ -6755,6 +6755,23 @@
       "paymentId": "mt_1797101576800_40067661875f7dc9",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T18:52:57.965Z"
+    },
+    {
+      "id": "cca7f953-3d6d-4e3b-b29b-b96b65c66f7d",
+      "firstName": "Ulegu",
+      "lastName": "Ifesinachi",
+      "fullName": "Ulegu Ifesinachi",
+      "email": "uleguifesinachi@gmail.com",
+      "phone": "+23407014826939",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Maxwell",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1d8f34667f3bba871271a05c3627f5f9$b40b94425e643a3e56a6d8b3393fb778033d6b4551207f767f927b3d490040a1989f1adb676748283da1f387f79867f641f6c368dfad36a970e0466895c6ac14",
+      "registrationTokenHash": "2a8af6410dde1cadc70374c746e193c9e9a6dd2381f0507b3a2ece02dec39c52",
+      "status": "pending",
+      "createdAt": "2026-12-12T19:22:18.417Z",
+      "expiresAt": 1797189738417
     }
   ]
 }
