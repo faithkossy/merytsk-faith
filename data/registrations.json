@@ -6509,6 +6509,23 @@
       "paymentId": "mt_1797080067278_0e3e1903ce23b297",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T12:54:28.245Z"
+    },
+    {
+      "id": "c5300208-6336-43c6-8b5f-40f86c31e6af",
+      "firstName": "Destiny",
+      "lastName": "Friday",
+      "fullName": "Destiny Friday",
+      "email": "oginfo3@gmail.com",
+      "phone": "+23409069413601",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Destiny",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ac3d1cb5f8522a8ccb28d50c803ddc6a$30686f1c14e05ffc0a4594a12102c63581e2af0754b0841f0dae27d16ae7348301ef31cd732a5dee128991f31ec727c788130a9c2f6eebf87fd9ff23f752ed7c",
+      "registrationTokenHash": "a77760d8798d42131d5ce90d02d92453b892d2e75c257e260b271951a704b6ad",
+      "status": "pending",
+      "createdAt": "2026-12-12T13:22:58.106Z",
+      "expiresAt": 1797168178106
     }
   ]
 }
