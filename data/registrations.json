@@ -6573,6 +6573,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T15:02:23.552Z",
       "activatedAt": "2026-12-12T15:06:22.111Z"
+    },
+    {
+      "id": "f0a8c6c1-457c-41dc-b23a-53010240d2e5",
+      "firstName": "Emmanuel",
+      "lastName": "Anthony",
+      "fullName": "Emmanuel Anthony",
+      "email": "ea9934264@gmail.com",
+      "phone": "+23408120079778",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "emmaAa",
+      "referredBy": "QueenJJ",
+      "passwordHash": "scrypt$e2f1472521c733da107202d8dfda1806$732aeb33bf3f49ea547a7541b4bd13997bec13d84213eb95cade76ac96b9e7b2c99f1b5dcd8b976b3c77471daca7bc45db17ff142c493cdfac021e9db4d92114",
+      "registrationTokenHash": "56a1d863a3c403ca0dca6b5d3ee48d4b6ab4c8ef69fcbaa992fcab5be9bf01b4",
+      "status": "pending",
+      "createdAt": "2026-12-12T15:33:02.508Z",
+      "expiresAt": 1797175982508
     }
   ]
 }
