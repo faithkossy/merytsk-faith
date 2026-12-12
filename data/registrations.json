@@ -5727,6 +5727,23 @@
       "paymentId": "mt_1797037088423_bae14808b7228343",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T00:58:09.482Z"
+    },
+    {
+      "id": "d3dcdbc0-9742-4edf-9786-a89c88f56677",
+      "firstName": "Busayomi",
+      "lastName": "Adeoti",
+      "fullName": "Busayomi Adeoti",
+      "email": "busayomiadeoti6@gmail.com",
+      "phone": "+23409062164287",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "buzlove",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$bb66634036c4d295ad3d3ce4e3e88712$d5b6748851d96cb6a3b475a2fa5fdff863c089134da8bcc0e238d2bdf46a9fe8a8e9dbb5c47e4caaf5cd55b87c1d1f77542ba8526beb0a3ec39a61b184accd2f",
+      "registrationTokenHash": "1fdd71b897718782eb2f0d32287250def7b6fe0c1d8152bf070b0fb12e53a62f",
+      "status": "pending",
+      "createdAt": "2026-12-12T01:52:31.509Z",
+      "expiresAt": 1797126751509
     }
   ]
 }
