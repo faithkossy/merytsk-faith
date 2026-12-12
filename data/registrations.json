@@ -6301,6 +6301,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T10:17:33.754Z",
       "activatedAt": "2026-12-12T10:20:46.299Z"
+    },
+    {
+      "id": "e62354bb-5579-469e-8b6b-0623f9f1bea3",
+      "firstName": "Abdulganiyu",
+      "lastName": "Rukayat omowumi",
+      "fullName": "Abdulganiyu Rukayat omowumi",
+      "email": "rukayatomowumi91@gmail.com",
+      "phone": "+23408035060517",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "omowumi91",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e7f184c91a128cf93574cf742525a5cf$b7db98ee71c72ec39344b58922cc06c4e8053b258ccd01708e7268d449add05b10c9665b298ff4d07fb2f0e71a69a60f784438815f8d188569180233a7888032",
+      "registrationTokenHash": "31a036ca15d7098d8fdbb85a0dba5735e7377290754ef8b713c13ce6114ed962",
+      "status": "pending",
+      "createdAt": "2026-12-12T11:24:07.226Z",
+      "expiresAt": 1797161047226
     }
   ]
 }
