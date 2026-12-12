@@ -6063,6 +6063,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T08:29:50.514Z",
       "activatedAt": "2026-12-12T08:31:50.361Z"
+    },
+    {
+      "id": "93f8e5de-f5f4-4149-b57a-5e6f22c3ba1b",
+      "firstName": "Precious",
+      "lastName": "Okezie",
+      "fullName": "Precious Okezie",
+      "email": "okezieprecious771@gmail.com",
+      "phone": "+23408068965467",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "prettyp",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8d55ddcfc0bba33aeff6922783378a08$3cce230f3606b89a39eea3f03c836c14a3b48815be3c99780fb617f835e00c1af1e475e6923bfaaf6721502147ab09305ce16244cc612326f54fef989cf22703",
+      "registrationTokenHash": "fe3d7accf1414c04bd3a6b86dbddfb5b6f58f684f910c7d91cdc6f5796912b8b",
+      "status": "pending",
+      "createdAt": "2026-12-12T08:45:23.806Z",
+      "expiresAt": 1797151523806
     }
   ]
 }
