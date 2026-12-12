@@ -6705,9 +6705,13 @@
       "referredBy": "Princess01",
       "passwordHash": "scrypt$d42f592adf9d9adeec2a641e68023fa6$0727fe1a1fa56752c159f15620c46aae505e40e71aee22cff3088f04da103374c20ad8e6d0030834596edede9e85df0d3124849caf28c6ff0604c73b26899ab3",
       "registrationTokenHash": "cf1c26fe4df50c5be83a27b2a03355a49818dc886c24cbb1d668c561492b6b4a",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-12T18:29:59.943Z",
-      "expiresAt": 1797186599943
+      "expiresAt": 1797186599943,
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797100235213_355e5faad4ae4fe0",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-12T18:30:36.258Z"
     },
     {
       "id": "70e2e25b-90c5-4074-b534-39d3e6ee26cb",
