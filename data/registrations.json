@@ -6041,6 +6041,23 @@
       "paymentId": "mt_1797062806279_69e59d415d2a6568",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T08:06:47.618Z"
+    },
+    {
+      "id": "f219816d-dad5-4638-80f2-77163c538b5f",
+      "firstName": "Adekuside",
+      "lastName": "Semilore",
+      "fullName": "Adekuside Semilore",
+      "email": "sammiesemilore@gmail.com",
+      "phone": "+23407037021796",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Marcco",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3ea157081757e159e3734e76ce5f593d$f13a2c9c5a08841398de0020582b72a14c05821e1139fef441ab0633911a64df1295bb392e5fa4a05d6cc4e469cc0a451374e0253fe6ff5e09453767f99e66ba",
+      "registrationTokenHash": "29188ec6a0292aa7eea2c30ce7b0aba20abd7411284c206b721e03272f98a225",
+      "status": "pending",
+      "createdAt": "2026-12-12T08:28:15.210Z",
+      "expiresAt": 1797150495210
     }
   ]
 }
