@@ -6708,6 +6708,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T18:29:59.943Z",
       "expiresAt": 1797186599943
+    },
+    {
+      "id": "70e2e25b-90c5-4074-b534-39d3e6ee26cb",
+      "firstName": "Semilore",
+      "lastName": "Kadi",
+      "fullName": "Semilore Kadi",
+      "email": "semilorekadi@gmail.com",
+      "phone": "+23408027693574",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "MideAyo",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a08ba2b4f619be62751ead168c873484$2e0fde09eccaeb52cad19d2007c5a5c9a5a990a9edcc78782e53915647053f71749d676fbe4ff9267f00faa556fa28e70c1fd48d94f170f7c1bab7b36790b25d",
+      "registrationTokenHash": "7226aff9497b63df18814bd722f6a98ee804919d94ea92eaf989edcce482f894",
+      "status": "pending",
+      "createdAt": "2026-12-12T18:30:16.971Z",
+      "expiresAt": 1797186616971
     }
   ]
 }
