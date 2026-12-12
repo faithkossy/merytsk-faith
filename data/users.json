@@ -759,6 +759,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-11T16:28:00.664Z",
       "activatedAt": "2026-12-12T03:45:53.749Z"
+    },
+    {
+      "id": "mt_user_1797058443361_d171ea82f339",
+      "firstName": "Michelle",
+      "lastName": "Ngozi",
+      "fullName": "Michelle Ngozi",
+      "name": "Michelle Ngozi",
+      "email": "ezemelvinchisom@gmail.com",
+      "phone": "+23407063527635",
+      "username": "Michelle20",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8b53dc7ffb87edeffb80e24adde13c99$7b885e9696779afb53600d6c15c185b756492dcbb6753ed2c6a163a0e35527263f9f19aa458970a315a1c7c0f6d5e9a85106d9695c2a53614e0f7ad51e38346d",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797058358406_4d40654513b2381d",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-11T09:57:38.762Z",
+      "activatedAt": "2026-12-12T06:54:03.361Z"
     }
   ]
 }
