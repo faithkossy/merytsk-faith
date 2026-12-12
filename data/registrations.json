@@ -6917,6 +6917,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T23:05:53.013Z",
       "expiresAt": 1797203153013
+    },
+    {
+      "id": "e37e8cdc-8e7d-4b49-87a4-5145a53fa441",
+      "firstName": "Useni",
+      "lastName": "Hassa",
+      "fullName": "Useni Hassa",
+      "email": "o18824002@gmail.com",
+      "phone": "+23423490142354",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Oseni",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3b95566f7d45ad9cae7cfece2625f273$d06cf7809a2754ce4999007703bde48eadc8e75279f2f843d78e5ecde5615d6da7446b57845f846549e680f34f4d1a388957306f2da239d2af54ad8c65ac4496",
+      "registrationTokenHash": "164c7074e364d8f8e0d34fda93e74b8dffd9defc88f05061b98663bfc8b104dc",
+      "status": "pending",
+      "createdAt": "2026-12-12T23:11:54.630Z",
+      "expiresAt": 1797203514630
     }
   ]
 }
