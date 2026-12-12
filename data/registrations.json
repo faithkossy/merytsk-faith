@@ -5706,6 +5706,23 @@
       "paymentId": "mt_1797035883013_cf475625f2b2ed56",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T00:38:04.284Z"
+    },
+    {
+      "id": "7c25d336-ae5d-4435-ae5f-3dcac9ed0eb2",
+      "firstName": "ewatomi",
+      "lastName": "joy",
+      "fullName": "ewatomi joy",
+      "email": "joyblessing2404@gmail.com",
+      "phone": "+23409052003265",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ewatomi",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d1ef3bc4c871e6b33332ee51d49e22f1$837b4a7429ddcbadb6ee86fd7b3dffcb000079852fc497b492973d032fa657bdf71835a63506c680ef935da1b61b091f83822ffecb12ba23689cd1b8f3aaa8dc",
+      "registrationTokenHash": "5530ed1f3119f87e52058369875eaf99a4e945d1320ee2382e5fe969b2838919",
+      "status": "pending",
+      "createdAt": "2026-12-12T00:57:23.400Z",
+      "expiresAt": 1797123443400
     }
   ]
 }
