@@ -8483,12 +8483,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "70e180c05998775a6633b753dc27b35cad3f44c80f1e3426ca2e422182474f84",
       "activation": true,
       "createdAt": "2026-12-12T06:49:10.531Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-12T07:19:10.000Z"
+      "activationExpiresAt": "2026-12-12T07:19:10.000Z",
+      "supersededAt": "2026-12-12T08:08:26.086Z"
     },
     {
       "id": "mt_1797058197396_a0480a7953b91ac0",
@@ -8862,6 +8863,36 @@
       "createdAt": "2026-12-12T08:06:47.618Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-12T08:36:47.000Z"
+    },
+    {
+      "id": "mt_1797062904680_2837846d40695513",
+      "registrationId": "571f695d-ac62-4ebd-82bf-bc94593fc0f7",
+      "reference": "mt_1797062904680_9408911716",
+      "customerName": "Bassey Francis",
+      "firstName": "Bassey",
+      "lastName": "Francis",
+      "email": "promisefrancis095@gmail.com",
+      "phone": "+23409073155339",
+      "username": "Francis17",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0749b122c6bbf0bfd3f738968fbe4016$78fc61b9db4ca6b1740a1e3757c365728113becadb4966a4a749fe0a066b441e1433899c1e2cf2e3af0303b20d76a2fe585ccb36f4c1763e7b1c3369f716e1aa",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2247876008",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "1e4c84d0a033c45d1e9c339fd2942d6ec98552397a24326cb7b27d2faf42500b",
+      "activation": true,
+      "createdAt": "2026-12-12T08:08:26.086Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T08:38:25.000Z"
     }
   ]
 }
