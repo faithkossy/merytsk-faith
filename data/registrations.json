@@ -5910,6 +5910,23 @@
       "paymentId": "mt_1797058197396_a0480a7953b91ac0",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T06:49:58.349Z"
+    },
+    {
+      "id": "8d6f7864-6fc4-494d-8b66-8a0af09828ee",
+      "firstName": "𝗔𝗺𝗼𝘀",
+      "lastName": "𝗧𝗶𝗺𝗶𝗹𝗲𝘆𝗶𝗻",
+      "fullName": "𝗔𝗺𝗼𝘀 𝗧𝗶𝗺𝗶𝗹𝗲𝘆𝗶𝗻",
+      "email": "d2446166@gmail.com",
+      "phone": "+23407043383808",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Amos12",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8aef41e31c49f1fc05551e6a6433653e$82367fbcc57e4c55e177ab6b2e8c78e4a9f138c30b16ede5c552099812dd87afe731c9e6a80e1dde1ede7a8877bc60b40cc7ba37bc946a959cb760cf2fcf3cbe",
+      "registrationTokenHash": "afd39b50c67b141a28002358989192cc97cc67b69768d097d68d93d8b26c21a4",
+      "status": "pending",
+      "createdAt": "2026-12-12T06:58:12.439Z",
+      "expiresAt": 1797145092439
     }
   ]
 }
