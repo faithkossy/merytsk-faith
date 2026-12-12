@@ -6015,6 +6015,23 @@
       "paymentId": "mt_1797060989944_2e7978faa3114840",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T07:36:31.223Z"
+    },
+    {
+      "id": "8dc45768-33b1-4810-b5e9-9e1e378cecc0",
+      "firstName": "Ramotu",
+      "lastName": "Tuofeeq",
+      "fullName": "Ramotu Tuofeeq",
+      "email": "ramotuajoke24@gmail.com",
+      "phone": "+23408143519900",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ramotuajok",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d8c98f4ff91c2f396b4ff5283dc55cb1$5063ce51c5a4cddf83a98a0de35fc4da6da99168841807ecce0306037e18ea0aa0beca0f234763ace58c78b3b3273e5aa9665ea1c3af81dd14687df1060a8ef4",
+      "registrationTokenHash": "2353250a824eaabe91e616a5854533114ac90ae95a5b2124960a5c529ebfd663",
+      "status": "pending",
+      "createdAt": "2026-12-12T07:50:57.429Z",
+      "expiresAt": 1797148257429
     }
   ]
 }
