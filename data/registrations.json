@@ -6730,6 +6730,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T18:30:16.971Z",
       "expiresAt": 1797186616971
+    },
+    {
+      "id": "2bc16007-f877-421e-99ef-a35bc51d7cb8",
+      "firstName": "Ifeoma",
+      "lastName": "Esther",
+      "fullName": "Ifeoma Esther",
+      "email": "sunshinesoul63@gmail.com",
+      "phone": "+23407050985752",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Elsylondon",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$575a55109171d3393ee0e4ac28135ea3$335b9237a7cca25b3de67298cc8e8cab5c2ce3a7462a6607fbfa80da0dd179726754ffdccfd55a1f1b55590089b22fc266e361e5138e0a116a68afb07c747dbb",
+      "registrationTokenHash": "5a446cbd933cb899a92a9fb91622f285f4f26a58d54d7f9e7dbc8298c5cbfa30",
+      "status": "pending",
+      "createdAt": "2026-12-12T18:52:09.177Z",
+      "expiresAt": 1797187929177
     }
   ]
 }
