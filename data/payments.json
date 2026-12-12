@@ -8759,12 +8759,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "cae1fb47ebc9e3a240af69718672e117fed2c25b06d24bf559a679b37c1bcb95",
       "activation": true,
       "createdAt": "2026-12-12T07:51:28.858Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-12T08:21:28.000Z"
+      "activationExpiresAt": "2026-12-12T08:21:28.000Z",
+      "supersededAt": "2026-12-12T08:05:53.065Z"
     },
     {
       "id": "mt_1797062351501_faa848b6d677cac6",
@@ -8800,6 +8801,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 2050000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797062751879_10cce5f54e5d86f8",
+      "registrationId": "8dc45768-33b1-4810-b5e9-9e1e378cecc0",
+      "reference": "mt_1797062751879_5eefc9369d",
+      "customerName": "Ramotu Tuofeeq",
+      "firstName": "Ramotu",
+      "lastName": "Tuofeeq",
+      "email": "ramotuajoke24@gmail.com",
+      "phone": "+23408143519900",
+      "username": "ramotuajok",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d8c98f4ff91c2f396b4ff5283dc55cb1$5063ce51c5a4cddf83a98a0de35fc4da6da99168841807ecce0306037e18ea0aa0beca0f234763ace58c78b3b3273e5aa9665ea1c3af81dd14687df1060a8ef4",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3014284538",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "5a05faddb323f97ad758d820d785d3c06b8a3d06a71b22b85d81b9c0ffa9995d",
+      "activation": true,
+      "createdAt": "2026-12-12T08:05:53.065Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T08:35:52.000Z"
     }
   ]
 }
