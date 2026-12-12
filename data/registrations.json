@@ -6467,6 +6467,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T12:43:08.166Z",
       "activatedAt": "2026-12-12T12:45:56.154Z"
+    },
+    {
+      "id": "b9f08b6a-2715-48c0-9ac2-fda1dcb13d56",
+      "firstName": "Christianah",
+      "lastName": "Lucky",
+      "fullName": "Christianah Lucky",
+      "email": "luckychristianah@gmail.com",
+      "phone": "+23408036981633",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bigmercy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$cf295cee4955b7ca7570a9579494f9ed$e90743aae9b0c850cd72eea7d6db722d48c02a52c4954fa1849dbbb8aefe447bea33c9615ed3c1117e2f75ec79ce3337a7c280624d628b64be7a4f467e33dfa9",
+      "registrationTokenHash": "c15cd0c97d2bcd0d946cfd88318d66f54702379278fb4299d88f67f97bf4b577",
+      "status": "pending",
+      "createdAt": "2026-12-12T12:53:49.238Z",
+      "expiresAt": 1797166429238
     }
   ]
 }
