@@ -6407,6 +6407,23 @@
       "paymentId": "mt_1797077088714_439121a99d65c6b3",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T12:04:49.908Z"
+    },
+    {
+      "id": "cb3a930b-3ddc-40bf-9357-d1f7f3c86cc7",
+      "firstName": "chisom",
+      "lastName": "Stella",
+      "fullName": "chisom Stella",
+      "email": "chisomstella732@gmail.com",
+      "phone": "+23407026961573",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chisom",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c3315dd179426df05cd7c495cf7a5625$910cc3de64125176fe3770978e345e945837d4f1d53ce2153909098c3374c2e9f15ed1aec8420dfd82bcd74ed730c4e10bde40efde9b19134642975547a3fe28",
+      "registrationTokenHash": "44f5dabe1f5db2369578cfa99a721d8c2f86968564297745d623bc2e10a9000d",
+      "status": "pending",
+      "createdAt": "2026-12-12T12:20:09.456Z",
+      "expiresAt": 1797164409456
     }
   ]
 }
