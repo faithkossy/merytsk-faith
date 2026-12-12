@@ -6636,6 +6636,23 @@
       "paymentId": "mt_1797090877477_2b71b1654cb82bd9",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T15:54:38.920Z"
+    },
+    {
+      "id": "62f45179-9fd1-4397-8aa0-7714c19325e0",
+      "firstName": "Doose Regina",
+      "lastName": "Aondona",
+      "fullName": "Doose Regina Aondona",
+      "email": "aondonadooseregina@gmail.com",
+      "phone": "+23409112919339",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "rina",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$fede3efcbe407849efc774f2652f72c8$f6ec4fe37a6a7e9406abfc87efa3130b328431be7e01115f19182c6be7dbd052204ef81ba17bf9df90657693e3105301b4e487b6b3473aec51d98c855a457863",
+      "registrationTokenHash": "746454cc4b714bf13a6e342672666a774aa7253418c9a00340d5ec1044763d77",
+      "status": "pending",
+      "createdAt": "2026-12-12T18:02:15.782Z",
+      "expiresAt": 1797184935782
     }
   ]
 }
