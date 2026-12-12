@@ -9927,6 +9927,36 @@
       "createdAt": "2026-12-12T17:54:31.263Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-12T18:24:31.000Z"
+    },
+    {
+      "id": "mt_1797098604917_f936670bb1e4d771",
+      "registrationId": "62f45179-9fd1-4397-8aa0-7714c19325e0",
+      "reference": "mt_1797098604918_371696765f",
+      "customerName": "Doose Regina Aondona",
+      "firstName": "Doose Regina",
+      "lastName": "Aondona",
+      "email": "aondonadooseregina@gmail.com",
+      "phone": "+23409112919339",
+      "username": "rina",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$fede3efcbe407849efc774f2652f72c8$f6ec4fe37a6a7e9406abfc87efa3130b328431be7e01115f19182c6be7dbd052204ef81ba17bf9df90657693e3105301b4e487b6b3473aec51d98c855a457863",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1692937294",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "69e64edb9345685ec66e58379a4a56b4c2136789ee5d6fa71a65531e67b300e4",
+      "activation": true,
+      "createdAt": "2026-12-12T18:03:26.177Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T18:33:25.000Z"
     }
   ]
 }
