@@ -6237,6 +6237,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T10:02:30.048Z",
       "expiresAt": 1797156150048
+    },
+    {
+      "id": "d826e601-c6e1-4ae3-b122-47c5cb84b27e",
+      "firstName": "Jacob",
+      "lastName": "Yunana",
+      "fullName": "Jacob Yunana",
+      "email": "jacobyunana98@gmail.com",
+      "phone": "+23408116917893",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Jacob",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a5fe9ec99b5fcd14ed4bf3d07d6a4ca0$c11fd1aab85ef996429c984a0ad7a09b16893011c778cb441ec95d77c1ddacbc8cd0d12464a45062f2fa37d4805f282dfd68bbf1648ed0b7dae50746c55b968c",
+      "registrationTokenHash": "b90e68c56752b3e760e2afc65693ba39bec8af5ea736f4d755a157f1f74ac33f",
+      "status": "pending",
+      "createdAt": "2026-12-12T10:03:36.486Z",
+      "expiresAt": 1797156216486
     }
   ]
 }
