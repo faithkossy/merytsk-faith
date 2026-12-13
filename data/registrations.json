@@ -7044,10 +7044,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-13T06:30:55.050Z",
       "expiresAt": 1797229855050,
-      "selectedPackage": "trial",
-      "paymentId": "mt_1797143544864_63fda00b0eadbe5c",
+      "selectedPackage": "master",
+      "paymentId": "mt_1797143549587_5044e72d630acbe5",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-13T06:32:26.437Z"
+      "updatedAt": "2026-12-13T06:32:30.714Z"
     }
   ]
 }
