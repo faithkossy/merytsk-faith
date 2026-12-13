@@ -7048,6 +7048,23 @@
       "paymentId": "mt_1797143549587_5044e72d630acbe5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T06:32:30.714Z"
+    },
+    {
+      "id": "1acc54eb-30b8-4679-916d-3b40d1dee2d9",
+      "firstName": "Preye",
+      "lastName": "Micah",
+      "fullName": "Preye Micah",
+      "email": "micahpreye4@gmail.com",
+      "phone": "+23408110830494",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "preye",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4916101d8d78f4a0c2b0fa137b0af178$78e2d11317db82a1d9d0253a33eef71d5c5acd6613244e0940e5d71d8209dfcd94a50dea7d7809bd16392282713f6ef98b913615618b870a09360c20c816d168",
+      "registrationTokenHash": "8b95fc25fde2aa950fcc62a332828b69f67e0b82ad8a31f8b67460f486788093",
+      "status": "pending",
+      "createdAt": "2026-12-13T07:54:33.969Z",
+      "expiresAt": 1797234873969
     }
   ]
 }
