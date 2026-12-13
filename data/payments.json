@@ -8212,12 +8212,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "expired",
       "statusTokenHash": "41a87afa4e0dd2c3dfe0813d9c6a373327c37e2b3856ab0b7ff50521f3c7dfe0",
       "activation": true,
       "createdAt": "2026-12-12T00:58:09.482Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-12T01:28:09.000Z"
+      "activationExpiresAt": "2026-12-12T01:28:09.000Z",
+      "expiredAt": "2026-12-13T11:07:27.329Z"
     },
     {
       "id": "mt_1797038322064_3ec050cf20e9f1f2",
