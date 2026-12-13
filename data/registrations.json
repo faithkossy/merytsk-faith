@@ -7316,6 +7316,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T22:00:56.283Z",
       "expiresAt": 1797285656283
+    },
+    {
+      "id": "f65af3a5-e86d-489c-af16-619217fff652",
+      "firstName": "Ebube",
+      "lastName": "Sylver",
+      "fullName": "Ebube Sylver",
+      "email": "ebubesylver12@gmail.com",
+      "phone": "+23409033515850",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ebubesylve",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$fc0ddfa55f6b0fb82e67fb46088fea2e$a5c1d102e01011b77e6ced10af62d22f23ac61400dd438f8168f3df8bc02b3db6f33e37f90b440a4013089c15c44112dcfdc74db268d4764a54f86be1851a310",
+      "registrationTokenHash": "11a163b83b847266cec4773e42a901f3bb23d725bd72c6484f6e08142193eca6",
+      "status": "pending",
+      "createdAt": "2026-12-13T22:07:22.198Z",
+      "expiresAt": 1797286042198
     }
   ]
 }
