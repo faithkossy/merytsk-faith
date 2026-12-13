@@ -6934,6 +6934,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T23:11:54.630Z",
       "expiresAt": 1797203514630
+    },
+    {
+      "id": "f6cafa4a-a201-4f41-aa72-246b858c540e",
+      "firstName": "Muheez",
+      "lastName": "Korede",
+      "fullName": "Muheez Korede",
+      "email": "omolademeheez@gmail.com",
+      "phone": "+23409117299718",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "muheezp",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$791756efc2eb0827698d706b3c4e504d$0285e5b11d36b89eb101823cc904cf4d5dcf18a0f336cec62ecd5c0ed7f2c05aca2dc9e1b5750964c42a79dfe3870b84393b26d6aeff174fd8c9c482c853b689",
+      "registrationTokenHash": "a552bfffaa02a6c7af3d8d891abfbbabb4b80d722d03a58561d3b1a56deee07f",
+      "status": "pending",
+      "createdAt": "2026-12-13T00:05:23.049Z",
+      "expiresAt": 1797206723049
     }
   ]
 }
