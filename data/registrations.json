@@ -7282,6 +7282,23 @@
       "paymentId": "mt_1797193149740_3a15195896ee0ac6",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T20:19:11.153Z"
+    },
+    {
+      "id": "5cb12a3c-6346-4bfa-9229-5a84eac2fdd8",
+      "firstName": "GABRIEL",
+      "lastName": "Eze",
+      "fullName": "GABRIEL Eze",
+      "email": "gm8281180@gmail.com",
+      "phone": "+23408058061857",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gabriel11",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$150ebdbaaa246aa3652a5ca00a9dca84$0f562122998ffb4c6d466eb120aa177af78f41b3248eca8fef80a1a7f9a9f967a83ea1c0e37876b3ab306652a48d395c5503f3f541824b0f2ce5ce99a2c21fda",
+      "registrationTokenHash": "4c18a36184ec721b181e6406acb3fbeca3522262a128c822d63ed1e05ce2cd76",
+      "status": "pending",
+      "createdAt": "2026-12-13T20:45:06.379Z",
+      "expiresAt": 1797281106379
     }
   ]
 }
