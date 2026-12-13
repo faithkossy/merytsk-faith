@@ -7172,6 +7172,23 @@
       "paymentId": "mt_1797171276264_fdca5cedb251521e",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T14:14:37.274Z"
+    },
+    {
+      "id": "d067c317-aeb5-4b12-b951-534874c39480",
+      "firstName": "Victoria",
+      "lastName": "Effiong",
+      "fullName": "Victoria Effiong",
+      "email": "vickeylitoaugusine@gmail.com",
+      "phone": "+23409024487890",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "vickeylito",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f988b09ba420f5cd6b1d1218bc7b4809$a857837d0776ca8d01b2b46c44fb7e3da81a6774f0523bdf40547ccc5d30038547512e5a197384bb177babc52648adf2a87c74c44475548798a7a68c50e8f982",
+      "registrationTokenHash": "5791fdc021d2edb46b48c4d68db91ca72f03540775fe65ead0410cd74ee8d878",
+      "status": "pending",
+      "createdAt": "2026-12-13T14:54:35.455Z",
+      "expiresAt": 1797260075455
     }
   ]
 }
