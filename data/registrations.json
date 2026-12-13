@@ -6951,6 +6951,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T00:05:23.049Z",
       "expiresAt": 1797206723049
+    },
+    {
+      "id": "6465651d-091b-4232-a9ee-760a63350c98",
+      "firstName": "Glory",
+      "lastName": "Badru",
+      "fullName": "Glory Badru",
+      "email": "senamibadrew@gmail.com",
+      "phone": "+23408120238381",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "senamibadr",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8f63ce296359bc4d60480ba727e1f235$c35c3a400bf99fbd1a0b977c9c1237ef491ec45eebc549dffc63d9ae7288704d1ebe1192da0670dd08afabaef5932459363c8ef4ac258a52bf5739ed31b0332c",
+      "registrationTokenHash": "55229913df1e90b0773e321577c4abd3343acd3468d1ff43241769736c949213",
+      "status": "pending",
+      "createdAt": "2026-12-13T05:48:01.257Z",
+      "expiresAt": 1797227281257
     }
   ]
 }
