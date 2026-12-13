@@ -7388,6 +7388,23 @@
       "paymentId": "mt_1797201160775_056fe04ad8aef2fc",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T22:32:41.677Z"
+    },
+    {
+      "id": "8c6f8319-d4d7-4ba3-baca-9e33236b3b02",
+      "firstName": "Okoro",
+      "lastName": "Peace",
+      "fullName": "Okoro Peace",
+      "email": "peaceokoro301@gmail.com",
+      "phone": "+23408141675931",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "peace",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8be7fc54d23804eb296c479ae221d995$042b6d63e5b7503363809936000eeeb912e45028cf6d0e6a7f1f5ee8d7378d05c1f5d423164526ee3dd7c3e805f5029b967a2695e538e95a8348adccc6737f22",
+      "registrationTokenHash": "3969a9432af479f507f4b7dd8fb9e0629b00133c46fe661fdce984fe6ee48b79",
+      "status": "pending",
+      "createdAt": "2026-12-13T23:58:05.814Z",
+      "expiresAt": 1797292685814
     }
   ]
 }
