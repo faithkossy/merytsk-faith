@@ -10458,6 +10458,36 @@
       "createdAt": "2026-12-13T05:48:39.842Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-13T06:18:39.000Z"
+    },
+    {
+      "id": "mt_1797142452689_641d7cba49bbe93b",
+      "registrationId": "0ad90161-0d2b-4a50-8122-18d5b75171ee",
+      "reference": "mt_1797142452689_9f49837250",
+      "customerName": "𝗦𝗮𝗺𝘀𝗼𝗺 𝗧𝗮𝘀𝗸𝗲𝗱",
+      "firstName": "𝗦𝗮𝗺𝘀𝗼𝗺",
+      "lastName": "𝗧𝗮𝘀𝗸𝗲𝗱",
+      "email": "samsoom2@gamil.com",
+      "phone": "+23408151933785",
+      "username": "Samsom",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ae5e53596f6a885565b5e39b1bfb17dc$590537a11dd45800635b9f552ae8ba39ca67465f44c4dba72cd4b0d6381d0fe5949037448796405fa4f2787ace03b0b6b697b5671096f88b3d3aedc6ffe8fe02",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3371531964",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "2bc1faa80cc42c7d382f5964f062d9823ea02f9fa3ccdb53f02eaaf92f68d15f",
+      "activation": true,
+      "createdAt": "2026-12-13T06:14:13.962Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-13T06:44:13.000Z"
     }
   ]
 }
