@@ -7193,6 +7193,23 @@
       "paymentId": "mt_1797173717536_d194bbbe70a1353d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T14:55:18.972Z"
+    },
+    {
+      "id": "6922e7ff-cc6b-48ea-a0c0-be8e3626a4c3",
+      "firstName": "Ezugwu",
+      "lastName": "precious",
+      "fullName": "Ezugwu precious",
+      "email": "onyinyechiezugwu27@gmail.com",
+      "phone": "+23407071534427",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Preshprezi",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$57ab8ab492b64abd24457d331a32f340$134efccc0c762e8ce9084deadc59df4905b2444c6619cc19d03a40d6fed414e0c37a3a7d19b899f322075af23deb6727b98d912996162f3459ede141ae32ebdb",
+      "registrationTokenHash": "b2a2b6ffbdae09e90f8db9ca417ef49f2d44ef83cb63ffecace0086e07de760a",
+      "status": "pending",
+      "createdAt": "2026-12-13T15:35:42.917Z",
+      "expiresAt": 1797262542917
     }
   ]
 }
