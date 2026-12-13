@@ -999,6 +999,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-13T12:02:28.071Z",
       "activatedAt": "2026-12-13T12:18:18.641Z"
+    },
+    {
+      "id": "mt_user_1797166319749_002f22163417",
+      "firstName": "Ogechi",
+      "lastName": "Emele",
+      "fullName": "Ogechi Emele",
+      "name": "Ogechi Emele",
+      "email": "ogechiemele84@gmail.com",
+      "phone": "+23407038480945",
+      "username": "ogechi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$805c27150e4cf62120cf510672013662$717cd516b24f07b2eb4a85b7bb17c62df811fa7fe08163ae78bee44cc48e7833e05598f8a5d8aaaa52bf4da0ca66346546964acf7a95fbadda282adafaabcb86",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797166117394_718c778b6d39f369",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-13T12:48:27.240Z",
+      "activatedAt": "2026-12-13T12:51:59.749Z"
     }
   ]
 }
