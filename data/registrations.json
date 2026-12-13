@@ -7227,6 +7227,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T17:12:50.961Z",
       "expiresAt": 1797268370961
+    },
+    {
+      "id": "72691dd1-930a-49dc-bac4-b54947572fae",
+      "firstName": "Promise",
+      "lastName": "Chinedu",
+      "fullName": "Promise Chinedu",
+      "email": "nwekepromise39@gmail.com",
+      "phone": "+23407081233895",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chinedu",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c56a62e44ceb3e001ebc5251fc8376f0$3515c4398ec8d570dc1d49317023d0fba0b043c5f1bda33497e2ea096679fa231b2520440d2a78dec8fdfa6f5ab1059cd9e604a51cb4af7724a501ac9cef762b",
+      "registrationTokenHash": "a48603195e978aa2398c471d92d05cc254c4ff87a72c6707a698fec4b3dc5288",
+      "status": "pending",
+      "createdAt": "2026-12-13T18:40:57.439Z",
+      "expiresAt": 1797273657439
     }
   ]
 }
