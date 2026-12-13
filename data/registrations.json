@@ -7010,6 +7010,23 @@
       "paymentId": "mt_1797142452689_641d7cba49bbe93b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T06:14:13.962Z"
+    },
+    {
+      "id": "2c43689b-e3e5-4625-962c-2412bedcce83",
+      "firstName": "Victory",
+      "lastName": "Ndimkaoha",
+      "fullName": "Victory Ndimkaoha",
+      "email": "victorystarboy9@gmail.com",
+      "phone": "+23409011528308",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "victorysta",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$90c1f686828a84a574244e3c362dd965$1242e25566fbe5da9a375b6c7895813d4d792bd519e06b8f8464a790089f7c9b7b91546f84582357a0c3bb701cc4c8cb64fd6b2fcc1fa69c581c194659296d5c",
+      "registrationTokenHash": "c91c801a0c3b5a26db6e53f32afbd837bbb3579c1c3d49d928dd77253fc0559a",
+      "status": "pending",
+      "createdAt": "2026-12-13T06:25:33.698Z",
+      "expiresAt": 1797229533698
     }
   ]
 }
