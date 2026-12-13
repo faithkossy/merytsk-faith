@@ -7210,6 +7210,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T15:35:42.917Z",
       "expiresAt": 1797262542917
+    },
+    {
+      "id": "71c093d6-995f-4ee2-9657-ea5f46122406",
+      "firstName": "MOHAMMED",
+      "lastName": "SABA AUDU",
+      "fullName": "MOHAMMED SABA AUDU",
+      "email": "audumohamedsaba@gmail.com",
+      "phone": "+23407033777999",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "SABA12",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3c1028ea6c54f5316cceeefdbbe3c8cc$44abd4a4ceefac9fdbc3c2b204348874fb91dcf51b4ce3d7f24dfbec0e9ec72688c1bbd436ae4dec24bc0b70b408b6c3278bb91394a04e54edc3e74b55e88980",
+      "registrationTokenHash": "dea3fea1bece7cd534bdb71b85d34acc0e97b7830ba29fac12616422b75cd136",
+      "status": "pending",
+      "createdAt": "2026-12-13T17:12:50.961Z",
+      "expiresAt": 1797268370961
     }
   ]
 }
