@@ -7090,6 +7090,23 @@
       "paymentId": "mt_1797150542409_49e7f12b498fe0a4",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T08:29:03.562Z"
+    },
+    {
+      "id": "00f8808f-aebe-40ba-bfc1-646c6f310635",
+      "firstName": "Chiletam",
+      "lastName": "Mark",
+      "fullName": "Chiletam Mark",
+      "email": "chiletammark@gmail.com",
+      "phone": "+23409136758173",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chiletam",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$70288d3103d4c6cbacac0bdfc3bec3ba$07b0880479e25094b42bfaefb3e8e0323732c67cfd39e354662e6cff81ca3ac0b43c718204bb66b240b0cd21b597bfa4fd5276c45c815373db59daa3eceb5d4d",
+      "registrationTokenHash": "1da618ed90157ff69e6a67c1374a690290149c22002528d62295e8bbaa5c408a",
+      "status": "pending",
+      "createdAt": "2026-12-13T11:38:07.942Z",
+      "expiresAt": 1797248287942
     }
   ]
 }
