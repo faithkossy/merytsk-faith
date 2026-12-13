@@ -7027,6 +7027,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T06:25:33.698Z",
       "expiresAt": 1797229533698
+    },
+    {
+      "id": "3a7d08ed-7f70-4fdc-be9b-52b3dcf8f0ba",
+      "firstName": "Isabella",
+      "lastName": "Mueller",
+      "fullName": "Isabella Mueller",
+      "email": "isabella.mueller34@gmail.com",
+      "phone": "+23409037637792",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Isabel",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$eb0f227684d72b9d5c181700b66569f5$2e9f68d4204e04f547260e085669a613c624d176ac44f96fee1aa022dfc2dfa6fb1c47812276f9bdb6c03e7fa22cd8cd01f8d0edc73b815658d66b1dbdb6e3d0",
+      "registrationTokenHash": "43a38e72bfa7ea097ed8175caf9d75dca96331de3e343025283d7f2ba37fa89e",
+      "status": "pending",
+      "createdAt": "2026-12-13T06:30:55.050Z",
+      "expiresAt": 1797229855050
     }
   ]
 }
