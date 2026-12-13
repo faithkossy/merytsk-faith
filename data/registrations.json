@@ -7350,6 +7350,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T22:13:18.571Z",
       "expiresAt": 1797286398571
+    },
+    {
+      "id": "40c630fe-0c41-4340-903f-91bb7929b7d8",
+      "firstName": "Clement",
+      "lastName": "George",
+      "fullName": "Clement George",
+      "email": "clementgeorge408@gmail.com",
+      "phone": "+23409131273594",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "clement",
+      "referredBy": "certified",
+      "passwordHash": "scrypt$6d8fef09d13a6f3948309b4de17ebb35$fa1a891953709d5519a2d51861523d25be2eea4c83c63b03af70702863e173c3793ab3bd7ccac2531f2b5c53ea40298cd3018e032fde4a18f9d9bb2583e816ad",
+      "registrationTokenHash": "94a4444b161307ab36a4b0c5fda2f153842cfaf07c7c5ea9757c2e457654e111",
+      "status": "pending",
+      "createdAt": "2026-12-13T22:23:13.825Z",
+      "expiresAt": 1797286993825
     }
   ]
 }
