@@ -6989,6 +6989,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T06:00:12.451Z",
       "expiresAt": 1797228012451
+    },
+    {
+      "id": "0ad90161-0d2b-4a50-8122-18d5b75171ee",
+      "firstName": "𝗦𝗮𝗺𝘀𝗼𝗺",
+      "lastName": "𝗧𝗮𝘀𝗸𝗲𝗱",
+      "fullName": "𝗦𝗮𝗺𝘀𝗼𝗺 𝗧𝗮𝘀𝗸𝗲𝗱",
+      "email": "samsoom2@gamil.com",
+      "phone": "+23408151933785",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Samsom",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ae5e53596f6a885565b5e39b1bfb17dc$590537a11dd45800635b9f552ae8ba39ca67465f44c4dba72cd4b0d6381d0fe5949037448796405fa4f2787ace03b0b6b697b5671096f88b3d3aedc6ffe8fe02",
+      "registrationTokenHash": "1dbf3a6a2859e08ac30e399bd53c2ffbabefdb4504ad1d540fcf7137725dd395",
+      "status": "pending",
+      "createdAt": "2026-12-13T06:14:04.036Z",
+      "expiresAt": 1797228844036
     }
   ]
 }
