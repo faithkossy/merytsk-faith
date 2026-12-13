@@ -7261,6 +7261,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T19:56:34.853Z",
       "expiresAt": 1797278194853
+    },
+    {
+      "id": "a55642d2-6f09-46cf-ac74-9de004961634",
+      "firstName": "Aisha",
+      "lastName": "Musa",
+      "fullName": "Aisha Musa",
+      "email": "princessaishamusa@gmail.com",
+      "phone": "+23408103428275",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Eesha",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b2f416e8f4efa9e3acf5966580dad73c$957a738b12aebf25800afab96bcd07a53f6b0ebff8d0798cf9aadc1fc70ee4043b77b0964d4a2982a9782073cf437295f89b49422a31419533c52a385380acbc",
+      "registrationTokenHash": "e4447129dda3ab4b8664faaad21c15c9cf0b118b9c7cc33ff304581cadb88dc6",
+      "status": "pending",
+      "createdAt": "2026-12-13T20:18:39.715Z",
+      "expiresAt": 1797279519715
     }
   ]
 }
