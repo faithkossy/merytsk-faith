@@ -7759,10 +7759,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-14T21:44:47.474Z",
       "expiresAt": 1797371087474,
-      "selectedPackage": "novice",
-      "paymentId": "mt_1797284696547_ae7c0906701c7b00",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797284882583_c429a74a70fe8c84",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-14T21:44:57.884Z"
+      "updatedAt": "2026-12-14T21:48:03.868Z"
     }
   ]
 }
