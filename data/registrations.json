@@ -7618,6 +7618,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T16:11:17.887Z",
       "expiresAt": 1797351077887
+    },
+    {
+      "id": "89fdec99-0bb9-4aaf-a750-2a9d3d6e60f4",
+      "firstName": "Eyekpimi",
+      "lastName": "Franklyn",
+      "fullName": "Eyekpimi Franklyn",
+      "email": "franklyneyekpimi@gmail.com",
+      "phone": "+23409039764955",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Franklyn1",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$32ca94e287eda739f88d90050b83ea61$cd742b960fcc1e0fa8e1cb192028abeb1cc09fe198ce58aff0711cb46755e5ab9c81a2f8d64c8bc7fcd3c3b88a5e653a0ace2a4ec77a728d40b4c437cec5cc02",
+      "registrationTokenHash": "9bed8e9cbbf3021c83b283558d6625ce1b87fec009cd3947281a5c730184a605",
+      "status": "pending",
+      "createdAt": "2026-12-14T16:39:12.226Z",
+      "expiresAt": 1797352752226
     }
   ]
 }
