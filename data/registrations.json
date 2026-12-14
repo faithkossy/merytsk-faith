@@ -7541,6 +7541,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T10:36:28.138Z",
       "expiresAt": 1797330988138
+    },
+    {
+      "id": "43115534-a3d6-4855-ae93-ec06b6329903",
+      "firstName": "Ibrahim",
+      "lastName": "Quduz",
+      "fullName": "Ibrahim Quduz",
+      "email": "ibrahimdamilola085@gmail.com",
+      "phone": "+23408128519232",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "damilola",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$04bb26acdc9532ba21614d0df96d059f$53f5a39eb88f3ffcae36c7d78a3e5d964838692453a2446a2474c36d739424b63553d095e933e9aa803b14cf3cfad82bd58537976f94f5e063aa4f6bf7b0d4ca",
+      "registrationTokenHash": "4002f8bbcf2186b53cd7263b84e009d730bac19184d7880540eb25081b4a3620",
+      "status": "pending",
+      "createdAt": "2026-12-14T14:17:54.122Z",
+      "expiresAt": 1797344274122
     }
   ]
 }
