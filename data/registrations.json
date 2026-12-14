@@ -7601,6 +7601,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T16:03:15.918Z",
       "expiresAt": 1797350595918
+    },
+    {
+      "id": "7ca43248-e5f5-48dd-99cc-58356928974c",
+      "firstName": "Happy",
+      "lastName": "Ade",
+      "fullName": "Happy Ade",
+      "email": "happinessalo76@gmail.com",
+      "phone": "+23409128793905",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "happy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$199625e3823b4be923cf9f67cfe1461f$650a76640034b0534c110cedf6d976fdd206e50dcb56986b477940e74d3cb1e9f4c0842be3d814526ae39649debb6e9caec868dc305e3f9599548eb0613dddd8",
+      "registrationTokenHash": "19bfa2917806b0d2080887c3756102e8ae4c9b10051236c3dd98f089811ba9ce",
+      "status": "pending",
+      "createdAt": "2026-12-14T16:11:17.887Z",
+      "expiresAt": 1797351077887
     }
   ]
 }
