@@ -1,64 +1,64 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-13T23:29:13.922Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T23:29:13.716Z",
   "source": "dummyjson",
   "tasks": [
     {
-      "id": "2026-12-14-product-145-16",
+      "id": "2026-12-15-product-166-52",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Cricket Wicket",
-        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/thumbnail.webp",
+        "name": "Tartan Dress",
+        "image": "https://cdn.dummyjson.com/product-images/tops/tartan-dress/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Apple",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp",
+        "name": "Carbon Steel Wok",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-14-product-11-171",
+      "id": "2026-12-15-product-13-182",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Annibale Colombo Bed",
-        "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp",
+        "name": "Bedside Table African Cherry",
+        "image": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Pacifica Touring",
-        "image": "https://cdn.dummyjson.com/product-images/vehicle/pacifica-touring/thumbnail.webp",
+        "name": "Green Crystal Earring",
+        "image": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-14-product-137-143",
+      "id": "2026-12-15-product-134-172",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "American Football",
-        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp",
+        "name": "Vivo S1",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Cricket Bat",
-        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp",
+        "name": "Blue Women's Handbag",
+        "image": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-14-product-150-109",
+      "id": "2026-12-15-product-120-109",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Metal Baseball Bat",
-        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/thumbnail.webp",
+        "name": "Vaseline Men Body and Face Lotion",
+        "image": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
@@ -68,39 +68,55 @@
       }
     },
     {
-      "id": "2026-12-14-product-159-10",
+      "id": "2026-12-15-product-116-179",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "iPad Mini 2021 Starlight",
-        "image": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
+        "name": "Scooter Motorcycle",
+        "image": "https://cdn.dummyjson.com/product-images/motorcycle/scooter-motorcycle/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Gucci Bloom Eau de",
-        "image": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp",
+        "name": "Corset With Black Skirt",
+        "image": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-14-product-26-20",
+      "id": "2026-12-15-product-135-7",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Green Chili Pepper",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/thumbnail.webp",
+        "name": "Vivo V9",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Cooking Oil",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp",
+        "name": "Chanel Coco Noir Eau De",
+        "image": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-14-product-71-185",
+      "id": "2026-12-15-product-137-72",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "American Football",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Slotted Turner",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-15-product-71-188",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
@@ -110,24 +126,8 @@
         "emoji": "📦"
       },
       "productB": {
-        "name": "Black & Brown Slipper",
-        "image": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-14-product-153-144",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Volleyball",
-        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Cricket Helmet",
-        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/thumbnail.webp",
+        "name": "Pampi Shoes",
+        "image": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/thumbnail.webp",
         "emoji": "📦"
       }
     }
