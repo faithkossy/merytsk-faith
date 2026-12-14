@@ -7721,10 +7721,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-14T18:35:15.856Z",
       "expiresAt": 1797359715856,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1797273353044_31440254a0c2e8bb",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797273389148_3249e03bf73a1cfc",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-14T18:35:54.448Z"
+      "updatedAt": "2026-12-14T18:36:33.702Z"
     }
   ]
 }
