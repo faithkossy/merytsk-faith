@@ -3675,10 +3675,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-14T20:00:31.293Z"
+        },
+        {
+          "id": "earn_upload_1797290990419_adylfokzow",
+          "reference": "upload_2026-12-15_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-14T23:29:50.754Z"
         }
       ],
-      "total": 1090,
-      "updatedAt": "2026-12-14T20:00:31.293Z"
+      "total": 2180,
+      "updatedAt": "2026-12-14T23:29:50.754Z"
     }
   }
 }
