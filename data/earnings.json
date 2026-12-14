@@ -2145,10 +2145,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-13T22:48:03.470Z"
+        },
+        {
+          "id": "earn_upload_1797241884109_du4mo2snap",
+          "reference": "upload_2026-12-14_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-14T09:51:24.811Z"
         }
       ],
-      "total": 2180,
-      "updatedAt": "2026-12-13T22:48:03.470Z"
+      "total": 3270,
+      "updatedAt": "2026-12-14T09:51:24.811Z"
     },
     "mt_user_1797031555700_6e04ebfc54f0": {
       "transactions": [
