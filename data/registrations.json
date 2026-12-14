@@ -7742,6 +7742,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T21:07:44.044Z",
       "expiresAt": 1797368864044
+    },
+    {
+      "id": "4afc302a-4c21-457f-bcaf-cc07ab07fe8d",
+      "firstName": "Sarah",
+      "lastName": "Philip",
+      "fullName": "Sarah Philip",
+      "email": "philipsarah209@gmail.com",
+      "phone": "+23408108031865",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "philipsara",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f36d904532123b24ba2b9862420c134a$264f3d8b2ad306bbdf00c6117e4e1fdd24c3ef63bb197a973364863c20edf431e314280963935c24603098f8426366eb059444b58a53d79aab89cf79f6645d31",
+      "registrationTokenHash": "a08a87968a1f077a73bcc8920bf862bc5dd37f1e1ed5ee4a8276f786647b2fce",
+      "status": "pending",
+      "createdAt": "2026-12-14T21:44:47.474Z",
+      "expiresAt": 1797371087474
     }
   ]
 }
