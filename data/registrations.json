@@ -7660,6 +7660,23 @@
       "paymentId": "mt_1797267121687_0a0d1ce5f48b2438",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T16:52:06.888Z"
+    },
+    {
+      "id": "7df1f8df-e42e-4c45-991b-9fecdccf6966",
+      "firstName": "Ekusua",
+      "lastName": "Michael",
+      "fullName": "Ekusua Michael",
+      "email": "michael@gmail.com",
+      "phone": "+23408026707202",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ekusua12",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4facdeac904d0fbe10b28bdd371cd377$d32b311a1ba2ae2f7282d78926ec471e60d0810d0bf39fa8f8dc8efac0405a612c90b083c8e7889d347a19e2413af3da1acd58ae1f81fb63905970520e40dc66",
+      "registrationTokenHash": "a3387307662910d7f39a73568a09440c91c12ab7343f37d61eed34c3b54785e6",
+      "status": "pending",
+      "createdAt": "2026-12-14T17:13:00.528Z",
+      "expiresAt": 1797354780528
     }
   ]
 }
