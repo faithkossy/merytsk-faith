@@ -1019,6 +1019,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-13T12:48:27.240Z",
       "activatedAt": "2026-12-13T12:51:59.749Z"
+    },
+    {
+      "id": "mt_user_1797235857521_7c66a9c99c77",
+      "firstName": "Victory",
+      "lastName": "Dumbili",
+      "fullName": "Victory Dumbili",
+      "name": "Victory Dumbili",
+      "email": "vickiedumbili4325@gmail.com",
+      "phone": "+23408104344320",
+      "username": "victory",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$57e9510f123e5d05d9a3460fd2cb6ec8$71aecd573020c30a2d3d872265bece370871a8a6522f93a5603fb8ababf2f1cc3765627decf462c340e40b4ce7d9865cb3339c6665ab7490166a34ae3f7e5d63",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797235586295_75fbdb64f77cd2b5",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-13T19:56:34.853Z",
+      "activatedAt": "2026-12-14T08:10:57.521Z"
     }
   ]
 }
