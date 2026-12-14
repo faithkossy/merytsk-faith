@@ -7422,6 +7422,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T00:22:34.514Z",
       "expiresAt": 1797294154514
+    },
+    {
+      "id": "6bcf2a91-8ea5-4652-8b29-e76459624f00",
+      "firstName": "Umar",
+      "lastName": "Faruq",
+      "fullName": "Umar Faruq",
+      "email": "2024faruqumar@gmail.com",
+      "phone": "+23408100218942",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Umar001",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$9d251535d41d97ff716b7e7cea0a1b1f$0bcaafda2114687fd85553b385b8b08e760f6992b9ca8c70e9db18abd391876e1d168cb49ed5f7095c04dfe601abdbbd5fc84c77806a5048305979f4b9b3eed4",
+      "registrationTokenHash": "260e0fdceae74cd2469900fdf0018424bf1790e9193551c46cc894d5a2a08ccf",
+      "status": "pending",
+      "createdAt": "2026-12-14T05:22:11.612Z",
+      "expiresAt": 1797312131612
     }
   ]
 }
