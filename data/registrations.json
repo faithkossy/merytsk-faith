@@ -7460,6 +7460,23 @@
       "paymentId": "mt_1797227225766_4d7c5f1cd436e99d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T05:47:07.266Z"
+    },
+    {
+      "id": "13be851b-5507-4bc8-8a89-0d2cecf15355",
+      "firstName": "Tracy",
+      "lastName": "uwa",
+      "fullName": "Tracy uwa",
+      "email": "imafidontracyuwa@gmail.com",
+      "phone": "+23408052411969",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "tracy5",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8ce676e139bf524f777b9fbb4b321ff1$2d4e75dcbc2ab20f43a1e9e2b7c6d41f03d30222157ae64ef971f99553eda22c127516aa4d6ca65176a8253619ee171ad2414b7141099af8a1fe1a10937aad00",
+      "registrationTokenHash": "2656eb276e671f5707a5340e982c047b437157c4bb9125f343dcf88238ed18d6",
+      "status": "pending",
+      "createdAt": "2026-12-14T07:51:32.081Z",
+      "expiresAt": 1797321092081
     }
   ]
 }
