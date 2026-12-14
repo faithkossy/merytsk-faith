@@ -7524,6 +7524,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T10:33:07.808Z",
       "expiresAt": 1797330787808
+    },
+    {
+      "id": "a4a9e2e1-b238-4d3a-878f-c731555bf1f0",
+      "firstName": "Success",
+      "lastName": "ugochinyere",
+      "fullName": "Success ugochinyere",
+      "email": "success@gmail.com",
+      "phone": "+23409138160391",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "itzsuccess",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$31f59f38966f898da1f62ded4e8ea4e1$b5eaf979e415b2206fa974970c55ce1b793d5635fe036080350e1eac369373c23b8a51e98f80a6577aaa574ae16ceb901838a43b0d658c2189f442ca64757a81",
+      "registrationTokenHash": "83c2fc51862581529a9bbdc7417b6449ef6a0e5940c25087d16e24559e0d954e",
+      "status": "pending",
+      "createdAt": "2026-12-14T10:36:28.138Z",
+      "expiresAt": 1797330988138
     }
   ]
 }
