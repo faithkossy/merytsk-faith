@@ -7784,6 +7784,23 @@
       "paymentId": "mt_1797286065362_93e170f0326f3188",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T22:07:46.817Z"
+    },
+    {
+      "id": "558fd162-55e9-420a-926b-fb5e3fd840d3",
+      "firstName": "Chibueze Paul",
+      "lastName": "Jide",
+      "fullName": "Chibueze Paul Jide",
+      "email": "chibuezepauljide@gmail.com",
+      "phone": "+23408125106753",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bueze33",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$cc1efcb7485aafb57d56d27163bb3475$2cda8ad0342d77f8451361564a1b14dbfa730b3b4b4fb3610b7a1f3f54f8743acc823dd5ecc5342f3cd985f31aeb9eccf7fde04232af2d87cf9aefc5f5790829",
+      "registrationTokenHash": "ff0ff1d349ff05f7d4870f81f902c1cbf82e92f6cc240f77baad76e75c6f8272",
+      "status": "pending",
+      "createdAt": "2026-12-14T22:32:56.570Z",
+      "expiresAt": 1797373976570
     }
   ]
 }
