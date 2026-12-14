@@ -7405,6 +7405,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T23:58:05.814Z",
       "expiresAt": 1797292685814
+    },
+    {
+      "id": "fa82f459-a88e-4729-a240-2dadbce509d8",
+      "firstName": "Chibueze",
+      "lastName": "Chuks",
+      "fullName": "Chibueze Chuks",
+      "email": "chukstreasure218@gmail.com",
+      "phone": "+23409066817657",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chuks",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3612d910399001ccf909982942008551$e7bdc75d618e56b423a608481a6375578460625b46010e89a2915b1143a885a4cfc2cc667382284550f1b3989db59e0f950df37c2b4ea9f9b92e42628257c751",
+      "registrationTokenHash": "d327e01860118966020003389ecbfe68f9bbc80181441bc0a8bcae60c868247a",
+      "status": "pending",
+      "createdAt": "2026-12-14T00:22:34.514Z",
+      "expiresAt": 1797294154514
     }
   ]
 }
