@@ -7486,6 +7486,23 @@
       "paymentId": "mt_1797234710211_d1f080b2838f90af",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T07:51:51.572Z"
+    },
+    {
+      "id": "4d12b1fe-9f81-4d02-a35d-7259f42fd1e2",
+      "firstName": "Vivian",
+      "lastName": "snow",
+      "fullName": "Vivian snow",
+      "email": "viviandaisy61@gmail.com",
+      "phone": "+23408140934237",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "lilysnow",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$207fb66c8f7aed19296a447176e0d60e$e97891ce81cea1f489acc132e5f7190b7102e1b880ed295d3e3a3ce8e001ee1ca0878f42561c5bc43af0130573e54865eaa79277767d839a22bd7466d0885121",
+      "registrationTokenHash": "69d011bfc9dc59b819121d187607dd67ec95f547cfb7b2ff330fe50315e85c5d",
+      "status": "pending",
+      "createdAt": "2026-12-14T08:23:54.502Z",
+      "expiresAt": 1797323034502
     }
   ]
 }
