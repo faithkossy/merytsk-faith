@@ -7682,6 +7682,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T17:13:56.593Z",
       "activatedAt": "2026-12-14T17:28:00.643Z"
+    },
+    {
+      "id": "cda8a28a-cd5f-488e-bea8-1bfe4c8f1830",
+      "firstName": "Sunusi",
+      "lastName": "Shariff",
+      "fullName": "Sunusi Shariff",
+      "email": "shariffsunusi9395@gmail.com",
+      "phone": "+23409033939510",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "shareeph93",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a6f1365ee64126fe76d929de3fb70d41$922bb1001fb05c64c636607b3f8d7a6f3d1f75a039ffa0ab5cc0907c2dda7fb504b5a7d7f36c2b4bd405183583b2f95b58e4402a6703ba35cfa510ee6a59c6c9",
+      "registrationTokenHash": "702a031dfd2778347a698398bb6038dcc32809d98e860f018391b25ee60a3f77",
+      "status": "pending",
+      "createdAt": "2026-12-14T17:59:16.403Z",
+      "expiresAt": 1797357556403
     }
   ]
 }
