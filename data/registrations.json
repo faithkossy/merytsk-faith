@@ -7725,6 +7725,23 @@
       "paymentId": "mt_1797273389148_3249e03bf73a1cfc",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T18:36:33.702Z"
+    },
+    {
+      "id": "acd6c93e-3137-49cc-b9d9-8da5f1252155",
+      "firstName": "Kevin",
+      "lastName": "Favour",
+      "fullName": "Kevin Favour",
+      "email": "nwachukugolden6@gmail.com",
+      "phone": "+23409011016585",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Hgxgv",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f3f53e8ea45ebbadd5227fa2f07c50a5$2a239631cae3a59638df66b049743dc5f67756683d18f67a0af3cba946ea75cf346e14c0aa89b646255258da1cbd2a8f1d34754ea0441a79fed22f3c251a2fa2",
+      "registrationTokenHash": "05d5f6438d7ab01f8790b37ac28bade03fd76e31f19f76c0be8bd82f75a7a64b",
+      "status": "pending",
+      "createdAt": "2026-12-14T21:07:44.044Z",
+      "expiresAt": 1797368864044
     }
   ]
 }
