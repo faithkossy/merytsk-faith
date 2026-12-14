@@ -7584,6 +7584,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T15:38:57.089Z",
       "activatedAt": "2026-12-14T15:40:25.091Z"
+    },
+    {
+      "id": "1cacec4a-0b70-49af-b27e-c6c0b5d61729",
+      "firstName": "Maryam",
+      "lastName": "Morayo",
+      "fullName": "Maryam Morayo",
+      "email": "maryammorayo247@gmail.com",
+      "phone": "+23409018064599",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mario",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$19d2d4b81df035aa5f67981585cea060$e5872532cbc991852eac259d763838cbbec1d980205f02855b72cca9cbe47e9e5e032ccfbefe0290a947b188ce44205270d82c808d59d8d59f6d8bbc052cfc7f",
+      "registrationTokenHash": "85453dee632344152b6d5600511c6316e97546fe3a756026d316fe640d0f1427",
+      "status": "pending",
+      "createdAt": "2026-12-14T16:03:15.918Z",
+      "expiresAt": 1797350595918
     }
   ]
 }
