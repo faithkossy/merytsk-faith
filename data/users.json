@@ -1059,6 +1059,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-14T15:38:50.505Z",
       "activatedAt": "2026-12-14T15:40:25.091Z"
+    },
+    {
+      "id": "mt_user_1797269280643_434e8afd9b75",
+      "firstName": "Ekusua",
+      "lastName": "Michael",
+      "fullName": "Ekusua Michael",
+      "name": "Ekusua Michael",
+      "email": "michael@gmail.com",
+      "phone": "+23408026707202",
+      "username": "Ekusua12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4facdeac904d0fbe10b28bdd371cd377$d32b311a1ba2ae2f7282d78926ec471e60d0810d0bf39fa8f8dc8efac0405a612c90b083c8e7889d347a19e2413af3da1acd58ae1f81fb63905970520e40dc66",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797268435184_4251afa9e7a4c07c",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-14T17:13:00.528Z",
+      "activatedAt": "2026-12-14T17:28:00.643Z"
     }
   ]
 }
