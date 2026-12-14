@@ -1039,6 +1039,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-13T19:56:34.853Z",
       "activatedAt": "2026-12-14T08:10:57.521Z"
+    },
+    {
+      "id": "mt_user_1797262825091_3ca6b33b5870",
+      "firstName": "Samuel",
+      "lastName": "Christopher",
+      "fullName": "Samuel Christopher",
+      "name": "Samuel Christopher",
+      "email": "samuelchris0586@gmail.com",
+      "phone": "+23407053260586",
+      "username": "ammy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2336fabbdc1231ecc6bedcfdf734c0e2$e846c28d2f64fc1b2f7309e4a505b4f988a28e11f221a1b47b5168ea31c53d72961f36ec5c2cde68aae5c619dd3021975b1c0e19511e4d8ca8274bab4bb820dd",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797262735767_a3c117e4b2fc01d3",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-14T15:38:50.505Z",
+      "activatedAt": "2026-12-14T15:40:25.091Z"
     }
   ]
 }
