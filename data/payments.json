@@ -10927,6 +10927,36 @@
       "createdAt": "2026-12-13T22:32:41.677Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-13T23:02:41.000Z"
+    },
+    {
+      "id": "mt_1797227225766_4d7c5f1cd436e99d",
+      "registrationId": "90959ffa-09c7-4be1-bb3f-9ce3b62d7ac0",
+      "reference": "mt_1797227225767_43a82ce2e4",
+      "customerName": "Chinenye Onyinyechi Gift",
+      "firstName": "Chinenye Onyinyechi",
+      "lastName": "Gift",
+      "email": "chinenyeonyinyechigift@gamil.com",
+      "phone": "+23408083750551",
+      "username": "gift53041",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5d472bf6f05e20145e74546762ed6f87$ca21bc7d20e01b548efa66516b5a85977f80b2e6c4e05810236de13dcfda9695e82d410911e6a9efebabd9e3dad8cec5f2751f94d2e0c32140fa990bc82d92d2",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1347841730",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "2cd7d0c2dd36eff525b0c08517ad70a25065ed7b284735bd69dde8d882a9498f",
+      "activation": true,
+      "createdAt": "2026-12-14T05:47:07.266Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T06:17:07.000Z"
     }
   ]
 }
