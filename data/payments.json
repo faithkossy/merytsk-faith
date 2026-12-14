@@ -10957,6 +10957,36 @@
       "createdAt": "2026-12-14T05:47:07.266Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-14T06:17:07.000Z"
+    },
+    {
+      "id": "mt_1797234710211_d1f080b2838f90af",
+      "registrationId": "13be851b-5507-4bc8-8a89-0d2cecf15355",
+      "reference": "mt_1797234710211_1e9423b842",
+      "customerName": "Tracy uwa",
+      "firstName": "Tracy",
+      "lastName": "uwa",
+      "email": "imafidontracyuwa@gmail.com",
+      "phone": "+23408052411969",
+      "username": "tracy5",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8ce676e139bf524f777b9fbb4b321ff1$2d4e75dcbc2ab20f43a1e9e2b7c6d41f03d30222157ae64ef971f99553eda22c127516aa4d6ca65176a8253619ee171ad2414b7141099af8a1fe1a10937aad00",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1729066720",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "264e44dd810450b4e03f744433e0e40fc068a6203db75ff7061993d0eea41b35",
+      "activation": true,
+      "createdAt": "2026-12-14T07:51:51.572Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T08:21:51.000Z"
     }
   ]
 }
