@@ -7704,6 +7704,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T18:03:00.589Z",
       "activatedAt": "2026-12-14T18:07:49.421Z"
+    },
+    {
+      "id": "db11823e-bd59-4d67-b049-a818735e7c9d",
+      "firstName": "Kponi",
+      "lastName": "Favour",
+      "fullName": "Kponi Favour",
+      "email": "favy9277@gmail.com",
+      "phone": "+23409021185021",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "favy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ddf95409a2d9f3cec837eadd12cbf2df$760e08f4d19f26cfdca752dbfdcbea1549e6f109a1c42b57dbb8995a5b88cd81c29c158568e1c4e0fea983b36c408b00d535355eae31161a54d8f3482fbf2e43",
+      "registrationTokenHash": "a2929760bdfcd17a6bef1800128f223a1d5a61d9a66352b2f625eb4de4dd5860",
+      "status": "pending",
+      "createdAt": "2026-12-14T18:35:15.856Z",
+      "expiresAt": 1797359715856
     }
   ]
 }
