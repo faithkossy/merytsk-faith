@@ -7507,6 +7507,23 @@
       "paymentId": "mt_1797236678157_8e2d22c25944912e",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T08:24:39.666Z"
+    },
+    {
+      "id": "1c89f447-8996-4df6-a6e5-bf506a55dc1a",
+      "firstName": "Nuella",
+      "lastName": "Aba",
+      "fullName": "Nuella Aba",
+      "email": "abakonsnuellaayibaemomemi@gmail.com",
+      "phone": "+23408139409436",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nuella00",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$21dad93a9056e0980b0c997e3eeebeb1$d5076585cf10eef9b7967d68601ab0a9d571c0b368c2f8290b997b6ebc47cb84ddd5da1196b6245da094a341a548880851ed0a26214171676001925fc3ae2949",
+      "registrationTokenHash": "980cbdb912e0b3a0187e4e89b4b730f5a4ebf91ecffc3c281159b8b4fc5a00b0",
+      "status": "pending",
+      "createdAt": "2026-12-14T10:33:07.808Z",
+      "expiresAt": 1797330787808
     }
   ]
 }
