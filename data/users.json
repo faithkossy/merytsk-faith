@@ -1139,6 +1139,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-15T18:12:13.605Z",
       "activatedAt": "2026-12-15T18:13:28.599Z"
+    },
+    {
+      "id": "mt_user_1797364904598_d0b2472eac86",
+      "firstName": "goodness",
+      "lastName": "Fabian",
+      "fullName": "goodness Fabian",
+      "name": "goodness Fabian",
+      "email": "goodnessfabian7@gmail.com",
+      "phone": "+23408163881618",
+      "username": "goodness14",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8b8a164edf57836e5afb4c19b5033a5a$1c3c65a4ae72e71622026ead01ea24d36be9705c17a8d2b373c750800d786fe101b321b508bb32643e89ec69e953b108d7bf9fb67c16b9c791e5abbdc80d71bb",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797364783447_bd833cadec0278eb",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-15T19:59:35.958Z",
+      "activatedAt": "2026-12-15T20:01:44.598Z"
     }
   ]
 }
