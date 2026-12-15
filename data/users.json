@@ -1119,6 +1119,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-15T04:34:17.142Z",
       "activatedAt": "2026-12-15T04:36:16.550Z"
+    },
+    {
+      "id": "mt_user_1797358408599_1caa848e5a0d",
+      "firstName": "Gggf",
+      "lastName": "Uuhhh",
+      "fullName": "Gggf Uuhhh",
+      "name": "Gggf Uuhhh",
+      "email": "ghhhh@gmail.com",
+      "phone": "+23481041411442",
+      "username": "Facctttt23",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$99d160a283eef818222b809badc7ae7f$adc72768ee247255703999350fab4447a81e4bd75ab99b3325de739d4e1c0a8c29c9018bbd9f371049dd18f878244fab49bea1ed6f9d08ec8187ee68066ca2f3",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797358339863_3cb0c430577262e5",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-15T18:12:13.605Z",
+      "activatedAt": "2026-12-15T18:13:28.599Z"
     }
   ]
 }
