@@ -7948,6 +7948,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-15T21:09:30.843Z",
       "activatedAt": "2026-12-15T21:11:51.954Z"
+    },
+    {
+      "id": "aa7fac4c-e1b7-4d69-a9a3-f7641d6ec39f",
+      "firstName": "Monday",
+      "lastName": "Enebeli",
+      "fullName": "Monday Enebeli",
+      "email": "enebelimonday6@gmail.com",
+      "phone": "+23409067789710",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "monday",
+      "referredBy": "",
+      "passwordHash": "scrypt$7d28bb0056333969d3c5afd56a458c67$e8b8bc50c4f0f716d4a50bdfeac1a78122243707c31531b6308b0837ff9bc9ae28a17f7c31f310629b7410cf3561dda5c1f145006c78de3f5aa6f3e9650b847f",
+      "registrationTokenHash": "9440675b0c9f49c354933230df39fb56faf682e64303e8ad470989fb4ae4af89",
+      "status": "pending",
+      "createdAt": "2026-12-15T22:15:31.661Z",
+      "expiresAt": 1797459331661
     }
   ]
 }
