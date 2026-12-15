@@ -4423,10 +4423,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-15T20:29:07.413Z"
+        },
+        {
+          "id": "earn_recommendation_1797366560441_tayx34iis8",
+          "reference": "recommendation_2026-12-15_2026-12-15-product-120-109",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-15T20:29:22.103Z"
         }
       ],
-      "total": 8600,
-      "updatedAt": "2026-12-15T20:29:07.413Z"
+      "total": 9650,
+      "updatedAt": "2026-12-15T20:29:22.103Z"
     }
   }
 }
