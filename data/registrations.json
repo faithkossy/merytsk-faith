@@ -7840,6 +7840,23 @@
       "status": "pending",
       "createdAt": "2026-12-15T11:27:12.659Z",
       "expiresAt": 1797420432659
+    },
+    {
+      "id": "e94b4e95-7ab9-4e42-af99-b1985e6ec18a",
+      "firstName": "Blissfully",
+      "lastName": "Grace",
+      "fullName": "Blissfully Grace",
+      "email": "anitaos@gmail.com",
+      "phone": "+23408057876655",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bloyhhfd",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e8ec7a8aaab63d4fcc9923c7b9f0d9ec$071b484a015cf51a1c23ce9b8bb6aec46bd7da39cc7d1c99837765ef212931d4f7c525add75ff69ab00979d8ad624d2d61e582abb7f570e39f157a4bed8b3cad",
+      "registrationTokenHash": "5a67a7030a416fd16bb4cd39282a843ad816cd46e138e22435f1b97c361d362f",
+      "status": "pending",
+      "createdAt": "2026-12-15T13:00:06.032Z",
+      "expiresAt": 1797426006032
     }
   ]
 }
