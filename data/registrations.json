@@ -7990,6 +7990,23 @@
       "paymentId": "mt_1797374309513_f9470acab22bfe00",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-15T22:38:30.623Z"
+    },
+    {
+      "id": "b9e05a13-94ba-4146-8f38-e849018df08e",
+      "firstName": "Effe",
+      "lastName": "Sfcd",
+      "fullName": "Effe Sfcd",
+      "email": "scf@gmail.com",
+      "phone": "+23408051155685",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Dvcf",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$487c7656bf97c2d26188d3a4619c425f$49924e6b213b1084641da5248aa8b536672688d4b69711aa4fc2c2293bea0165ae06bd9d68502db49b3077fcbd485c9564a72816fba409105929953e71a94c00",
+      "registrationTokenHash": "b7719a6fbd23ea6cfaf6dc21468e122845ac59b1ca903b7d8e75fbdad19aea17",
+      "status": "pending",
+      "createdAt": "2026-12-15T22:52:59.951Z",
+      "expiresAt": 1797461579951
     }
   ]
 }
