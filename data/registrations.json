@@ -8011,6 +8011,23 @@
       "paymentId": "mt_1797375190862_78332af9db20e0ae",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-15T22:53:12.226Z"
+    },
+    {
+      "id": "4952b37b-6f12-458d-ae39-d356cfa1d316",
+      "firstName": "Chisom",
+      "lastName": "Joy",
+      "fullName": "Chisom Joy",
+      "email": "okekejoy927@gmail.com",
+      "phone": "+23408061928926",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sommie1212",
+      "referredBy": "",
+      "passwordHash": "scrypt$0ee754ec9ca43944f5ebdc8517a2b5f8$dd12be676c78a9142065e9bc1967d20262fdc1fc144035e8ea52232211d54cf07d93b75a4ca65fb2b48c10486aa63e746b1c1da40606fdb4f7f119b28515f9f1",
+      "registrationTokenHash": "db3acc530e7108afcce1318237b07e8f641a202ed6e0406928087eab72057d00",
+      "status": "pending",
+      "createdAt": "2026-12-15T23:01:33.084Z",
+      "expiresAt": 1797462093084
     }
   ]
 }
