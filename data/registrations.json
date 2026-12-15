@@ -7904,6 +7904,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-15T18:12:21.058Z",
       "activatedAt": "2026-12-15T18:13:28.599Z"
+    },
+    {
+      "id": "e310caa9-118b-4aa4-873b-90cd4c438c1f",
+      "firstName": "goodness",
+      "lastName": "Fabian",
+      "fullName": "goodness Fabian",
+      "email": "goodnessfabian7@gmail.com",
+      "phone": "+23408163881618",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "goodness14",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8b8a164edf57836e5afb4c19b5033a5a$1c3c65a4ae72e71622026ead01ea24d36be9705c17a8d2b373c750800d786fe101b321b508bb32643e89ec69e953b108d7bf9fb67c16b9c791e5abbdc80d71bb",
+      "registrationTokenHash": "6ea986ee430fdec877d69350c3b2ec5bf1b4f64240382fc75f4cd08d1a9a4066",
+      "status": "pending",
+      "createdAt": "2026-12-15T19:59:35.958Z",
+      "expiresAt": 1797451175958
     }
   ]
 }
