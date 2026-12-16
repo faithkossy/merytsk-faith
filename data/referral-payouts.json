@@ -24,8 +24,9 @@
       "bank": "Access Bank",
       "accountNumber": "0809115489",
       "accountName": "Princess Apota",
-      "status": "Pending",
-      "createdAt": "2026-12-16T15:05:32.343Z"
+      "status": "Approved",
+      "createdAt": "2026-12-16T15:05:32.343Z",
+      "processedAt": "2026-12-16T21:23:57.745Z"
     }
   ]
 }
