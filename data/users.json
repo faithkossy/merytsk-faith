@@ -1459,6 +1459,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T20:21:45.100Z",
       "activatedAt": "2026-12-16T20:56:57.176Z"
+    },
+    {
+      "id": "mt_user_1797454870169_8e009443be58",
+      "firstName": "DUKE",
+      "lastName": "OBI",
+      "fullName": "DUKE OBI",
+      "name": "DUKE OBI",
+      "email": "gobi87136@gmail.com",
+      "phone": "+23408077779006",
+      "username": "obid57621",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2220ccc1a53f582fedb600b7283419fc$697c4b6e2742128a133e7e8f85d61695f755b95d35c1cca9b475b49c6dfaa62a1a4c9e44ef9cabca65a0c5794b97c0d26277cc75ca46fe31916d739b4683ba5b",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797454778606_cf26c5a5da7dbba1",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T16:07:13.566Z",
+      "activatedAt": "2026-12-16T21:01:10.169Z"
     }
   ]
 }
