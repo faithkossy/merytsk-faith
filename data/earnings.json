@@ -1727,10 +1727,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-16T22:32:12.368Z"
+        },
+        {
+          "id": "earn_upload_1797460375508_imvwlabldi",
+          "reference": "upload_2026-12-16_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-16T22:33:04.451Z"
         }
       ],
-      "total": 15020,
-      "updatedAt": "2026-12-16T22:32:12.368Z"
+      "total": 16110,
+      "updatedAt": "2026-12-16T22:33:04.451Z"
     },
     "mt_user_1797006286487_d75cc562f8f0": {
       "transactions": [
