@@ -8694,6 +8694,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T19:39:44.109Z",
       "activatedAt": "2026-12-16T19:44:06.278Z"
+    },
+    {
+      "id": "3919ee2b-6730-4718-865e-6112ac544af7",
+      "firstName": "Samuel",
+      "lastName": "Atakiti",
+      "fullName": "Samuel Atakiti",
+      "email": "atakititosan@gmail.com",
+      "phone": "+23409066943585",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sarmz",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d9842af4a82128db3af13a65d459a0e8$6d4aadc2068a7dcf56e6b5feaf81bde116b8afce7f890cc8d094b58fb3dca12af5dd3a12d9c08fd922578fa9f08df205faa42d42108702941b16281157a81266",
+      "registrationTokenHash": "2c47ae1663537d8a4c58cb2123cbe772397857bd9d5769f7eacb97ff7e97cd79",
+      "status": "pending",
+      "createdAt": "2026-12-16T19:54:05.659Z",
+      "expiresAt": 1797537245659
     }
   ]
 }
