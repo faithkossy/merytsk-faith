@@ -8258,6 +8258,23 @@
       "paymentId": "mt_1797422013835_977adf7c323bd588",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T11:53:35.281Z"
+    },
+    {
+      "id": "9ebb9808-a85c-4e95-a5af-fe44c58c7013",
+      "firstName": "Kaycee",
+      "lastName": "Ayanate",
+      "fullName": "Kaycee Ayanate",
+      "email": "ayanatekaycee@gmail.com",
+      "phone": "+23409165492069",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kaycee",
+      "referredBy": "",
+      "passwordHash": "scrypt$9f2663bf867cd0db7fa23a1c51657b38$7e4fcc4fcfc838aaf96b90adb7ab5b67388b8bd5361348268a4ff912a84b1bc83bd3e858b3775e5132290e565e010ae271d083561a10eb13cfac7876c19f29fc",
+      "registrationTokenHash": "5eb824a02044772a4f4c7a79175b1b561e8830579adbc0987a81614510dedc8d",
+      "status": "pending",
+      "createdAt": "2026-12-16T12:08:40.287Z",
+      "expiresAt": 1797509320287
     }
   ]
 }
