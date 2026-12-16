@@ -4744,12 +4744,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1510000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "4177e8cf432fbb2b54e46f37ee21a450184adce8d9ca7e3f0bdee7cfdc07736e",
       "activation": true,
       "createdAt": "2026-12-11T16:02:25.345Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T16:32:25.000Z"
+      "activationExpiresAt": "2026-12-11T16:32:25.000Z",
+      "supersededAt": "2026-12-16T19:10:57.595Z"
     },
     {
       "id": "mt_1797005261208_1e88c6db63242d2e",
@@ -12201,6 +12202,36 @@
       "createdAt": "2026-12-16T17:52:22.971Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-16T18:22:22.000Z"
+    },
+    {
+      "id": "mt_1797448256380_1e8b748f3d8fe831",
+      "registrationId": "a80a1773-8595-4439-9866-6f62a1962dff",
+      "reference": "mt_1797448256381_e93a309af9",
+      "customerName": "Kariba Orugbani",
+      "firstName": "Kariba",
+      "lastName": "Orugbani",
+      "email": "karibaorugbani@gmail.com",
+      "phone": "+23408141130455",
+      "username": "SOTYBLOM",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2b41073b6a297dfcd1acaa2dad49e6d2$7b4a496132d8d27be25acd3052e209b91237c5a8e2d9e55b2bf09eb91c498bb11ac7ba2c7139eaecb00dd55d8b6c0c709ae1017c17d1790c29b417fa12e761d9",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2394707550",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "e0c7e71c297cf689c953742f123d1eebc96a829db27d650b7e31870a6ea1dc05",
+      "activation": true,
+      "createdAt": "2026-12-16T19:10:57.595Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T19:40:57.000Z"
     }
   ]
 }
