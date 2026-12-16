@@ -8532,6 +8532,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T19:16:31.525Z",
       "expiresAt": 1797534991525
+    },
+    {
+      "id": "4026b308-7597-4e19-ae9f-2897624593b4",
+      "firstName": "Tina",
+      "lastName": "Agbonifo",
+      "fullName": "Tina Agbonifo",
+      "email": "uwadiatina572@gmail.com",
+      "phone": "+23408050283835",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Tina",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f3b60235acd5b63a4a616e60d0ea469f$143843a0fcea80f7f99b1457d7f1a4b68d7eb9f885ae6f576a0528d7042685bb60b525c70b7b21a0ccb2c644c143f7e0e0a50e0929aa6ab2e9976cf7b2cdc714",
+      "registrationTokenHash": "58327eb1c8decb05dbcdb1b26832659b14baae6dcee3775b775a0a1bd93e8210",
+      "status": "pending",
+      "createdAt": "2026-12-16T19:19:19.419Z",
+      "expiresAt": 1797535159419
     }
   ]
 }
