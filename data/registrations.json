@@ -8549,6 +8549,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T19:19:19.419Z",
       "expiresAt": 1797535159419
+    },
+    {
+      "id": "87d0e94f-78f6-4d9f-8e5a-ca089f3a4049",
+      "firstName": "Maminawaji",
+      "lastName": "Samuel Augustus",
+      "fullName": "Maminawaji Samuel Augustus",
+      "email": "maminawaji@gmail.com",
+      "phone": "+23408115967426",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Maminawaji",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5d4a5e00abe5737ed0a8f5448745a3ce$2224f02a2250baaad7e7b6f54efec27ed1a95bf248addfeee77141d1c8cb08c123e47ab8138f9e539099f9392b8860b60d73386797d84c422e5d7d4ca6fc1864",
+      "registrationTokenHash": "c87faa5505ea34320605e8259e03d7d72b37fcdec4cf0469ba49304b9da14e56",
+      "status": "pending",
+      "createdAt": "2026-12-16T19:27:13.528Z",
+      "expiresAt": 1797535633528
     }
   ]
 }
