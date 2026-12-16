@@ -8990,6 +8990,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T21:45:36.564Z",
       "expiresAt": 1797543936564
+    },
+    {
+      "id": "d294809a-0107-4dc0-ac6d-5b3dbddcb0db",
+      "firstName": "Samuel",
+      "lastName": "OSAS",
+      "fullName": "Samuel OSAS",
+      "email": "bless6osas@gmail.com",
+      "phone": "+23408155152146",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "samme",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$827896e3d964d5479bc699470c6c1ad0$9e923c3ec5425be5b81dcd3981a0b3303710313850144354bdefd0d5c78d368cce3aab5d445f69f4fe85a9a3f7871bb8c15dc97e97c1eefd3e5c778f8a87c04d",
+      "registrationTokenHash": "052e2c780888cf0e73cff6ed6935a7c41d3f5d64fc29770affb8ac7503d7c392",
+      "status": "pending",
+      "createdAt": "2026-12-16T21:49:31.355Z",
+      "expiresAt": 1797544171355
     }
   ]
 }
