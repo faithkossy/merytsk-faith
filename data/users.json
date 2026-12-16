@@ -1259,6 +1259,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T14:17:01.401Z",
       "activatedAt": "2026-12-16T14:18:14.456Z"
+    },
+    {
+      "id": "mt_user_1797440966644_4e4dc28f31fc",
+      "firstName": "Endurance",
+      "lastName": "Joshua",
+      "fullName": "Endurance Joshua",
+      "name": "Endurance Joshua",
+      "email": "joshuaendurance594@gmail.com",
+      "phone": "+23409050304835",
+      "username": "endurance",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7111c2f3c5ca7504173482a0d428bd7e$6c4ba52a87ae502c6304ee522e3b72094c103712f97a51801de05e2bbacc7b5ea8813dd7698cead58510ad640cbf8b271147e2eab340fe74060de4466e9462d7",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797440833139_aacd4d3f817d7d43",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T17:07:03.365Z",
+      "activatedAt": "2026-12-16T17:09:26.644Z"
     }
   ]
 }
