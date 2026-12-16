@@ -8476,6 +8476,23 @@
       "paymentId": "mt_1797443541011_9da086e7d181341c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T17:52:22.971Z"
+    },
+    {
+      "id": "9003fd87-f5fb-4f79-bec7-c79e5b64f928",
+      "firstName": "Niimah",
+      "lastName": "Nasir",
+      "fullName": "Niimah Nasir",
+      "email": "niimahoryeeza@gmail.com",
+      "phone": "+23408067998760",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "neemzy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d1d83c136d5799df4f0f453145c4d2be$7bbcfcf8023fde760e101377a2178b5fb36a6c8cddd6d8a560aa5124ea001d7c7fe9b989aac91bbb95f9a7c70822c0ab0cb42c96a043583c25a48c1841907933",
+      "registrationTokenHash": "9c2f508a4f39df6235a6fb19f204bf1c7be197ba22affc92434eede97852dc2c",
+      "status": "pending",
+      "createdAt": "2026-12-16T19:02:08.938Z",
+      "expiresAt": 1797534128938
     }
   ]
 }
