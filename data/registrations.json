@@ -8421,6 +8421,23 @@
       "paymentId": "mt_1797441534548_7983d5f09777d013",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T17:18:55.824Z"
+    },
+    {
+      "id": "84a21bb0-6a9f-4b2c-bcd5-0ec8e961e999",
+      "firstName": "Okooboh",
+      "lastName": "Magnus",
+      "fullName": "Okooboh Magnus",
+      "email": "okoobohmagnus@gmail.com",
+      "phone": "+23408115069180",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "okooboh123",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$633f6809057c32cc31af9ae42c39214e$007cf9051ab820f3da1bb39eabbbe977400cdfccec8fd6d8ea9ab0250597ce5452c0bbdf2194a4c44c8fb77a62acca4ec933eb9d68461817c56468b55df3305b",
+      "registrationTokenHash": "77adf5b3dcd3de09c719a162988596aeae02e65f21e090e47fd73447e00d9097",
+      "status": "pending",
+      "createdAt": "2026-12-16T17:27:52.757Z",
+      "expiresAt": 1797528472757
     }
   ]
 }
