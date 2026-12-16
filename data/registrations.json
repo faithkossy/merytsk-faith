@@ -8151,6 +8151,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T04:59:43.375Z",
       "expiresAt": 1797483583375
+    },
+    {
+      "id": "e4f41380-2949-40f2-872f-d2a75e0b812b",
+      "firstName": "Taiwo",
+      "lastName": "Femi",
+      "fullName": "Taiwo Femi",
+      "email": "amodutaiwofemi@gmail.com",
+      "phone": "+23407079671648",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Taiwo12",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$fe2e12e465dd0da2e1fbea72bb0e8adf$7c9a30db7de76bec753f05ed8e25bc95014b98546313bcb494534d89f582f05ec38bbedaa6774c2a671cdb0d8bb68dc7467691aef62a6ed1ed1ffcc2f1813c6e",
+      "registrationTokenHash": "aa2c1787f5ac4f31d9e08bd8f22b0ae6ca864a055bfa1101f2065e41bc87dec4",
+      "status": "pending",
+      "createdAt": "2026-12-16T06:28:49.904Z",
+      "expiresAt": 1797488929904
     }
   ]
 }
