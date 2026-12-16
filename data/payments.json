@@ -12761,6 +12761,36 @@
       "createdAt": "2026-12-16T20:59:39.753Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-16T21:29:39.000Z"
+    },
+    {
+      "id": "mt_1797454787056_ab35a4e706c56603",
+      "registrationId": "2384e4de-cfe9-4052-9d2d-d4bc8de33b10",
+      "reference": "mt_1797454787056_25999695d0",
+      "customerName": "Oluebube obaji Obaji",
+      "firstName": "Oluebube obaji",
+      "lastName": "Obaji",
+      "email": "oluebubeobaji494@gmail.com",
+      "phone": "+23407041914021",
+      "username": "Oluebube",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f192e8229b0a127b02d0046762922137$25c2fc21e6b609daff51efe64c4ca3c844fc2b0da8df1dcc057d93d4e75462525408208e4202c3247d9a954ae34ccddaf84d5dc4ab9de5eeb54eaeca257211dc",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2125588418",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "a33da72a427bb76c1867b227f5d7c5a014115e643fa9f8a82db6c11f885fdd8b",
+      "activation": true,
+      "createdAt": "2026-12-16T20:59:48.332Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T21:29:48.000Z"
     }
   ]
 }
