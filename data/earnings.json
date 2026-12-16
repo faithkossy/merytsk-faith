@@ -5369,10 +5369,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-16T19:49:29.092Z"
+        },
+        {
+          "id": "earn_upload_1797450525084_195rmeumcx",
+          "reference": "upload_2026-12-16_4",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-16T19:49:39.346Z"
         }
       ],
-      "total": 11670,
-      "updatedAt": "2026-12-16T19:49:29.092Z"
+      "total": 12760,
+      "updatedAt": "2026-12-16T19:49:39.346Z"
     }
   }
 }
