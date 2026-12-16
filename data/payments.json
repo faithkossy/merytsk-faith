@@ -11783,6 +11783,36 @@
       "createdAt": "2026-12-15T22:53:12.226Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-15T23:23:11.000Z"
+    },
+    {
+      "id": "mt_1797395757230_0a9c0208ecfabd61",
+      "registrationId": "7f7cce69-e82c-43a9-bf01-4969ed1decbd",
+      "reference": "mt_1797395757231_e4feae36c8",
+      "customerName": "Julius Macha",
+      "firstName": "Julius",
+      "lastName": "Macha",
+      "email": "marchjobs888@gmail.com",
+      "phone": "+254716056014",
+      "username": "mac2026",
+      "country": "Kenya",
+      "countryCode": "+254",
+      "passwordHash": "scrypt$13e08fbbaa4353b5c1adaff9adbc34be$c0c17800972d2b8e5306fd3cdf889c7d51db0bbb6fee7d831f4a22533ff5856b29850251745084e7326f15e140cd6946023985b57d84ae29b5c407e7e2b59ced",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0818993073",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "92f775b716cc19e6794207ccb32d5b4d51b458043f9ed536f83d619f6bcc5cba",
+      "activation": true,
+      "createdAt": "2026-12-16T04:35:58.464Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T05:05:58.000Z"
     }
   ]
 }
