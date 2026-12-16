@@ -8725,9 +8725,13 @@
       "referredBy": "Adewealth",
       "passwordHash": "scrypt$280837b723e91d1523cfea227574d56d$96ff1117f8391867e17ac07171005b552ffa9862793470c23eefe99509028b52eb1aaeead170ef4c0e2b9848594bfaa57fea481901bd8fbb8f6b222d11b93e6e",
       "registrationTokenHash": "9bbc458df4c784949dfc28afe5cf1875ae8d38636e02c94c4da2a075cd4b8e0e",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-16T19:55:02.285Z",
-      "expiresAt": 1797537302285
+      "expiresAt": 1797537302285,
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797450918896_c7299ddad2c984ef",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-16T19:55:20.179Z"
     }
   ]
 }
