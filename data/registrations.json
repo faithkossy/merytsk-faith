@@ -8885,6 +8885,23 @@
       "paymentId": "mt_1797454396433_a4c471b78b23cbdb",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T20:53:18.048Z"
+    },
+    {
+      "id": "2384e4de-cfe9-4052-9d2d-d4bc8de33b10",
+      "firstName": "Oluebube obaji",
+      "lastName": "Obaji",
+      "fullName": "Oluebube obaji Obaji",
+      "email": "oluebubeobaji494@gmail.com",
+      "phone": "+23407041914021",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Oluebube",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f192e8229b0a127b02d0046762922137$25c2fc21e6b609daff51efe64c4ca3c844fc2b0da8df1dcc057d93d4e75462525408208e4202c3247d9a954ae34ccddaf84d5dc4ab9de5eeb54eaeca257211dc",
+      "registrationTokenHash": "7ac4634580af29005a35daeb1919496559232a6effa81c987f1916ac70082b60",
+      "status": "pending",
+      "createdAt": "2026-12-16T20:59:10.039Z",
+      "expiresAt": 1797541150039
     }
   ]
 }
