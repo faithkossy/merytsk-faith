@@ -8455,6 +8455,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T17:32:24.429Z",
       "expiresAt": 1797528744429
+    },
+    {
+      "id": "fd09efc1-4482-407b-99b4-766c95da6402",
+      "firstName": "Faith",
+      "lastName": "Aghogho",
+      "fullName": "Faith Aghogho",
+      "email": "aghoghofaith48@gmail.com",
+      "phone": "+23408050650954",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "faitooo5",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$89a7a00e56e2a02b8ca352248f2b6614$065b295090565331e24c5d167b55882a634fde3f4fd58458a7b3edaa442bb526aade0485a60e29f2d9086dbae2d25da11c45ff40af0e6131a3cc4d02eea34ef2",
+      "registrationTokenHash": "ee69f37b97625916507a34f47108730921c0dfe350258bef225aa3efd642c412",
+      "status": "pending",
+      "createdAt": "2026-12-16T17:52:11.299Z",
+      "expiresAt": 1797529931299
     }
   ]
 }
