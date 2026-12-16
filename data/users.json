@@ -1419,6 +1419,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T20:23:39.558Z",
       "activatedAt": "2026-12-16T20:28:38.311Z"
+    },
+    {
+      "id": "mt_user_1797453624289_cb2eba81d39c",
+      "firstName": "Gift",
+      "lastName": "Mamudu",
+      "fullName": "Gift Mamudu",
+      "name": "Gift Mamudu",
+      "email": "mamudugift60@gmail.com",
+      "phone": "+23409066853308",
+      "username": "Gifted",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8d18367ff908d8e2a632fe2ce05899bb$d8d5f019b7742a9793d81a9f62ea252b484169b82c985699789867681a4a200beb011fa07cfbe8f7bd3cdf2987034620c4d5d63413aa7a8a1292075ec9ce4be3",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797453577618_0fe8d61fec0f3941",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T20:39:32.191Z",
+      "activatedAt": "2026-12-16T20:40:24.289Z"
     }
   ]
 }
