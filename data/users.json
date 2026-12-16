@@ -1499,6 +1499,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T21:35:31.858Z",
       "activatedAt": "2026-12-16T21:37:37.443Z"
+    },
+    {
+      "id": "mt_user_1797457207351_0d8009c79ef9",
+      "firstName": "Olanrewaju",
+      "lastName": "Mukaila",
+      "fullName": "Olanrewaju Mukaila",
+      "name": "Olanrewaju Mukaila",
+      "email": "hollystarfoundation@gmail.com",
+      "phone": "+23408079256171",
+      "username": "abeni001",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0e57b9bfd95a28ccccf7796321a993aa$ef7071b8a3dbe9e9927399ebc57539a6587c35632b3fd40a4db76dc245cca889a71947447ab3469c675c74e89af93884efaf573cbcc75c7ea9e6c762f39d4bb9",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797456724523_127239ba799568c6",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T21:31:50.233Z",
+      "activatedAt": "2026-12-16T21:40:07.351Z"
     }
   ]
 }
