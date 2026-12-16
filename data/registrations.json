@@ -8514,6 +8514,23 @@
       "paymentId": "mt_1797448256380_1e8b748f3d8fe831",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T19:10:57.595Z"
+    },
+    {
+      "id": "081f2dbd-e933-4713-affc-154d738dfa61",
+      "firstName": "Imaobong",
+      "lastName": "Isidore",
+      "fullName": "Imaobong Isidore",
+      "email": "bl8748551@gmail.com",
+      "phone": "+23409035937113",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Pretty",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$13f9bf251ca3bace3129a7f6bcc1f3eb$46a9629c07a9a910f30af69bc39a029ce1c21cc364df9cc9819dd508518f60b69d43918caabf490c6c0749c307cd1506ec06d5c37c41c0086ccc0d4d0a20e274",
+      "registrationTokenHash": "ad27eb3af75a9a8e3ccb1827571c27259afd3621ddac9fb3ab6f59bf21a80775",
+      "status": "pending",
+      "createdAt": "2026-12-16T19:16:31.525Z",
+      "expiresAt": 1797534991525
     }
   ]
 }
