@@ -1,133 +1,133 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-15T23:29:13.436Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T23:29:13.770Z",
   "source": "dummyjson",
   "tasks": [
     {
-      "id": "2026-12-16-product-115-156",
+      "id": "2026-12-17-product-113-14",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "MotoGP CI.H1",
-        "image": "https://cdn.dummyjson.com/product-images/motorcycle/motogp-ci.h1/thumbnail.webp",
+        "name": "Generic Motorcycle",
+        "image": "https://cdn.dummyjson.com/product-images/motorcycle/generic-motorcycle/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Green and Black Glasses",
-        "image": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/thumbnail.webp",
+        "name": "Knoll Saarinen Executive Conference Chair",
+        "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-16-product-83-160",
+      "id": "2026-12-17-product-24-5",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Blue & Black Check Shirt",
-        "image": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/thumbnail.webp",
+        "name": "Fish Steak",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Samsung Galaxy Tab S8 Plus Grey",
-        "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/thumbnail.webp",
+        "name": "Red Nail Polish",
+        "image": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-16-product-158-163",
+      "id": "2026-12-17-product-103-120",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Sunglasses",
-        "image": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/thumbnail.webp",
+        "name": "Apple HomePod Mini Cosmic Grey",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Vaseline Men Body and Face Lotion",
+        "image": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-17-product-66-148",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Microwave Oven",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Golf Ball",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-17-product-64-51",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Knife",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Boxed Blender",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-17-product-35-92",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Potatoes",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/potatoes/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Sports Sneakers Off White Red",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-17-product-53-189",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Chopping Board",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Red Shoes",
+        "image": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-17-product-98-163",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Rolex Submariner Watch",
+        "image": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
         "name": "Girl Summer Dress",
         "image": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-16-product-105-134",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Apple MagSafe Battery Pack",
-        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Vivo S1",
-        "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-16-product-114-135",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Kawasaki Z800",
-        "image": "https://cdn.dummyjson.com/product-images/motorcycle/kawasaki-z800/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Vivo V9",
-        "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-16-product-39-137",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Soft Drinks",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "American Football",
-        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-16-product-159-142",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "iPad Mini 2021 Starlight",
-        "image": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Cricket Ball",
-        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-16-product-50-20",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Black Whisk",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Cooking Oil",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp",
         "emoji": "📦"
       }
     }
