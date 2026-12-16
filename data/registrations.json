@@ -8113,6 +8113,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T03:34:58.777Z",
       "expiresAt": 1797478498777
+    },
+    {
+      "id": "7f7cce69-e82c-43a9-bf01-4969ed1decbd",
+      "firstName": "Julius",
+      "lastName": "Macha",
+      "fullName": "Julius Macha",
+      "email": "marchjobs888@gmail.com",
+      "phone": "+254716056014",
+      "country": "Kenya",
+      "countryCode": "+254",
+      "username": "mac2026",
+      "referredBy": "QueenJJ",
+      "passwordHash": "scrypt$13e08fbbaa4353b5c1adaff9adbc34be$c0c17800972d2b8e5306fd3cdf889c7d51db0bbb6fee7d831f4a22533ff5856b29850251745084e7326f15e140cd6946023985b57d84ae29b5c407e7e2b59ced",
+      "registrationTokenHash": "0108f626f1241ba5afdcef1a812903a349d8c5997ec756e31cdc179f71b00db5",
+      "status": "pending",
+      "createdAt": "2026-12-16T04:35:37.633Z",
+      "expiresAt": 1797482137633
     }
   ]
 }
