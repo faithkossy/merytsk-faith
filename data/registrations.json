@@ -8297,6 +8297,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T12:14:42.489Z",
       "activatedAt": "2026-12-16T12:43:21.529Z"
+    },
+    {
+      "id": "565b3f95-06a9-4774-8667-a960c8c993d3",
+      "firstName": "Princess",
+      "lastName": "Cordy",
+      "fullName": "Princess Cordy",
+      "email": "princess44@gmail.com",
+      "phone": "+23408045454269",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Princess34",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1afc4b4bd5a51ce8b132c11cef29d084$99ae35741d0114a407661fc54172d0bd0afedc541c8070aff2a4b31603e0b5c3d221eeafce5b642a46d7f6e0e74e9e2d09108e51b0752aca41eb8943ac737661",
+      "registrationTokenHash": "9bca0e4f049f17dcd70e767ab74cb78b1680511c03a34b6b8bcbf26765f4e39c",
+      "status": "pending",
+      "createdAt": "2026-12-16T14:17:01.401Z",
+      "expiresAt": 1797517021401
     }
   ]
 }
