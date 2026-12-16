@@ -1239,6 +1239,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T12:14:05.912Z",
       "activatedAt": "2026-12-16T12:43:21.529Z"
+    },
+    {
+      "id": "mt_user_1797430694456_d7bdf30d8811",
+      "firstName": "Princess",
+      "lastName": "Cordy",
+      "fullName": "Princess Cordy",
+      "name": "Princess Cordy",
+      "email": "princess44@gmail.com",
+      "phone": "+23408045454269",
+      "username": "Princess34",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$1afc4b4bd5a51ce8b132c11cef29d084$99ae35741d0114a407661fc54172d0bd0afedc541c8070aff2a4b31603e0b5c3d221eeafce5b642a46d7f6e0e74e9e2d09108e51b0752aca41eb8943ac737661",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797430632210_d037c79e15339d9c",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T14:17:01.401Z",
+      "activatedAt": "2026-12-16T14:18:14.456Z"
     }
   ]
 }
