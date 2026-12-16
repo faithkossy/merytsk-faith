@@ -1199,6 +1199,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T07:20:43.998Z",
       "activatedAt": "2026-12-16T07:49:41.175Z"
+    },
+    {
+      "id": "mt_user_1797408124256_3466945141f0",
+      "firstName": "Taiwo",
+      "lastName": "Femi",
+      "fullName": "Taiwo Femi",
+      "name": "Taiwo Femi",
+      "email": "amodufemi@gmail.com",
+      "phone": "+23407079671648",
+      "username": "Taiwo12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$bd0884428921345f10ed1122265d7930$f12c5a4555484a2398ed3d9d67fd6ca897d4d27fe40d8a27e9e651ad72cd74bff7908dc8964748a89c3a881c08c9164e3de8394cea5935c9806a699ee2819e6e",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797407992132_19305a2b9819b0ca",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T07:59:23.474Z",
+      "activatedAt": "2026-12-16T08:02:04.256Z"
     }
   ]
 }
