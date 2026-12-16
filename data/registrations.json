@@ -8096,6 +8096,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T03:21:07.159Z",
       "expiresAt": 1797477667159
+    },
+    {
+      "id": "37ce9862-62cb-40b9-90be-b4dd32c48cdb",
+      "firstName": "Victoria",
+      "lastName": "David",
+      "fullName": "Victoria David",
+      "email": "ononiwuvideodavid@gmail.com",
+      "phone": "+23408138995539",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ebe114",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e60ac5a9532e748a43ee5ba794efe6ae$cc20fb8ffb5dfe06f365892282037efe77ad414245fdd64a8868a63a89db88b7409c3a4bd3aef63c411f259f7cf50f3eaab74b395dabae2f8785b9714f325192",
+      "registrationTokenHash": "d6092c613073c6906471ac2c93d8483d58aa8f2a91021dc38114d658b10e9b97",
+      "status": "pending",
+      "createdAt": "2026-12-16T03:34:58.777Z",
+      "expiresAt": 1797478498777
     }
   ]
 }
