@@ -9113,6 +9113,23 @@
       "paymentId": "mt_1797460561826_44db178fadf0a89b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T22:36:03.020Z"
+    },
+    {
+      "id": "0836ac2f-f4e5-438c-a704-4ed8a145f9e1",
+      "firstName": "SIYA",
+      "lastName": "Kesley",
+      "fullName": "SIYA Kesley",
+      "email": "siyakesley@gmail.com",
+      "phone": "+23408098898989",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Siyakesley",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$464d92c94f52185bb042d67c83c7313e$5cde9b329b44bec3e61c93c7e13705f404e3cb3908ead2ed80595ec54a2b4801eca98bb02aca8f2c017357e06198db27e0287c258682f2c5b1fb05c94b0023fa",
+      "registrationTokenHash": "4008c300e8ac23b09ec5da38ad0fbd6a67beda425caab5379d2e88f02930e4d0",
+      "status": "pending",
+      "createdAt": "2026-12-16T22:59:42.071Z",
+      "expiresAt": 1797548382071
     }
   ]
 }
