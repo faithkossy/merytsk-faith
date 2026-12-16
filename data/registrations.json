@@ -8079,6 +8079,23 @@
       "status": "pending",
       "createdAt": "2026-12-15T23:26:05.607Z",
       "expiresAt": 1797463565607
+    },
+    {
+      "id": "ba9da59f-f633-4cf5-a42e-f3933f83b967",
+      "firstName": "Queen",
+      "lastName": "Esther",
+      "fullName": "Queen Esther",
+      "email": "adekotujoesther090@gmail.com",
+      "phone": "+23408107702701",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kwinesta",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0a2397066aeaf96da91011d36396b528$a3b7387073e6f65f105f1876135200e789446d8da53a1b62f8400cf0e68c32ad4725ebce3cf4f20fe8e060ae17ffd1ce2e97def7dd92e95fbbbc8dc527f21467",
+      "registrationTokenHash": "75ea4c438ae47b96d4e6c04e941feef7c9cc6c1a7c265129330cf00b5d76d0e6",
+      "status": "pending",
+      "createdAt": "2026-12-16T03:21:07.159Z",
+      "expiresAt": 1797477667159
     }
   ]
 }
