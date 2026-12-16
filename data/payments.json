@@ -11974,6 +11974,36 @@
       "createdAt": "2026-12-16T11:53:35.281Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-16T12:23:35.000Z"
+    },
+    {
+      "id": "mt_1797423281164_6190981c488430db",
+      "registrationId": "25791634-54dd-4c32-9e80-72ca8fbe839c",
+      "reference": "mt_1797423281165_11888ae1ff",
+      "customerName": "Chisom Stella",
+      "firstName": "Chisom",
+      "lastName": "Stella",
+      "email": "chisomstella732@gmail.com",
+      "phone": "+23407026961573",
+      "username": "chisom",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$517dd87c4c285832a0ee7b2ff6bbc6a4$c0ee8f62e9b6f1247d9f6027b357afb067fe95d478c9a0a6c7635a7fd03a548365a73b46df056c01f6f902176b11a32ed3c0f3ea4f676f2508af15f0cd659d1f",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3193763503",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "24f0544c679a2ddafaa50e23f3d9a148ddc4b97f5972d632144025d670c0879c",
+      "activation": true,
+      "createdAt": "2026-12-16T12:14:42.489Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T12:44:42.000Z"
     }
   ]
 }
