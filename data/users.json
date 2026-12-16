@@ -1319,6 +1319,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T19:31:02.498Z",
       "activatedAt": "2026-12-16T19:35:09.309Z"
+    },
+    {
+      "id": "mt_user_1797450246278_b88f67de7806",
+      "firstName": "Imaobong",
+      "lastName": "Isidore",
+      "fullName": "Imaobong Isidore",
+      "name": "Imaobong Isidore",
+      "email": "l80084824@gmail.com",
+      "phone": "+23408128244107",
+      "username": "Xiao",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2bdedb30f999881e3ed9ff3c697b42f3$0d52a1773e12f24a364c27624f67ee665cd866f976754d0c9fa2524a7f828d5fb1cde2cad8da07dea145eb925e7bf6d4ff765d2d53723324578c9c59068eee71",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797449982686_474931666bf20e79",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T19:39:32.748Z",
+      "activatedAt": "2026-12-16T19:44:06.278Z"
     }
   ]
 }
