@@ -11837,12 +11837,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "68d1928561a416fb26730e133113a02de152e546003ff276e0228696401df9e3",
       "activation": true,
       "createdAt": "2026-12-16T06:29:04.511Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-16T06:59:04.000Z"
+      "activationExpiresAt": "2026-12-16T06:59:04.000Z",
+      "supersededAt": "2026-12-16T07:59:53.111Z"
     },
     {
       "id": "mt_1797405649552_09b789568f8858dd",
@@ -11878,6 +11879,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 350000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797407992132_19305a2b9819b0ca",
+      "registrationId": "2901d563-9d23-457b-86cc-08a7f86a6644",
+      "reference": "mt_1797407992133_3158e0840c",
+      "customerName": "Taiwo Femi",
+      "firstName": "Taiwo",
+      "lastName": "Femi",
+      "email": "amodufemi@gmail.com",
+      "phone": "+23407079671648",
+      "username": "Taiwo12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$bd0884428921345f10ed1122265d7930$f12c5a4555484a2398ed3d9d67fd6ca897d4d27fe40d8a27e9e651ad72cd74bff7908dc8964748a89c3a881c08c9164e3de8394cea5935c9806a699ee2819e6e",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0149433444",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "ec4a8a8c5e667fc719e78903120dea2f250e6c4012646f37c8cc46ac33b8e8b8",
+      "activation": true,
+      "createdAt": "2026-12-16T07:59:53.111Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T08:29:52.000Z"
     }
   ]
 }
