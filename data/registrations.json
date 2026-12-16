@@ -9092,6 +9092,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T22:16:01.259Z",
       "activatedAt": "2026-12-16T22:23:51.303Z"
+    },
+    {
+      "id": "d95b3a20-d82b-4b8b-a0b3-50873b90a9be",
+      "firstName": "Samuel",
+      "lastName": "Chinedu",
+      "fullName": "Samuel Chinedu",
+      "email": "munachisochinedu@gmail.com",
+      "phone": "+23409137739878",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Munafit",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$078dabde231bb3f2b845ebdd06b9e3db$9f688a10bfb17e6a01de12ae25dcd5a23927abdaa11163a0b9caa49fd03bc62faa223a3a6a8e1c805ca111960002dc0f214a9e7b099b0adab736f956bc564bef",
+      "registrationTokenHash": "6cf42ec2af442b4cd54a192e438b3ff2a10676037fb5a591fe9ed69bdf480189",
+      "status": "pending",
+      "createdAt": "2026-12-16T22:31:58.134Z",
+      "expiresAt": 1797546718134
     }
   ]
 }
