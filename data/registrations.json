@@ -9032,6 +9032,23 @@
       "paymentId": "mt_1797457970810_0160392d27592e89",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T21:52:52.452Z"
+    },
+    {
+      "id": "016fc4a2-78f7-46a1-a696-5b623dfabe86",
+      "firstName": "Marvis",
+      "lastName": "Omorodion",
+      "fullName": "Marvis Omorodion",
+      "email": "mavisgold94@gmail.com",
+      "phone": "+23408078087811",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "marvis",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f9c064273728c9d192d7c71bca41b290$15c9fe84d715c01a0a9050770bd0b7f98f4c31f4b3d2c137f988ced1dd6547b490901cf9b86f9121a29a8ef355415a494b0f501dfc56c14bc89d18fa441854fe",
+      "registrationTokenHash": "47005de98aefceb8bcce14c983e77489c3beaf0d51060d6eb9155ddb8b7cacb0",
+      "status": "pending",
+      "createdAt": "2026-12-16T21:53:18.929Z",
+      "expiresAt": 1797544398929
     }
   ]
 }
