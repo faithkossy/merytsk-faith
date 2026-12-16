@@ -8566,6 +8566,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T19:27:13.528Z",
       "expiresAt": 1797535633528
+    },
+    {
+      "id": "eb3b05cf-5b16-4c04-9217-a3122a78c904",
+      "firstName": "Glorious",
+      "lastName": "David",
+      "fullName": "Glorious David",
+      "email": "olamidavid2012@gmail.com",
+      "phone": "+23407077972244",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Glorious34",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7669b7034f30a81b298d72dfa285a431$77fbdc1e9e829a4edd0a6d12f344e213b616100d230a3e7da20c2feb29dbcfeeca4aec9003b95413283d7b5eb6dc04cf64d69d5c5c25b2913738d757c716daa9",
+      "registrationTokenHash": "0cd7c417928d8c844a182ef3de6c8bd8632341c45739dfd94d261717f20d343e",
+      "status": "pending",
+      "createdAt": "2026-12-16T19:28:09.155Z",
+      "expiresAt": 1797535689155
     }
   ]
 }
