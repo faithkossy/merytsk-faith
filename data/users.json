@@ -1339,6 +1339,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T19:39:32.748Z",
       "activatedAt": "2026-12-16T19:44:06.278Z"
+    },
+    {
+      "id": "mt_user_1797451121086_04f02ab82078",
+      "firstName": "Umar",
+      "lastName": "Ahmad",
+      "fullName": "Umar Ahmad",
+      "name": "Umar Ahmad",
+      "email": "umar234faruq234@gmail.com",
+      "phone": "+23408100218942",
+      "username": "Faruq001",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$fc0fd44d50d1626aee5aeb62761f43dd$a98e8a9bbf34b6d80e3880555d3a9d74bf1b252bb429c4b341d36fbd4f75663512b616be74d5314488be02171960a3e8b31b41ecf9a0f7595e1493636cbb2016",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797450973195_9c12609cd3109caa",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T19:56:06.465Z",
+      "activatedAt": "2026-12-16T19:58:41.086Z"
     }
   ]
 }
