@@ -8493,6 +8493,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T19:02:08.938Z",
       "expiresAt": 1797534128938
+    },
+    {
+      "id": "a80a1773-8595-4439-9866-6f62a1962dff",
+      "firstName": "Kariba",
+      "lastName": "Orugbani",
+      "fullName": "Kariba Orugbani",
+      "email": "karibaorugbani@gmail.com",
+      "phone": "+23408141130455",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "SOTYBLOM",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$2b41073b6a297dfcd1acaa2dad49e6d2$7b4a496132d8d27be25acd3052e209b91237c5a8e2d9e55b2bf09eb91c498bb11ac7ba2c7139eaecb00dd55d8b6c0c709ae1017c17d1790c29b417fa12e761d9",
+      "registrationTokenHash": "ba304abd84d47257da80a00e273ea509a37bbd5d81115399450dde513780f899",
+      "status": "pending",
+      "createdAt": "2026-12-16T19:10:38.260Z",
+      "expiresAt": 1797534638260
     }
   ]
 }
