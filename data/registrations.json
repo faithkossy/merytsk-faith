@@ -8400,6 +8400,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T17:07:14.483Z",
       "activatedAt": "2026-12-16T17:09:26.644Z"
+    },
+    {
+      "id": "9a06958d-5b50-480e-80e0-557694e219f7",
+      "firstName": "Destiny",
+      "lastName": "Benatarigha",
+      "fullName": "Destiny Benatarigha",
+      "email": "kingkojobill2025@gmail.com",
+      "phone": "+23408152009247",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kojobtv",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$42d5ff19098759cea041091c24d57dd9$660002f3ff309540ee1811cea005d8b78875d570393d0d4deaaf1fc4579cfcf5dc9bedac40e346b486cbc5f7043b22680f9caea5996482896ebf309a8a1cb00b",
+      "registrationTokenHash": "f20e4363531aa43e8bb9c0f83c4e0dd23091d47a79b18cc8f33a881150bda4e2",
+      "status": "pending",
+      "createdAt": "2026-12-16T17:18:44.141Z",
+      "expiresAt": 1797527924141
     }
   ]
 }
