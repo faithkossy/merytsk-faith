@@ -1439,6 +1439,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T20:39:32.191Z",
       "activatedAt": "2026-12-16T20:40:24.289Z"
+    },
+    {
+      "id": "mt_user_1797454617176_294f457230fd",
+      "firstName": "Aneesha",
+      "lastName": "Haruna",
+      "fullName": "Aneesha Haruna",
+      "name": "Aneesha Haruna",
+      "email": "aneeshaharuna@gmail.com",
+      "phone": "+23408129923515",
+      "username": "aneesha001",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6f9ae676b12f2494ca2e90dd14147443$e01280d7c4f87cd40f88e3e8e79a9fb6a16fb7af922e949f7a187b76481cc307242e677f899b83beeb227b67a69fc7780467aaa5c6235283572c665bbc8b8146",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797454442699_bb9e1e07a0021cf4",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T20:21:45.100Z",
+      "activatedAt": "2026-12-16T20:56:57.176Z"
     }
   ]
 }
