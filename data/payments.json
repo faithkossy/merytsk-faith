@@ -12073,12 +12073,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "4eefd686b437439ae64d5b21f4f50cac563c916af159b961194194f68d9bd473",
       "activation": true,
       "createdAt": "2026-12-16T16:07:47.312Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-16T16:37:47.000Z"
+      "activationExpiresAt": "2026-12-16T16:37:47.000Z",
+      "supersededAt": "2026-12-16T20:59:39.753Z"
     },
     {
       "id": "mt_1797437516375_f8d7553c5b1a6c4b",
@@ -12730,6 +12731,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 1050000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797454778606_cf26c5a5da7dbba1",
+      "registrationId": "9e2a6da8-dcb9-4312-84a5-6dec29eeb9ea",
+      "reference": "mt_1797454778607_0d3e70850d",
+      "customerName": "DUKE OBI",
+      "firstName": "DUKE",
+      "lastName": "OBI",
+      "email": "gobi87136@gmail.com",
+      "phone": "+23408077779006",
+      "username": "obid57621",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2220ccc1a53f582fedb600b7283419fc$697c4b6e2742128a133e7e8f85d61695f755b95d35c1cca9b475b49c6dfaa62a1a4c9e44ef9cabca65a0c5794b97c0d26277cc75ca46fe31916d739b4683ba5b",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1629510763",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "1ed13d3deab901d202da6207c6a3c3870132dcc30bd0ba37f2edcae014a3c853",
+      "activation": true,
+      "createdAt": "2026-12-16T20:59:39.753Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T21:29:39.000Z"
     }
   ]
 }
