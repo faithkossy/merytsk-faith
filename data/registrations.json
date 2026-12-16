@@ -9070,6 +9070,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T22:09:14.912Z",
       "expiresAt": 1797545354912
+    },
+    {
+      "id": "06972da7-d75f-4e59-9c62-7b129b39090e",
+      "firstName": "Ifeanyichukwu Kingsley",
+      "lastName": "Jide",
+      "fullName": "Ifeanyichukwu Kingsley Jide",
+      "email": "ifeanyichukwukingsleyjide@gmail.com",
+      "phone": "+23408033158567",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Anyinature",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$18e50987624fe29225d68fc4d2d52dca$d28e65a06c49993f25b616fe76a4c4b395e2f4710347445d69c2411fdedced29e190ed8ed1df4e301282538d41e38fddd4d6ef339b86407694c6e9b566b47088",
+      "registrationTokenHash": "c91b20ac00fd9efaa9aa96faa2e327143528c470979e88f9f8f9ec7d71a41825",
+      "status": "pending",
+      "createdAt": "2026-12-16T22:14:05.538Z",
+      "expiresAt": 1797545645538
     }
   ]
 }
