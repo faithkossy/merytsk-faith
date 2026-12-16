@@ -12171,6 +12171,36 @@
       "createdAt": "2026-12-16T17:18:55.824Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-16T17:48:55.000Z"
+    },
+    {
+      "id": "mt_1797443541011_9da086e7d181341c",
+      "registrationId": "fd09efc1-4482-407b-99b4-766c95da6402",
+      "reference": "mt_1797443541011_72a4e4508b",
+      "customerName": "Faith Aghogho",
+      "firstName": "Faith",
+      "lastName": "Aghogho",
+      "email": "aghoghofaith48@gmail.com",
+      "phone": "+23408050650954",
+      "username": "faitooo5",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$89a7a00e56e2a02b8ca352248f2b6614$065b295090565331e24c5d167b55882a634fde3f4fd58458a7b3edaa442bb526aade0485a60e29f2d9086dbae2d25da11c45ff40af0e6131a3cc4d02eea34ef2",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3779702902",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "80a7e0dd910e07a8fbf55d4b173b1cb80e726c696168c5f03c780831c5957bbf",
+      "activation": true,
+      "createdAt": "2026-12-16T17:52:22.971Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T18:22:22.000Z"
     }
   ]
 }
