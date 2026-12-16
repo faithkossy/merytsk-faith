@@ -9087,10 +9087,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-16T22:14:05.538Z",
       "expiresAt": 1797545645538,
-      "selectedPackage": "novice",
-      "paymentId": "mt_1797459264415_e12ef5b4fc5fb17f",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797459359803_a673c22a1c32adf2",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-16T22:14:25.834Z"
+      "updatedAt": "2026-12-16T22:16:01.259Z"
     }
   ]
 }
