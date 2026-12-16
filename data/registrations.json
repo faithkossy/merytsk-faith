@@ -8438,6 +8438,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T17:27:52.757Z",
       "expiresAt": 1797528472757
+    },
+    {
+      "id": "b1d2797e-fd0c-427a-a096-f9d3dbb62fbd",
+      "firstName": "Amos",
+      "lastName": "Nathaneal",
+      "fullName": "Amos Nathaneal",
+      "email": "amosnathaniel752@gmail.com",
+      "phone": "+23407086892132",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "amosnathan",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$746d4ea327ce7521b2c38c64b3227d70$d71ffb37f759f1653f24ba4c86ea3198cc8f92201296c08cfd00fc79882bb4f104211fdb4dcac46d4eeb93dfc2dc566495d346fd2d21274739ea46f5174b8eee",
+      "registrationTokenHash": "775428f17f2bb4c0df50cfdee35dc0defa6574e7036e58880a21dfd744931b4f",
+      "status": "pending",
+      "createdAt": "2026-12-16T17:32:24.429Z",
+      "expiresAt": 1797528744429
     }
   ]
 }
