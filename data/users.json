@@ -1279,6 +1279,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T17:07:03.365Z",
       "activatedAt": "2026-12-16T17:09:26.644Z"
+    },
+    {
+      "id": "mt_user_1797448608311_2e603c101eae",
+      "firstName": "Kariba",
+      "lastName": "Orugbani",
+      "fullName": "Kariba Orugbani",
+      "name": "Kariba Orugbani",
+      "email": "karibaorugbani@gmail.com",
+      "phone": "+23408141130455",
+      "username": "SOTYBLOM",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2b41073b6a297dfcd1acaa2dad49e6d2$7b4a496132d8d27be25acd3052e209b91237c5a8e2d9e55b2bf09eb91c498bb11ac7ba2c7139eaecb00dd55d8b6c0c709ae1017c17d1790c29b417fa12e761d9",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797448256380_1e8b748f3d8fe831",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T19:10:38.260Z",
+      "activatedAt": "2026-12-16T19:16:48.311Z"
     }
   ]
 }
