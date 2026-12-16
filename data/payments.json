@@ -1350,12 +1350,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "b08f934ed07d10f97e81b1704a590aaaab75614bf00ee420febc863f431acdca",
       "activation": true,
       "createdAt": "2026-12-11T10:09:31.767Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T10:39:31.000Z"
+      "activationExpiresAt": "2026-12-11T10:39:31.000Z",
+      "supersededAt": "2026-12-16T17:07:14.483Z"
     },
     {
       "id": "mt_1796983814943_794b00def619761a",
@@ -12105,6 +12106,36 @@
       "createdAt": "2026-12-16T16:11:57.688Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-16T16:41:57.000Z"
+    },
+    {
+      "id": "mt_1797440833139_aacd4d3f817d7d43",
+      "registrationId": "ad27a1a9-bfdc-4083-9a62-6bffcd4042a4",
+      "reference": "mt_1797440833139_3b71a52e75",
+      "customerName": "Endurance Joshua",
+      "firstName": "Endurance",
+      "lastName": "Joshua",
+      "email": "joshuaendurance594@gmail.com",
+      "phone": "+23409050304835",
+      "username": "endurance",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7111c2f3c5ca7504173482a0d428bd7e$6c4ba52a87ae502c6304ee522e3b72094c103712f97a51801de05e2bbacc7b5ea8813dd7698cead58510ad640cbf8b271147e2eab340fe74060de4466e9462d7",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0027298815",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "c2771f93f7e0ae7bd5ac1f9871b14b642fe2f910e442604ef684701e1aa2b6a5",
+      "activation": true,
+      "createdAt": "2026-12-16T17:07:14.483Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T17:37:14.000Z"
     }
   ]
 }
