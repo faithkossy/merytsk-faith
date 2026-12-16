@@ -9134,6 +9134,23 @@
       "paymentId": "mt_1797462005471_d1705af20ac97071",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T23:00:07.075Z"
+    },
+    {
+      "id": "6b197b59-7598-4a1c-b046-c166533896bb",
+      "firstName": "Ayileka",
+      "lastName": "okikiola",
+      "fullName": "Ayileka okikiola",
+      "email": "ayilekatoluwanimi20@gmail.com",
+      "phone": "+23409055316325",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "trex706",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ea5028f32f5ebbb673189dcfe000479c$6713f7e294412237c4b1d2d2b010118be9ce04fc15a465788444f3b9bc5037164e582743baa4d456e8c9302f09e45f58e5e070bb39ee8f22546e3648dd80bfb7",
+      "registrationTokenHash": "c7860e14bfd099efd10c5b00a6388d8e6be18edf72e1838cf49e10298673b48e",
+      "status": "pending",
+      "createdAt": "2026-12-16T23:03:25.746Z",
+      "expiresAt": 1797548605746
     }
   ]
 }
