@@ -8251,9 +8251,13 @@
       "referredBy": "Marcco",
       "passwordHash": "scrypt$919974b7d3ca225087955a1d0e877673$34b73fd7587f41eae45d85628fcca11ca39b545d3a35d83c32fe047b3b5d91cd2969c317237ef06fd35dc9030376034b8dd84be802508cdf293e7405b70a1f5e",
       "registrationTokenHash": "c06fcc915c719eef655227f6070bbed72adde9c8232817cacd9c6887af0ac76a",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-16T11:53:23.366Z",
-      "expiresAt": 1797508403366
+      "expiresAt": 1797508403366,
+      "selectedPackage": "creator",
+      "paymentId": "mt_1797422013835_977adf7c323bd588",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-16T11:53:35.281Z"
     }
   ]
 }
