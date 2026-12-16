@@ -1399,6 +1399,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T20:07:04.236Z",
       "activatedAt": "2026-12-16T20:12:02.554Z"
+    },
+    {
+      "id": "mt_user_1797452918311_5c5ec2099444",
+      "firstName": "akinwale Joshua",
+      "lastName": "kayode",
+      "fullName": "akinwale Joshua kayode",
+      "name": "akinwale Joshua kayode",
+      "email": "akinwalejoshua516@gmail.com",
+      "phone": "+23408146164319",
+      "username": "smartecky",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0b8f9d0cf642253d787288deda52185e$1c69094419f3ebdaba2643e54f57cfa3122e41d9eea75d28ffd5ef7b1d0d33d058adee4a20b4583c4b390029c5c73e35d860510e71985cfbfd17aff199f5ccba",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797452631366_c9cc4bcf719692d3",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T20:23:39.558Z",
+      "activatedAt": "2026-12-16T20:28:38.311Z"
     }
   ]
 }
