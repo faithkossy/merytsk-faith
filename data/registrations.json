@@ -8353,6 +8353,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T16:07:13.566Z",
       "expiresAt": 1797523633566
+    },
+    {
+      "id": "a7dd44a3-ce3d-4b4a-aa8b-cc0d9a217454",
+      "firstName": "Happiness",
+      "lastName": "Matthew",
+      "fullName": "Happiness Matthew",
+      "email": "happinessmattew@gmail.com",
+      "phone": "+23408034370387",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "happiness",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7f6d1e95a96230c56d7c80d3b40d5c72$ef8e0f0db8c4d5b825502efa27c7df4a83edf80b70f7865076b3d4d238b882cdc8ce7be53d0ed87abd471ca45ad09e03e52989e7e8a07bba1683af1b32b0b64a",
+      "registrationTokenHash": "cffea0c08bf2b957aac6c4dd866336cebee7c24f2c2bf434333756fef3e6658e",
+      "status": "pending",
+      "createdAt": "2026-12-16T16:07:26.138Z",
+      "expiresAt": 1797523646138
     }
   ]
 }
