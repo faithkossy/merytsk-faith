@@ -1179,6 +1179,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-15T20:54:32.269Z",
       "activatedAt": "2026-12-15T21:11:51.954Z"
+    },
+    {
+      "id": "mt_user_1797407381175_05cd585b292f",
+      "firstName": "David",
+      "lastName": "𝗢𝗹𝗮𝗯𝗼𝗱𝗲",
+      "fullName": "David 𝗢𝗹𝗮𝗯𝗼𝗱𝗲",
+      "name": "David 𝗢𝗹𝗮𝗯𝗼𝗱𝗲",
+      "email": "olabodeolamilekan70@gmail.com",
+      "phone": "+23409151072693",
+      "username": "Amos12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$dc6f519c7098b3570e0d84bfcc725b94$6e626213ef6c320c6622c8a48ffec2138017f21781f927016f8448b6ede557f245f663457fea5f1d8408e731b39e4cbd68594b489732fef93185c4b9c7c095ff",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797405649552_09b789568f8858dd",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T07:20:43.998Z",
+      "activatedAt": "2026-12-16T07:49:41.175Z"
     }
   ]
 }
