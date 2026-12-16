@@ -8973,6 +8973,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T21:41:19.162Z",
       "activatedAt": "2026-12-16T21:44:02.654Z"
+    },
+    {
+      "id": "9b5f2188-3ed2-4310-ad30-41791cc2779e",
+      "firstName": "Evelyn",
+      "lastName": "Alex",
+      "fullName": "Evelyn Alex",
+      "email": "evelynalex263@gmail.c",
+      "phone": "+23407011080227",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Evelyn",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$05127b23f7a4bf636ff53ff12fa1c8a8$e540e34e7300ed5be6f08b3402ab4de0ac2612215813d02f7ef18066e99f96fd3c91bd453b71e9fc98f457420f973c8a4ac0ab4b16262b517e4b4ca8d20018e9",
+      "registrationTokenHash": "625b735965707e2623fb56f9ed89be0dbbce970a2c3f857de24c0a3d7555915a",
+      "status": "pending",
+      "createdAt": "2026-12-16T21:45:36.564Z",
+      "expiresAt": 1797543936564
     }
   ]
 }
