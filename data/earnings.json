@@ -5305,10 +5305,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-16T19:39:12.535Z"
+        },
+        {
+          "id": "earn_recommendation_1797449904878_pynbd60dmp",
+          "reference": "recommendation_2026-12-16_2026-12-16-product-105-134",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-16T19:39:18.360Z"
         }
       ],
-      "total": 3150,
-      "updatedAt": "2026-12-16T19:39:12.535Z"
+      "total": 4200,
+      "updatedAt": "2026-12-16T19:39:18.360Z"
     }
   }
 }
