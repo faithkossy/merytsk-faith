@@ -8798,6 +8798,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T20:08:00.126Z",
       "activatedAt": "2026-12-16T20:12:02.554Z"
+    },
+    {
+      "id": "c445af6a-e564-4ae2-aeb9-1059ce5fb77c",
+      "firstName": "Aneesha",
+      "lastName": "Haruna",
+      "fullName": "Aneesha Haruna",
+      "email": "aneeshaharuna@gmail.com",
+      "phone": "+23408129923515",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "aneesha001",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6f9ae676b12f2494ca2e90dd14147443$e01280d7c4f87cd40f88e3e8e79a9fb6a16fb7af922e949f7a187b76481cc307242e677f899b83beeb227b67a69fc7780467aaa5c6235283572c665bbc8b8146",
+      "registrationTokenHash": "e76a18e40453758c0f13d05cbcd3b3f010ed14dd94e55d2af844c40c1174e0da",
+      "status": "pending",
+      "createdAt": "2026-12-16T20:21:45.100Z",
+      "expiresAt": 1797538905100
     }
   ]
 }
