@@ -8859,6 +8859,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T20:39:38.856Z",
       "activatedAt": "2026-12-16T20:40:24.289Z"
+    },
+    {
+      "id": "ead63880-4785-49c0-8464-7aa9db805331",
+      "firstName": "Dorathy",
+      "lastName": "Danlami",
+      "fullName": "Dorathy Danlami",
+      "email": "dorapett21@gmail.com",
+      "phone": "+23409064446639",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Dorathydan",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d17b30b666f55732bf4fbf5cdc63a3cc$d78bd5c1976b81a13ac7473861ca7d3eed004ee5b0230a5bfac604738c7fc52fee831a81b7a5ccb53800689478fd1310aa131708611a3c9f7fe59272d6665fd3",
+      "registrationTokenHash": "ff2778f2cb5e68ebad76fcd61f0f128a8c5b6c99e41be07993b7b05d1e0bc35b",
+      "status": "pending",
+      "createdAt": "2026-12-16T20:53:08.151Z",
+      "expiresAt": 1797540788151
     }
   ]
 }
