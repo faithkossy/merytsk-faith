@@ -1379,6 +1379,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T20:01:26.454Z",
       "activatedAt": "2026-12-16T20:04:55.607Z"
+    },
+    {
+      "id": "mt_user_1797451922555_0b5c1b650c89",
+      "firstName": "Mercy",
+      "lastName": "Okafor",
+      "fullName": "Mercy Okafor",
+      "name": "Mercy Okafor",
+      "email": "mercyofgodmercy800@gmail.com",
+      "phone": "+23408035915600",
+      "username": "mercyofGod",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a52f44a73c8931e9c6c0675da4e7f77c$ad2e2f8c0107f12c057100083cc3bf86b92831549f536728c31cbf88aca53ef83c3db7209c22de3b1cdcfb9139480156372e9aa17571e42bb30eeac0ae1b26a8",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797451678828_09d6ab2fc8dbf524",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T20:07:04.236Z",
+      "activatedAt": "2026-12-16T20:12:02.554Z"
     }
   ]
 }
