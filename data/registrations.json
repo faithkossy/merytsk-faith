@@ -8134,6 +8134,23 @@
       "paymentId": "mt_1797395757230_0a9c0208ecfabd61",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T04:35:58.464Z"
+    },
+    {
+      "id": "1c88ae05-ad39-4f19-a034-3a0961a1dc60",
+      "firstName": "San",
+      "lastName": "Adw",
+      "fullName": "San Adw",
+      "email": "samaul3@gmail.com",
+      "phone": "+23407095616556",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ade2",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$01203622f6396892db2d6642c6e46d97$10b82f924ffcbc9b1e27c5780bafb8e2fc713094d21749941d7780ef3abbbdaf6b65b07c66681a9004a83aefcbf2eab445472869e100fc7fed8e69cc25a3c8b3",
+      "registrationTokenHash": "b1ad08ce69b8c3e15601b6b63b9d6992bd89eff04471e6dbc703a80548c81925",
+      "status": "pending",
+      "createdAt": "2026-12-16T04:59:43.375Z",
+      "expiresAt": 1797483583375
     }
   ]
 }
