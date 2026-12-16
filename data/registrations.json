@@ -8216,6 +8216,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T07:59:53.111Z",
       "activatedAt": "2026-12-16T08:02:04.256Z"
+    },
+    {
+      "id": "9e69dc0c-b390-4906-8c14-20a0d1de5e67",
+      "firstName": "Hamzat",
+      "lastName": "AbdulRasheed",
+      "fullName": "Hamzat AbdulRasheed",
+      "email": "hamzatabdulrasheed13@gmail.com",
+      "phone": "+23409169614294",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Hamzyking",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d02b835b961e0368d46ce3dfe44e7736$74422a4f6e8ff87c6d0b95a66f78b564712d2440cf6c4ea99c80bf21cea381cb08978b5827f791591b85417ff341ef40fa487dfe48a474edd5df4ffeed9bb1fb",
+      "registrationTokenHash": "681da9b47bdabbc338cb65809f84fb48b4139bd09a8b1d500f98a91ef9d1e1dd",
+      "status": "pending",
+      "createdAt": "2026-12-16T08:33:10.275Z",
+      "expiresAt": 1797496390275
     }
   ]
 }
