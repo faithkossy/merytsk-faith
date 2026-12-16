@@ -8319,6 +8319,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-16T14:17:13.423Z",
       "activatedAt": "2026-12-16T14:18:14.456Z"
+    },
+    {
+      "id": "45ca424c-3015-422b-81e1-d850d750b091",
+      "firstName": "chibuike",
+      "lastName": "Elijah",
+      "fullName": "chibuike Elijah",
+      "email": "emmanuelchidebera26@gmail.com",
+      "phone": "+23408140180256",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "dorimemone",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$875a01852b703873c02cf0c44d473891$3b08e9d7e12f52114e1db9f965f7fcb96b595f73f4f6502beb0c2bd196476897c09dcc14736d222540e6fc56746bdd93cbda2d29817e2e9eaa921f882f3ad09f",
+      "registrationTokenHash": "3d9d6edc73c76f22c0389ea6859a2826da89e60744c70eb0be8f93816dc973ed",
+      "status": "pending",
+      "createdAt": "2026-12-16T14:29:03.201Z",
+      "expiresAt": 1797517743201
     }
   ]
 }
