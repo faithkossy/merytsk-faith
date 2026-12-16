@@ -1219,6 +1219,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T07:59:23.474Z",
       "activatedAt": "2026-12-16T08:02:04.256Z"
+    },
+    {
+      "id": "mt_user_1797425001529_abc46a530ed4",
+      "firstName": "Chisom",
+      "lastName": "Stella",
+      "fullName": "Chisom Stella",
+      "name": "Chisom Stella",
+      "email": "chisomstella732@gmail.com",
+      "phone": "+23407026961573",
+      "username": "chisom",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$517dd87c4c285832a0ee7b2ff6bbc6a4$c0ee8f62e9b6f1247d9f6027b357afb067fe95d478c9a0a6c7635a7fd03a548365a73b46df056c01f6f902176b11a32ed3c0f3ea4f676f2508af15f0cd659d1f",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797423281164_6190981c488430db",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T12:14:05.912Z",
+      "activatedAt": "2026-12-16T12:43:21.529Z"
     }
   ]
 }
