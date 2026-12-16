@@ -1299,6 +1299,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T19:10:38.260Z",
       "activatedAt": "2026-12-16T19:16:48.311Z"
+    },
+    {
+      "id": "mt_user_1797449709309_cc80918cf7e8",
+      "firstName": "Maminawaji",
+      "lastName": "Samuel Augustus",
+      "fullName": "Maminawaji Samuel Augustus",
+      "name": "Maminawaji Samuel Augustus",
+      "email": "maminawaji247@gmail.com",
+      "phone": "+23409135079994",
+      "username": "Maminawaji",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4a8e648bfacf72bf1651d2c756fa2a67$ec1af2ecffad1c83db296e0403442dffa104fbb44cb31de2554c3d82860d9358de8b60bc80e8436bd5ee18a36a9b5762e4b210c4cc393b07650e09efbdc5aa1a",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797449468414_407cbf69e947be39",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T19:31:02.498Z",
+      "activatedAt": "2026-12-16T19:35:09.309Z"
     }
   ]
 }
