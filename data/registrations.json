@@ -8336,6 +8336,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T14:29:03.201Z",
       "expiresAt": 1797517743201
+    },
+    {
+      "id": "9e2a6da8-dcb9-4312-84a5-6dec29eeb9ea",
+      "firstName": "DUKE",
+      "lastName": "OBI",
+      "fullName": "DUKE OBI",
+      "email": "gobi87136@gmail.com",
+      "phone": "+23408077779006",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "obid57621",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$2220ccc1a53f582fedb600b7283419fc$697c4b6e2742128a133e7e8f85d61695f755b95d35c1cca9b475b49c6dfaa62a1a4c9e44ef9cabca65a0c5794b97c0d26277cc75ca46fe31916d739b4683ba5b",
+      "registrationTokenHash": "cdf53e9c92c2b275f99f4ea228fce1e903db456c318a69f2d756f3892c432ee7",
+      "status": "pending",
+      "createdAt": "2026-12-16T16:07:13.566Z",
+      "expiresAt": 1797523633566
     }
   ]
 }
