@@ -8711,6 +8711,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T19:54:05.659Z",
       "expiresAt": 1797537245659
+    },
+    {
+      "id": "08f378da-60a7-4a87-a4a1-c6dde9bf7d22",
+      "firstName": "Ogunwale",
+      "lastName": "Mayowa",
+      "fullName": "Ogunwale Mayowa",
+      "email": "ogunwalemayowa47@gmail.com",
+      "phone": "+23409160170332",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mayor",
+      "referredBy": "Adewealth",
+      "passwordHash": "scrypt$280837b723e91d1523cfea227574d56d$96ff1117f8391867e17ac07171005b552ffa9862793470c23eefe99509028b52eb1aaeead170ef4c0e2b9848594bfaa57fea481901bd8fbb8f6b222d11b93e6e",
+      "registrationTokenHash": "9bbc458df4c784949dfc28afe5cf1875ae8d38636e02c94c4da2a075cd4b8e0e",
+      "status": "pending",
+      "createdAt": "2026-12-16T19:55:02.285Z",
+      "expiresAt": 1797537302285
     }
   ]
 }
