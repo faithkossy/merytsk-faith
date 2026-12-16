@@ -1359,6 +1359,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T19:56:06.465Z",
       "activatedAt": "2026-12-16T19:58:41.086Z"
+    },
+    {
+      "id": "mt_user_1797451495608_c3c72f232c0d",
+      "firstName": "Fanen",
+      "lastName": "Fatyto",
+      "fullName": "Fanen Fatyto",
+      "name": "Fanen Fatyto",
+      "email": "fatytofanen01@gmail.com",
+      "phone": "+23408104721647",
+      "username": "Fatyto0111",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d39f935b92e844a1c0e6253a580c38f9$ae6a2fd9ac3c5ec1a2557f8a3253cce92a721fbb02e991048cd15fd946b30aac888993fb3da2ddf771d94ae9f706d59fa847a4a3950e869e95f22f67377a43ef",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797451292419_d19ff98757e41a0a",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-16T20:01:26.454Z",
+      "activatedAt": "2026-12-16T20:04:55.607Z"
     }
   ]
 }
