@@ -1699,6 +1699,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-17T11:39:07.152Z",
       "activatedAt": "2026-12-17T11:42:48.243Z"
+    },
+    {
+      "id": "mt_user_1797510682656_16e0714cb509",
+      "firstName": "Amadi",
+      "lastName": "Regina",
+      "fullName": "Amadi Regina",
+      "name": "Amadi Regina",
+      "email": "destinyamadi879@gmail.com",
+      "phone": "+23408164287220",
+      "username": "destinyfun",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$15e1a323cb7eb25bc8fbdcb9c2fa9e55$21699c9e342d381f7c9357526b764e30e72d6f1bd5f3d22e3b1f27f8e7738e3475d61388f191ecc42226def316d2b9e46d6fa9c096699e11a081913fa437f40a",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797510599389_909963dd6d014488",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-17T12:29:51.341Z",
+      "activatedAt": "2026-12-17T12:31:22.656Z"
     }
   ]
 }
