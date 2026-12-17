@@ -9767,6 +9767,23 @@
       "paymentId": "mt_1797527324318_a3e7a8ac9386e020",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T17:08:45.351Z"
+    },
+    {
+      "id": "c857d8a4-f80b-457f-9961-56eaef193c99",
+      "firstName": "Muhammed",
+      "lastName": "Shefiyat",
+      "fullName": "Muhammed Shefiyat",
+      "email": "muhammedshefiyat6@gmail.com",
+      "phone": "+23408108090951",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "shefiyat",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4df90a2ece46f7225e013271f164cab7$ed809da8c0f497f19dcb6bda794c94e3b021a18c97abbf6855cca8beb0210132719d384eaf0308fad004ccb7dd5745c7e7841ac5ac609cedb44cb3392ef6b154",
+      "registrationTokenHash": "e107c85bd1c9d36a7410a44cd90bcfbddc31fee56ab4d46ecfd7c42b61236667",
+      "status": "pending",
+      "createdAt": "2026-12-17T17:22:42.326Z",
+      "expiresAt": 1797614562326
     }
   ]
 }
