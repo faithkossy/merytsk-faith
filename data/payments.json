@@ -14379,6 +14379,36 @@
       "createdAt": "2026-12-17T20:54:40.379Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-17T21:24:40.000Z"
+    },
+    {
+      "id": "mt_1797542890921_098e7db5f09391d1",
+      "registrationId": "71a9dd3e-d370-4fb1-8e24-395d2485f727",
+      "reference": "mt_1797542890922_dc2109b5f6",
+      "customerName": "Israel Emokiniovo",
+      "firstName": "Israel",
+      "lastName": "Emokiniovo",
+      "email": "daviddavidafure@gmail.com",
+      "phone": "+23407016929650",
+      "username": "Israel",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d13a85c1e02727d46cb0aa675a275c90$3a08e9b62778dcd760d8c6e0823c3a3201e4b85ae075c8dfc28037b4000ac2df87d021aef9860cafb7b88558379d277f8e2e3c2d86997ab723e625221724e08a",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1140751492",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "121a610733fdff1db037cd9acd229eb2e45d1e72a85939fe4686636a7bd5d9fd",
+      "activation": true,
+      "createdAt": "2026-12-17T21:28:12.593Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-17T21:58:12.000Z"
     }
   ]
 }
