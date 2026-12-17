@@ -1779,6 +1779,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-17T15:12:17.767Z",
       "activatedAt": "2026-12-17T15:32:51.469Z"
+    },
+    {
+      "id": "mt_user_1797523362811_dcce17f99e3f",
+      "firstName": "Kenny",
+      "lastName": "black",
+      "fullName": "Kenny black",
+      "name": "Kenny black",
+      "email": "kennyblack4010476@gmail.com",
+      "phone": "+23407026056266",
+      "username": "kennyblack",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3e31a810ed5f83cb261a48b3835f304a$5b1daf3d9588ef7287fce13bff6dbe4069dae27ac5c374cb330e439a8c36682190d1f7581159780ac57c7c6fd694ef49ac47ba777e1d3c78d2f5a5012c089d05",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797523241900_706a139aa6765520",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-17T07:53:32.948Z",
+      "activatedAt": "2026-12-17T16:02:42.811Z"
     }
   ]
 }
