@@ -9992,6 +9992,23 @@
       "paymentId": "mt_1797539362522_7fc922c1e0c686c0",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T20:29:24.116Z"
+    },
+    {
+      "id": "5ffbb263-666f-48c0-962c-d0821e310b29",
+      "firstName": "Mubarakat",
+      "lastName": "Adejoke",
+      "fullName": "Mubarakat Adejoke",
+      "email": "ellatalksmoney@gmail.com",
+      "phone": "+23407065330909",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bosco51",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0e371b520896ce1bbf24d8e857327222$37c5ed578aa1d461a6aa7ce2db8737eee3bb1f5d1444b70bc702d613747ac29ebb9b71a12dc40b5a3d7865213837b3b353f6c48d7e6f8cb15a1e4e337ccf6d34",
+      "registrationTokenHash": "3edec0538af7b18a6ff6572f9042fc7518f62c700090426ff3d22dbe06d73722",
+      "status": "pending",
+      "createdAt": "2026-12-17T20:33:29.285Z",
+      "expiresAt": 1797626009285
     }
   ]
 }
