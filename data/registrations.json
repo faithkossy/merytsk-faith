@@ -9848,6 +9848,23 @@
       "paymentId": "mt_1797532057850_a3318ace011e1b0c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T18:27:38.938Z"
+    },
+    {
+      "id": "97e35b7f-abec-469d-9635-47a5336d5ba1",
+      "firstName": "Isaiah",
+      "lastName": "Jonathan",
+      "fullName": "Isaiah Jonathan",
+      "email": "jonathanngbede21@gmail.com",
+      "phone": "+23407075282431",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Zion",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4b643c227e324f5487db985f2bdd58bd$2e3bbc4094407ca8e12d87af68f3ac6498a058c2cf3197a79a92003037f53b1da61fc46db9b94b97dc4f695f698a7270ab93b2b21db59e657a52180f6707770d",
+      "registrationTokenHash": "774dd96105bf7081453e2242627d0abef5fbbbf08c3692079c7def20a9f5cae3",
+      "status": "pending",
+      "createdAt": "2026-12-17T18:33:25.891Z",
+      "expiresAt": 1797618805891
     }
   ]
 }
