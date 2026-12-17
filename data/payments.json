@@ -7661,12 +7661,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "84d6919d095d91b21f5745726ec07e8a5c7ad672465e57c3a673674dd8c5b745",
       "activation": true,
       "createdAt": "2026-12-11T22:27:01.373Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T22:57:01.000Z"
+      "activationExpiresAt": "2026-12-11T22:57:01.000Z",
+      "supersededAt": "2026-12-17T19:12:50.698Z"
     },
     {
       "id": "mt_1797028419191_9c8d32c55559c0ea",
@@ -14075,6 +14076,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 550000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797534769524_558b198d849fff6d",
+      "registrationId": "6e678c33-ba91-4776-a54d-ffedddc7b506",
+      "reference": "mt_1797534769524_66fdd60986",
+      "customerName": "Godswill Osim",
+      "firstName": "Godswill",
+      "lastName": "Osim",
+      "email": "gosim9815@gmail.com",
+      "phone": "+23408025517040",
+      "username": "Godswill12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$da56a17b5aaccee8c325e6f34a141d11$4a8e206f021ab2ee53a4e47ecdbe982080204990e5af1ad32f3810ccf30d68ea43e79f846efa8aa3658af4ead5a7a4b3e234c974fd97cf00805ba259c57746dd",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2561369266",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "5d2ba633a2821ffaeb7f5603fc9407c968ccfa7a5afbf0f22d47a38d43ffeba6",
+      "activation": true,
+      "createdAt": "2026-12-17T19:12:50.698Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-17T19:42:50.000Z"
     }
   ]
 }
