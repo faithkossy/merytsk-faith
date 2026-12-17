@@ -1879,6 +1879,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-17T18:33:25.891Z",
       "activatedAt": "2026-12-17T18:35:03.289Z"
+    },
+    {
+      "id": "mt_user_1797543058566_642e64a27003",
+      "firstName": "Israel",
+      "lastName": "Emokiniovo",
+      "fullName": "Israel Emokiniovo",
+      "name": "Israel Emokiniovo",
+      "email": "daviddavidafure@gmail.com",
+      "phone": "+23407016929650",
+      "username": "Israel",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d13a85c1e02727d46cb0aa675a275c90$3a08e9b62778dcd760d8c6e0823c3a3201e4b85ae075c8dfc28037b4000ac2df87d021aef9860cafb7b88558379d277f8e2e3c2d86997ab723e625221724e08a",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797542890921_098e7db5f09391d1",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-17T21:27:41.312Z",
+      "activatedAt": "2026-12-17T21:30:58.566Z"
     }
   ]
 }
