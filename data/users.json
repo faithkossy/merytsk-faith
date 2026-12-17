@@ -1799,6 +1799,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-17T07:53:32.948Z",
       "activatedAt": "2026-12-17T16:02:42.811Z"
+    },
+    {
+      "id": "mt_user_1797523759314_ea5c3eac1b1c",
+      "firstName": "Emmanuel",
+      "lastName": "Abraham",
+      "fullName": "Emmanuel Abraham",
+      "name": "Emmanuel Abraham",
+      "email": "mt4695863@gmail.com",
+      "phone": "+23409127095310",
+      "username": "Emmanuel",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$eb7e10cb51ef49e5503e2533831c5b48$ddfae62faa047f0528dd6fca556f2217510329a0abb4e2d39a2d43202c51b76933fc662da52cfb1a72c75124c7975f34661008e8900830261da41ad86f89d991",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797523662125_0243fa7330517496",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-17T16:07:23.334Z",
+      "activatedAt": "2026-12-17T16:09:19.314Z"
     }
   ]
 }
