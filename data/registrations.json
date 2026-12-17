@@ -9173,6 +9173,23 @@
       "paymentId": "mt_1797467003444_5ce37bea6c1da46c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T00:23:25.264Z"
+    },
+    {
+      "id": "39649e4a-4c44-47f0-b842-1a51d52aa713",
+      "firstName": "Junior",
+      "lastName": "Igwejonah",
+      "fullName": "Junior Igwejonah",
+      "email": "ogbokuti@gmail.com",
+      "phone": "+23407037837982",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "juniorkuti",
+      "referredBy": "",
+      "passwordHash": "scrypt$788956754fe2f2850a82b8bc506f9351$fe0d9b13a56081fb335f3567ee94c905787cf41ab68d1a95b2914f503fe0cb5ca6be817936c669e2b53f7b4d1a0dcfb7029094c5274fcfbe686d51da5c06c7be",
+      "registrationTokenHash": "93cdf841e2b4c79cd9ddd63b4fec79d14c9587a1614176044a13b95d02763c21",
+      "status": "pending",
+      "createdAt": "2026-12-17T04:34:05.341Z",
+      "expiresAt": 1797568445341
     }
   ]
 }
