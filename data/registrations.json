@@ -10055,6 +10055,23 @@
       "paymentId": "mt_1797539712932_7a96821b6a6b57c2",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T20:35:14.112Z"
+    },
+    {
+      "id": "c7951b34-3af9-42d5-8b21-f747cbd41e77",
+      "firstName": "Gabriel",
+      "lastName": "Samuel",
+      "fullName": "Gabriel Samuel",
+      "email": "ogcash07080@gmail.com",
+      "phone": "+23409073840805",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Samuel090",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8243f1cace042c1c28b0da980842f393$5d37c2e71af828fff630b331803d8a47073159441d99719946bc208cdc59bbec2ad0281e306f3b17b9b8bac93c054ee1dc5ea2fcd6e28dc8148fda25c7078f9e",
+      "registrationTokenHash": "c1242a500a9a9d1cc81c08e0cba663f6c2ff0ebcfda97d1ecfc5862bc6820aff",
+      "status": "pending",
+      "createdAt": "2026-12-17T20:54:20.270Z",
+      "expiresAt": 1797627260270
     }
   ]
 }
