@@ -9708,6 +9708,23 @@
       "paymentId": "mt_1797524218958_3f5df1d92fe2229f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T16:17:00.218Z"
+    },
+    {
+      "id": "a59cc8aa-6512-43e2-9da0-5064cc98bed6",
+      "firstName": "Ciaran",
+      "lastName": "Pappy",
+      "fullName": "Ciaran Pappy",
+      "email": "davidpappy602@gmail.com",
+      "phone": "+23407033502515",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Davidpapp",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5d2adcd72fcd818240e02fd06cd7f517$5f6097ffbcbee54c0b03b3b2cff21bf465d700120a303a86fefe61149c8f3eb4aa8252e948342b59d4419fc740cd2bff0e0c21b92ccb9e40be51afef4e66e99c",
+      "registrationTokenHash": "dec965f29aa66b1c5576383e2652d3e471fbf3eeb4c617321a4a254149fda7f1",
+      "status": "pending",
+      "createdAt": "2026-12-17T16:59:18.653Z",
+      "expiresAt": 1797613158653
     }
   ]
 }
