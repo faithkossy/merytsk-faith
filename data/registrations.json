@@ -9746,6 +9746,23 @@
       "status": "pending",
       "createdAt": "2026-12-17T16:59:42.399Z",
       "expiresAt": 1797613182399
+    },
+    {
+      "id": "515278b4-6780-4580-9056-97b940e4ca17",
+      "firstName": "Abiodun",
+      "lastName": "Godstime",
+      "fullName": "Abiodun Godstime",
+      "email": "godstimeabiodun498@gmail.com",
+      "phone": "+23408076089246",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Godstime",
+      "referredBy": "Youngmall",
+      "passwordHash": "scrypt$99af0aef31d21ae0d817e49c303f2fb9$49769db05c8045b5b2b3311b24f7b94ccbc6b3deaaab9efc08396c1b39ebf91d8b64a5c81d93c8a10bcca5b899a7ea24763f60ccb1546de16b65a0d61c25d3a2",
+      "registrationTokenHash": "fce57da2274107708cce9b6314471e53e3f5ce93e5d538d42a31a62814dd6da0",
+      "status": "pending",
+      "createdAt": "2026-12-17T17:07:33.228Z",
+      "expiresAt": 1797613653228
     }
   ]
 }
