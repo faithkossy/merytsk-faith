@@ -10009,6 +10009,23 @@
       "status": "pending",
       "createdAt": "2026-12-17T20:33:29.285Z",
       "expiresAt": 1797626009285
+    },
+    {
+      "id": "18129bc0-0546-4ab0-8ba5-3d7af142be4f",
+      "firstName": "IKENYE",
+      "lastName": "MICHAEL",
+      "fullName": "IKENYE MICHAEL",
+      "email": "michaelgodwine2@gmail.com",
+      "phone": "+23408165030014",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Michael002",
+      "referredBy": "Michael",
+      "passwordHash": "scrypt$8abc9f1ba31ff5fe857658cc226cb0b9$ef019489c5c180a4a64d9448d2c898449a9a1d598757e32e9d1422464894cfaa9da99c1f58e0ac9f2d8b98dc70f34bd64b8d09f37d4727b4bf7240b4bb7e0620",
+      "registrationTokenHash": "8e362b331d57ab7576e34216120052e9439d8a8116f668e0277ac254e3515d4f",
+      "status": "pending",
+      "createdAt": "2026-12-17T20:33:45.621Z",
+      "expiresAt": 1797626025621
     }
   ]
 }
