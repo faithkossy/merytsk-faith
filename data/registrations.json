@@ -9950,6 +9950,23 @@
       "paymentId": "mt_1797537149154_1ab8da3daecee097",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T19:52:30.381Z"
+    },
+    {
+      "id": "29de98df-c71b-4b33-b5f7-596fa9ef25eb",
+      "firstName": "Beatrice",
+      "lastName": "Bongnwi",
+      "fullName": "Beatrice Bongnwi",
+      "email": "bbfine78@gmail.com",
+      "phone": "+23407082405803",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Jesusbaby",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b30ff0597cd9ff790aa5acc39a995740$96023ff173f245cb7fd0d9f1866cc79efdfbe403947dc809b855c3968c1b80581d89721f46290e07b93ba1e922b98f21a9b7d9939bdc122617969debc644f5db",
+      "registrationTokenHash": "544d09a4139633112b78bb29e95fcc3291222c33dcf80fcb14058721f911947c",
+      "status": "pending",
+      "createdAt": "2026-12-17T20:15:58.140Z",
+      "expiresAt": 1797624958140
     }
   ]
 }
