@@ -1659,6 +1659,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-17T11:12:15.565Z",
       "activatedAt": "2026-12-17T11:15:03.501Z"
+    },
+    {
+      "id": "mt_user_1797507096352_1025bef68c5b",
+      "firstName": "Diane",
+      "lastName": "Awotula",
+      "fullName": "Diane Awotula",
+      "name": "Diane Awotula",
+      "email": "dianeawotula180@gmail.com",
+      "phone": "+23408052227989",
+      "username": "Diane",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6b519c5834a3c478f4bf0858ab3548bd$2f54d241e0243fd4c4fdd07c4fec58ee0cb75a95183ea95eece7d240d013dc14833ef83f3d2870c8e2deedbdb29404b11e5afd43478e96b3897f2f52ce37be30",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797507033232_8e6728ba15cb1808",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-17T11:30:23.130Z",
+      "activatedAt": "2026-12-17T11:31:36.352Z"
     }
   ]
 }
