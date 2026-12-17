@@ -1899,6 +1899,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-17T21:27:41.312Z",
       "activatedAt": "2026-12-17T21:30:58.566Z"
+    },
+    {
+      "id": "mt_user_1797547496379_7cee2cad3eae",
+      "firstName": "Godswill",
+      "lastName": "Osim",
+      "fullName": "Godswill Osim",
+      "name": "Godswill Osim",
+      "email": "gosim9815@gmail.com",
+      "phone": "+23408025517040",
+      "username": "Godswill12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$da56a17b5aaccee8c325e6f34a141d11$4a8e206f021ab2ee53a4e47ecdbe982080204990e5af1ad32f3810ccf30d68ea43e79f846efa8aa3658af4ead5a7a4b3e234c974fd97cf00805ba259c57746dd",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797547421431_8951c9c8e9079b35",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-17T19:12:38.487Z",
+      "activatedAt": "2026-12-17T22:44:56.379Z"
     }
   ]
 }
