@@ -9929,6 +9929,23 @@
       "paymentId": "mt_1797534913249_c0eea55605bd747c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T19:15:14.473Z"
+    },
+    {
+      "id": "3fd6063c-897b-47ba-b202-fba9b7459deb",
+      "firstName": "Okode",
+      "lastName": "Anointing",
+      "fullName": "Okode Anointing",
+      "email": "anointingokode@gmail.com",
+      "phone": "+23409122989790",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "pretty",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0b8045a10bd07c0bef1748cb736f7b63$2e097269d7d24ec042ddbe9b311bc846b67ae50668fb8e9e8793204fb0b01f967b4ea5ffedc10d0a7b6d726a6298657d3e56c82646029ce52bbef1d7997ff1cd",
+      "registrationTokenHash": "0ff21a8479e615060a27d171a82f4342ab03807884db5d3798a762597eb35342",
+      "status": "pending",
+      "createdAt": "2026-12-17T19:51:58.567Z",
+      "expiresAt": 1797623518567
     }
   ]
 }
