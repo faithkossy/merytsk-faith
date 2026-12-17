@@ -10098,6 +10098,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T21:28:12.593Z",
       "activatedAt": "2026-12-17T21:30:58.566Z"
+    },
+    {
+      "id": "06a48093-6b32-43a0-b0b8-6450750b440f",
+      "firstName": "Murtala",
+      "lastName": "Ibrahim",
+      "fullName": "Murtala Ibrahim",
+      "email": "murtalaibrahim4460@gmail.com",
+      "phone": "+23409165184460",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Murty",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$cd9e3802aed4afc5cab912effb1bd4af$7aff13d12167f5353d5f50eccc446c5c2bdcc678c372a4a6208fefa10662485857087e4620e49fb311152594960103c3e9529175570cc65bdb8d2d68f79c02f8",
+      "registrationTokenHash": "9ee1486cfcd8ac61006a673ab8f73ec7c4d5a24d490dbf088775404a89f1795e",
+      "status": "pending",
+      "createdAt": "2026-12-17T21:37:14.654Z",
+      "expiresAt": 1797629834654
     }
   ]
 }
