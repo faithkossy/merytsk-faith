@@ -9378,6 +9378,23 @@
       "paymentId": "mt_1797504282674_6a57b43e64e2f878",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T10:44:43.688Z"
+    },
+    {
+      "id": "d394541b-338f-4f3b-be2d-0dcbbb2b84ef",
+      "firstName": "Kingsley",
+      "lastName": "Obi",
+      "fullName": "Kingsley Obi",
+      "email": "obig57621@gmail.com",
+      "phone": "+23409056727301",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "obi",
+      "referredBy": "obid57621",
+      "passwordHash": "scrypt$77742a70afe3263804c9bc490e5fe146$a74d21d17a9dc976097efbf227f741b2049ffeeb41599ed506553da6600ff0414fbfec814866dcb98cb12b51b7f5730e7a03d4e614fcc35eb0a7e8f6d501e593",
+      "registrationTokenHash": "156afd5be9d6fddd5fbeda2e7fdb9a566a4c52192b856fc227af6a5b0c3e526c",
+      "status": "pending",
+      "createdAt": "2026-12-17T10:50:17.773Z",
+      "expiresAt": 1797591017773
     }
   ]
 }
