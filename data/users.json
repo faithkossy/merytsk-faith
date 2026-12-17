@@ -1759,6 +1759,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-17T13:14:22.155Z",
       "activatedAt": "2026-12-17T13:15:45.062Z"
+    },
+    {
+      "id": "mt_user_1797521571469_d25cde2c12d8",
+      "firstName": "Shaka",
+      "lastName": "Umaru",
+      "fullName": "Shaka Umaru",
+      "name": "Shaka Umaru",
+      "email": "umarushaka5@gmail.com",
+      "phone": "+23423491362868",
+      "username": "Youngmall",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$81c5a014be184f9fb14e30f9f6019d22$dcb5e24a0bc992c5f40e78a5b98dac2cd4e8feba998e7355dcf66044d208fe3f7fd52c830068628700a5ea57fba7676e5654899c5e3b3c280faa650e7a685e58",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797520368639_113f62e3f88b6961",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-17T15:12:17.767Z",
+      "activatedAt": "2026-12-17T15:32:51.469Z"
     }
   ]
 }
