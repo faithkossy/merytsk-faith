@@ -6799,10 +6799,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-17T18:37:29.708Z"
+        },
+        {
+          "id": "earn_upload_1797565259162_rl635yzyvi",
+          "reference": "upload_2026-12-18_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-17T18:41:58.429Z"
         }
       ],
-      "total": 1050,
-      "updatedAt": "2026-12-17T18:37:29.708Z"
+      "total": 2140,
+      "updatedAt": "2026-12-17T18:41:58.429Z"
     }
   }
 }
