@@ -9806,6 +9806,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T18:16:42.315Z",
       "activatedAt": "2026-12-17T18:19:31.089Z"
+    },
+    {
+      "id": "e8be3f4e-dcc0-4d7a-bfbf-a7ee3ca7f374",
+      "firstName": "God's favour",
+      "lastName": "Purity",
+      "fullName": "God's favour Purity",
+      "email": "onyebuchifavour530@gmail.com",
+      "phone": "+23407081321642",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Godsfavour",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ae8f1bafc99de829eb8e65f3f9c04bdc$f39739acbd74e6c486f42fe26a4b27139368716655d25b2cb4972cfa20801127eca15edb1ab6c9b12ea16c8a8223ebb6ab47e21b5c120b3f2998bb8fb8706fe1",
+      "registrationTokenHash": "7805798a9c9b20532d0765ff1411d20ccde48abe395a624982ddadb95c705ae6",
+      "status": "pending",
+      "createdAt": "2026-12-17T18:20:39.252Z",
+      "expiresAt": 1797618039252
     }
   ]
 }
