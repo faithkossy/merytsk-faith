@@ -9971,6 +9971,23 @@
       "paymentId": "mt_1797538588735_3d28c888bcab3cb1",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T20:16:29.767Z"
+    },
+    {
+      "id": "de9f9e5d-e7a7-4339-9f5b-bbd799625abf",
+      "firstName": "IKENYE",
+      "lastName": "MICHAEL",
+      "fullName": "IKENYE MICHAEL",
+      "email": "michaelgodwine1@gmail.com",
+      "phone": "+23408165030014",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ikenye002",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b5c3d691798783c8393fa617741b9e30$45119e444f739b88cc4ad53e89e3ffc7ff79ee0fb93c089a1bf8a8cc74c061749db9948d9bddbf24a19596020f55e5ce50d9bfafce85b3e58ed1983c1430b899",
+      "registrationTokenHash": "6341568422675e5afc1e8f10d5c41b1277b68120d9a0ffbbe387a7a53857ccaa",
+      "status": "pending",
+      "createdAt": "2026-12-17T20:28:54.047Z",
+      "expiresAt": 1797625734047
     }
   ]
 }
