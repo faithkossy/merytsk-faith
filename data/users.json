@@ -1819,6 +1819,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-17T16:07:23.334Z",
       "activatedAt": "2026-12-17T16:09:19.314Z"
+    },
+    {
+      "id": "mt_user_1797524004956_b0fc63791cd0",
+      "firstName": "Emmanuel",
+      "lastName": "Bassey",
+      "fullName": "Emmanuel Bassey",
+      "name": "Emmanuel Bassey",
+      "email": "emma5807970@gmail.com",
+      "phone": "+23407031652058",
+      "username": "Emmanuel",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$45be0f709b24a244b2a4e2a58465612e$b23df2e37d6edea0488e762867b8d78169e4011913a8cb24a8dc82e313809fb7a01c49bbe1fac8bd002f9c989bc2e2895c2d823ed5086aff5f799a8cb6d565bf",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797523910709_03f3b76a4570c75e",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-17T16:11:42.190Z",
+      "activatedAt": "2026-12-17T16:13:24.956Z"
     }
   ]
 }
