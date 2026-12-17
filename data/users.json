@@ -1599,6 +1599,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-17T06:22:16.727Z",
       "activatedAt": "2026-12-17T06:27:55.516Z"
+    },
+    {
+      "id": "mt_user_1797497733995_0aadee8ebc44",
+      "firstName": "Chidimma",
+      "lastName": "Precious",
+      "fullName": "Chidimma Precious",
+      "name": "Chidimma Precious",
+      "email": "precious44@gmail.com",
+      "phone": "+23409168751707",
+      "username": "akuakanwa",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$df637093d22c4e2a0cd1c0173f3d8160$72a6631e7df3f03e9f5f02c2dd2467e5129c0a2dc6aa7e44c1c31aebd0630a023229894028235b6e86b9b7bea0215d21966869ea28aa953485ebd06fd1adc80b",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797497584083_5200441eff0379cc",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-17T08:52:50.804Z",
+      "activatedAt": "2026-12-17T08:55:33.995Z"
     }
   ]
 }
