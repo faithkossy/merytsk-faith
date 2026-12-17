@@ -10076,6 +10076,23 @@
       "paymentId": "mt_1797540879227_712789ee7b82f78f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T20:54:40.379Z"
+    },
+    {
+      "id": "71a9dd3e-d370-4fb1-8e24-395d2485f727",
+      "firstName": "Israel",
+      "lastName": "Emokiniovo",
+      "fullName": "Israel Emokiniovo",
+      "email": "daviddavidafure@gmail.com",
+      "phone": "+23407016929650",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Israel",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d13a85c1e02727d46cb0aa675a275c90$3a08e9b62778dcd760d8c6e0823c3a3201e4b85ae075c8dfc28037b4000ac2df87d021aef9860cafb7b88558379d277f8e2e3c2d86997ab723e625221724e08a",
+      "registrationTokenHash": "404aed11354c96577d58c91dd585b25f2c10a52ef46cbcedb05ced68b4cfb7c4",
+      "status": "pending",
+      "createdAt": "2026-12-17T21:27:41.312Z",
+      "expiresAt": 1797629261312
     }
   ]
 }
