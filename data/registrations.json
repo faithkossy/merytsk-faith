@@ -9643,6 +9643,23 @@
       "status": "pending",
       "createdAt": "2026-12-17T16:03:39.941Z",
       "expiresAt": 1797609819941
+    },
+    {
+      "id": "26b31065-ed29-401e-9872-1b12de39c952",
+      "firstName": "Emmanuel",
+      "lastName": "Abraham",
+      "fullName": "Emmanuel Abraham",
+      "email": "mt4695863@gmail.com",
+      "phone": "+23409127095310",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Emmanuel",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$eb7e10cb51ef49e5503e2533831c5b48$ddfae62faa047f0528dd6fca556f2217510329a0abb4e2d39a2d43202c51b76933fc662da52cfb1a72c75124c7975f34661008e8900830261da41ad86f89d991",
+      "registrationTokenHash": "3c1402affd5082fba6cabc1d0263043790c10fadec66b366db9b4e37f902fe40",
+      "status": "pending",
+      "createdAt": "2026-12-17T16:07:23.334Z",
+      "expiresAt": 1797610043334
     }
   ]
 }
