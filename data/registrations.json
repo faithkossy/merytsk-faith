@@ -9887,6 +9887,23 @@
       "status": "pending",
       "createdAt": "2026-12-17T18:42:28.745Z",
       "expiresAt": 1797619348745
+    },
+    {
+      "id": "549ae185-fcf9-4863-a69e-b9efbeb61268",
+      "firstName": "Bernard",
+      "lastName": "Mike",
+      "fullName": "Bernard Mike",
+      "email": "bryanchuks32@gmail.com",
+      "phone": "+23407059998572",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "bernard99",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b7c8aff4c99e9be7a7f9c67fe4a3b6ba$187b8113794feabd2adbdfc251320a8bb894211e989c364fe8997b22f060a9e9db4e57cb966fb4b3421c11ba96c140e79fd292307840122243693ed286fc35fa",
+      "registrationTokenHash": "ce5fb68b7dc709933b7ceaefdf5048a2badfcec33dcc48ed2dd9244472d792f3",
+      "status": "pending",
+      "createdAt": "2026-12-17T19:03:11.246Z",
+      "expiresAt": 1797620591246
     }
   ]
 }
