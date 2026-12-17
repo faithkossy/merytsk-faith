@@ -9313,6 +9313,23 @@
       "status": "pending",
       "createdAt": "2026-12-17T08:28:40.383Z",
       "expiresAt": 1797582520383
+    },
+    {
+      "id": "3eaf94cd-1321-480f-8ac6-4f528de09f8d",
+      "firstName": "Chidimma",
+      "lastName": "Precious",
+      "fullName": "Chidimma Precious",
+      "email": "precious44@gmail.com",
+      "phone": "+23409168751707",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "akuakanwa",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$df637093d22c4e2a0cd1c0173f3d8160$72a6631e7df3f03e9f5f02c2dd2467e5129c0a2dc6aa7e44c1c31aebd0630a023229894028235b6e86b9b7bea0215d21966869ea28aa953485ebd06fd1adc80b",
+      "registrationTokenHash": "7d21abf24c4670c4167ec9750982edc94e73313de2dcf48544cd8aa9406b4794",
+      "status": "pending",
+      "createdAt": "2026-12-17T08:52:50.804Z",
+      "expiresAt": 1797583970804
     }
   ]
 }
