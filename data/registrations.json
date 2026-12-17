@@ -9904,6 +9904,23 @@
       "status": "pending",
       "createdAt": "2026-12-17T19:03:11.246Z",
       "expiresAt": 1797620591246
+    },
+    {
+      "id": "6e678c33-ba91-4776-a54d-ffedddc7b506",
+      "firstName": "Godswill",
+      "lastName": "Osim",
+      "fullName": "Godswill Osim",
+      "email": "gosim9815@gmail.com",
+      "phone": "+23408025517040",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Godswill12",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$da56a17b5aaccee8c325e6f34a141d11$4a8e206f021ab2ee53a4e47ecdbe982080204990e5af1ad32f3810ccf30d68ea43e79f846efa8aa3658af4ead5a7a4b3e234c974fd97cf00805ba259c57746dd",
+      "registrationTokenHash": "c913792a350652020816e4115ccc7ed847bd3998811281426b6eaa67b365a3e7",
+      "status": "pending",
+      "createdAt": "2026-12-17T19:12:38.487Z",
+      "expiresAt": 1797621158487
     }
   ]
 }
