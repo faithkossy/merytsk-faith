@@ -5333,12 +5333,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "9918c1b74e8fabab275a9a0d97473ddc8ea302376d9e3ae859e1ca75659aa0ea",
       "activation": true,
       "createdAt": "2026-12-11T18:11:35.287Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T18:41:35.000Z"
+      "activationExpiresAt": "2026-12-11T18:41:35.000Z",
+      "supersededAt": "2026-12-17T18:33:33.638Z"
     },
     {
       "id": "mt_1797012824067_14a40506fb4a14ae",
@@ -14039,6 +14040,36 @@
       "createdAt": "2026-12-17T18:27:38.938Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-17T18:57:38.000Z"
+    },
+    {
+      "id": "mt_1797532412614_f9f907de266f5ce9",
+      "registrationId": "97e35b7f-abec-469d-9635-47a5336d5ba1",
+      "reference": "mt_1797532412614_d55ac18f9c",
+      "customerName": "Isaiah Jonathan",
+      "firstName": "Isaiah",
+      "lastName": "Jonathan",
+      "email": "jonathanngbede21@gmail.com",
+      "phone": "+23407075282431",
+      "username": "Zion",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4b643c227e324f5487db985f2bdd58bd$2e3bbc4094407ca8e12d87af68f3ac6498a058c2cf3197a79a92003037f53b1da61fc46db9b94b97dc4f695f698a7270ab93b2b21db59e657a52180f6707770d",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1677273627",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "b5b68d64d6687561413de1607b942b0d874b22c6660a3b31c02c6e4f1fa251af",
+      "activation": true,
+      "createdAt": "2026-12-17T18:33:33.638Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-17T19:03:33.000Z"
     }
   ]
 }
