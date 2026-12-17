@@ -6497,10 +6497,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-17T12:00:25.522Z"
+        },
+        {
+          "id": "earn_upload_1797508834314_80kyonovkv",
+          "reference": "upload_2026-12-17_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-17T12:00:35.101Z"
         }
       ],
-      "total": 9490,
-      "updatedAt": "2026-12-17T12:00:25.522Z"
+      "total": 10580,
+      "updatedAt": "2026-12-17T12:00:35.101Z"
     }
   }
 }
