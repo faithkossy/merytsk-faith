@@ -9152,6 +9152,23 @@
       "status": "pending",
       "createdAt": "2026-12-16T23:03:25.746Z",
       "expiresAt": 1797548605746
+    },
+    {
+      "id": "8b8dd64b-4dfe-46b5-9e52-c0da50fde997",
+      "firstName": "Ann",
+      "lastName": "Atte",
+      "fullName": "Ann Atte",
+      "email": "atteann489@gmail.com",
+      "phone": "+23408165888603",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Anastasia",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$866391514f6f7e405063666a0f389ec7$425e7306656e5115a47047fb8cbd6d3e09bce71ec17491a361becd97a1466b2764a24ad87f1d80fd51e77cf6182d4b3e8cad4466aa66707dd6769fdba35a378b",
+      "registrationTokenHash": "2cb24408646a36ca508ee93b970cbfe8c560fc5aad10a8d019bd7dfcdc64f14e",
+      "status": "pending",
+      "createdAt": "2026-12-17T00:22:54.001Z",
+      "expiresAt": 1797553374001
     }
   ]
 }
