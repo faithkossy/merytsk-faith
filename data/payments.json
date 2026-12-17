@@ -14318,6 +14318,36 @@
       "createdAt": "2026-12-17T20:34:08.512Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-17T21:04:08.000Z"
+    },
+    {
+      "id": "mt_1797539712932_7a96821b6a6b57c2",
+      "registrationId": "0406ca9c-47b7-467a-a5bc-6c76d26ff6c1",
+      "reference": "mt_1797539712932_96bd1009bb",
+      "customerName": "Victory Cassidy",
+      "firstName": "Victory",
+      "lastName": "Cassidy",
+      "email": "chidubemcassy@gmail.com",
+      "phone": "+23409032662782",
+      "username": "Cassidy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8e9d1057287805aac09672df95460b6a$14348bea367e27ed5050ee8a6cbe45f3d8429329d8fc3bfa27a630e352bf1fea88f81fe7ef2cca31718f30df156cdfdd17654bf63735137df3d292bf06dc3672",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2540415375",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "925b636d9395301445ac63f2c6e9594412abdc776b8456df67171aeff7abc055",
+      "activation": true,
+      "createdAt": "2026-12-17T20:35:14.112Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-17T21:05:13.000Z"
     }
   ]
 }
