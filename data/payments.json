@@ -3362,12 +3362,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "690a93d580074fefef18bc1b455fee345c99b9693aa4df6250e059a92833f51c",
       "activation": true,
       "createdAt": "2026-12-11T13:10:38.922Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T13:40:38.000Z"
+      "activationExpiresAt": "2026-12-11T13:40:38.000Z",
+      "supersededAt": "2026-12-17T12:07:42.292Z"
     },
     {
       "id": "mt_1796994643710_9e3e854628bccc3f",
@@ -13545,6 +13546,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 2050000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797509261086_47475a0cd6ecebbd",
+      "registrationId": "a5a38a5f-a4e2-4df8-94f0-90b6879305fb",
+      "reference": "mt_1797509261086_81b06271ea",
+      "customerName": "Hussaina Bukar",
+      "firstName": "Hussaina",
+      "lastName": "Bukar",
+      "email": "hussainabukar180@gmail.com",
+      "phone": "+23408061129581",
+      "username": "Ashley12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7892ba285cd92281e52a57fa64811982$beed8698ea34a1fb1e57f0d5ffcf506016be8078198eb23374e3376fe57366dc6ef27cd8dfba10e91b0c4c373e6cf5ce56e50a09fb57c42f2ea86d48c46f3e47",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2537542033",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "89e3e2aef940589b379ede025d6c39613136a98ce54c0536c86642d9c8126683",
+      "activation": true,
+      "createdAt": "2026-12-17T12:07:42.292Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-17T12:37:42.000Z"
     }
   ]
 }
