@@ -9237,6 +9237,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T06:22:38.304Z",
       "activatedAt": "2026-12-17T06:27:55.516Z"
+    },
+    {
+      "id": "a6e64a25-26dc-4fde-a32e-96427431678a",
+      "firstName": "Chinenye",
+      "lastName": "Eineh",
+      "fullName": "Chinenye Eineh",
+      "email": "chinenyeeineh912@gmail.com",
+      "phone": "+23407087646646",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chinenye91",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$74a0128885b51281d716af988ab7f278$7a4dd78fb94725af480a16f765ef651bd139c97233c0f589de3e103635635f787a2f913bbf0a57a2952988ebcc1c9f37734d63288ef32d469ead2d71a87e0c78",
+      "registrationTokenHash": "0aeb4daa641c4f6e82e6f0e73d7b3af4ae9639b2dd4026315a5460dd611181f3",
+      "status": "pending",
+      "createdAt": "2026-12-17T06:48:35.635Z",
+      "expiresAt": 1797576515635
     }
   ]
 }
