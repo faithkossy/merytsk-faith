@@ -8376,12 +8376,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "expired",
       "statusTokenHash": "b60a7257168aee358e7cbfe33ee44ba7a9b7c5208c6848a5a95046a88113ffdf",
       "activation": true,
       "createdAt": "2026-12-12T03:59:52.411Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-12T04:29:52.000Z"
+      "activationExpiresAt": "2026-12-12T04:29:52.000Z",
+      "expiredAt": "2026-12-17T07:45:34.470Z"
     },
     {
       "id": "mt_1797056189638_9a0d5bd095a260c1",
