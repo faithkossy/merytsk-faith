@@ -9215,6 +9215,23 @@
       "paymentId": "mt_1797488159775_fbaa32c2776db4db",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T06:16:01.199Z"
+    },
+    {
+      "id": "c8a20499-faca-4340-a53f-34ff455efa86",
+      "firstName": "Chinenye",
+      "lastName": "Silver",
+      "fullName": "Chinenye Silver",
+      "email": "chinenyesilver91@gmail.com",
+      "phone": "+23407087646646",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chineny91",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ae90ad7e8d333b69660cb9a9f14fba3b$ca95589190174000f1d30287407c9370a61fee17e96243193055402a39749444de65a0983a8dcfcfae0705706c27b8bc54dbbab245c7a93e23e38a49b0ae98a0",
+      "registrationTokenHash": "67ae5c2e93e65f7548b54d6a2652c74b96de33a38e6904a31294da03f2ce3ed9",
+      "status": "pending",
+      "createdAt": "2026-12-17T06:22:16.727Z",
+      "expiresAt": 1797574936727
     }
   ]
 }
