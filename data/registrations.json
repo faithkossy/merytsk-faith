@@ -9254,6 +9254,23 @@
       "status": "pending",
       "createdAt": "2026-12-17T06:48:35.635Z",
       "expiresAt": 1797576515635
+    },
+    {
+      "id": "87c1d9bf-1cba-4468-9448-714e0353515c",
+      "firstName": "Offor",
+      "lastName": "Ifeanyi",
+      "fullName": "Offor Ifeanyi",
+      "email": "offorifeanyi85@gmail.com",
+      "phone": "+23409015378639",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Dgangster",
+      "referredBy": "Michael",
+      "passwordHash": "scrypt$8eaa98d792a05a1bbf5b9bce02a35b1a$8123bc2d8c21789bfa7f7f4cb4de8f22c812d7c4b86afc5ec6ff3e8fce546230622294d2dc4c30f94125cf101bdd455aeb46db1eaf8d6f8c974a2d54e83985f9",
+      "registrationTokenHash": "ecdce1260321d75e754be0fb6823eafe3deaee39c8d157669703dbe400616ce9",
+      "status": "pending",
+      "createdAt": "2026-12-17T07:39:35.565Z",
+      "expiresAt": 1797579575565
     }
   ]
 }
