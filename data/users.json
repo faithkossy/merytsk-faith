@@ -1579,6 +1579,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-16T22:59:42.071Z",
       "activatedAt": "2026-12-16T23:04:29.755Z"
+    },
+    {
+      "id": "mt_user_1797488875516_fc3a4ddc39af",
+      "firstName": "Chinenye",
+      "lastName": "Silver",
+      "fullName": "Chinenye Silver",
+      "name": "Chinenye Silver",
+      "email": "chinenyesilver91@gmail.com",
+      "phone": "+23407087646646",
+      "username": "chineny91",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ae90ad7e8d333b69660cb9a9f14fba3b$ca95589190174000f1d30287407c9370a61fee17e96243193055402a39749444de65a0983a8dcfcfae0705706c27b8bc54dbbab245c7a93e23e38a49b0ae98a0",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797488556875_018f8cba5b7748e5",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-17T06:22:16.727Z",
+      "activatedAt": "2026-12-17T06:27:55.516Z"
     }
   ]
 }
