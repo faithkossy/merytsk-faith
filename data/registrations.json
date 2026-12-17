@@ -9586,6 +9586,23 @@
       "paymentId": "mt_1797513481046_204410685842ebf9",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T13:18:02.315Z"
+    },
+    {
+      "id": "111283ef-b7cb-404d-bcef-e37096a575e0",
+      "firstName": "Divine",
+      "lastName": "OKONKWO",
+      "fullName": "Divine OKONKWO",
+      "email": "chelseacruise1@gmail.com",
+      "phone": "+23409063771278",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chelsea001",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$762ef9fb1aff49d140b419d4bc0f9073$8158edb411d2e1e82917d5e657319ccd09545d3290c99da3a0d38188df4530125f83767eb78b2afdb412bc1a1afe7fd5ecba62e9e841e55ab5ff00bee79531cb",
+      "registrationTokenHash": "7481cf6b9029b5af4ff2a54a8cbb232dbfd44c6bd3298c16d27b08781dab7f44",
+      "status": "pending",
+      "createdAt": "2026-12-17T14:50:15.552Z",
+      "expiresAt": 1797605415552
     }
   ]
 }
