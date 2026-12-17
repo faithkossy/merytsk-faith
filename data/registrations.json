@@ -9395,6 +9395,23 @@
       "status": "pending",
       "createdAt": "2026-12-17T10:50:17.773Z",
       "expiresAt": 1797591017773
+    },
+    {
+      "id": "688b2400-9219-4c0f-9897-ffaa4d55d985",
+      "firstName": "Emma",
+      "lastName": "Alex",
+      "fullName": "Emma Alex",
+      "email": "ea0684115@gmail.com",
+      "phone": "+23409164754383",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Doghor",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1f9fa031991f039f5a6d297b8213391b$32a91e1cc853b2f582d7cd7936d524d8b6a1402804ce334236eb6ee4d955f43d34b2c0ccab0e8d10fcd0ebc671a128d6add8aab644f7b70f43bf8f5b2bbc1a96",
+      "registrationTokenHash": "352161274572ab98c4d70d3929c1246d612ae60745b80d63001dfd0a3585b7b0",
+      "status": "pending",
+      "createdAt": "2026-12-17T10:55:42.321Z",
+      "expiresAt": 1797591342321
     }
   ]
 }
