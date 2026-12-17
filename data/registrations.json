@@ -9335,6 +9335,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T08:53:05.126Z",
       "activatedAt": "2026-12-17T08:55:33.995Z"
+    },
+    {
+      "id": "cd7dc029-1b10-4ad2-84da-06e813b0bcb4",
+      "firstName": "Ogbonna",
+      "lastName": "Amy",
+      "fullName": "Ogbonna Amy",
+      "email": "chizzychizzy331@gmail.com",
+      "phone": "+23407077383074",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ogbonnaamy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d4f8ced1c326fa499867fdb9ce67e905$7d0f5e09ef9b926479b53cc32010f05043478418fe844ff4b365f74e55999d95aa9eb41d81e4c828ef36ae19668e2de60a5f9d4da70f7704547e933805f02de1",
+      "registrationTokenHash": "df3d2f995d458fe2e80782cff2ec60ab9ca52fde61c6aed4cf341d3652cbdc75",
+      "status": "pending",
+      "createdAt": "2026-12-17T09:55:34.539Z",
+      "expiresAt": 1797587734539
     }
   ]
 }
