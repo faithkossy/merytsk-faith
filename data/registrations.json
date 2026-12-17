@@ -9194,6 +9194,23 @@
       "paymentId": "mt_1797482052661_79ab0e64a6d33048",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T04:34:14.213Z"
+    },
+    {
+      "id": "a3d0f838-5d97-4564-a1b6-f81e89fb1b00",
+      "firstName": "Jade",
+      "lastName": "Williams",
+      "fullName": "Jade Williams",
+      "email": "jadewillams4333@gmail.com",
+      "phone": "+23408158925297",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "olamide",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5b31bd70247b17f03a6e46beeaa7902b$41117391f91fbdb1ad61f7f3310e4a5e9ac7de7a852ac8a74692189d2669a79e1af78e440f6f583d450fc99d3cb5c4ef526a58aaf75ad9e0d4c354011393fad5",
+      "registrationTokenHash": "a2ca3a772876286b09a785bad59c1164919b4779063b9f9b9151c8b9ade7ed28",
+      "status": "pending",
+      "createdAt": "2026-12-17T06:15:29.127Z",
+      "expiresAt": 1797574529127
     }
   ]
 }
