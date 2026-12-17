@@ -13335,12 +13335,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "ef41e565cd02f901c762915525604ce04dba57e4adec65f2b5f22b5f75d3040a",
       "activation": true,
       "createdAt": "2026-12-17T07:54:32.609Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-17T08:24:32.000Z"
+      "activationExpiresAt": "2026-12-17T08:24:32.000Z",
+      "supersededAt": "2026-12-17T16:00:43.306Z"
     },
     {
       "id": "mt_1797497584083_5200441eff0379cc",
@@ -13746,6 +13747,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 550000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797523241900_706a139aa6765520",
+      "registrationId": "d932205e-9136-409e-a6d9-ac1c7060481e",
+      "reference": "mt_1797523241901_d9a95f269f",
+      "customerName": "Kenny black",
+      "firstName": "Kenny",
+      "lastName": "black",
+      "email": "kennyblack4010476@gmail.com",
+      "phone": "+23407026056266",
+      "username": "kennyblack",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3e31a810ed5f83cb261a48b3835f304a$5b1daf3d9588ef7287fce13bff6dbe4069dae27ac5c374cb330e439a8c36682190d1f7581159780ac57c7c6fd694ef49ac47ba777e1d3c78d2f5a5012c089d05",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3302499950",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "6c004015ee97337f0ef967715de3eb163c045a652d14d61aa1c3c70d4241dc70",
+      "activation": true,
+      "createdAt": "2026-12-17T16:00:43.306Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-17T16:30:43.000Z"
     }
   ]
 }
