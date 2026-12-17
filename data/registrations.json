@@ -9665,6 +9665,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T16:07:43.551Z",
       "activatedAt": "2026-12-17T16:09:19.314Z"
+    },
+    {
+      "id": "251339ab-5a97-4162-8106-8c95e9522239",
+      "firstName": "Emmanuel",
+      "lastName": "Bassey",
+      "fullName": "Emmanuel Bassey",
+      "email": "emma5807970@gmail.com",
+      "phone": "+23407031652058",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Emmanuel",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$45be0f709b24a244b2a4e2a58465612e$b23df2e37d6edea0488e762867b8d78169e4011913a8cb24a8dc82e313809fb7a01c49bbe1fac8bd002f9c989bc2e2895c2d823ed5086aff5f799a8cb6d565bf",
+      "registrationTokenHash": "576d9840cc448358e4a21809970e5c824a0252437a167e63c55469316b686446",
+      "status": "pending",
+      "createdAt": "2026-12-17T16:11:42.190Z",
+      "expiresAt": 1797610302190
     }
   ]
 }
