@@ -1679,6 +1679,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-17T11:30:23.130Z",
       "activatedAt": "2026-12-17T11:31:36.352Z"
+    },
+    {
+      "id": "mt_user_1797507768243_b75ffa280b63",
+      "firstName": "Precious",
+      "lastName": "Temitope",
+      "fullName": "Precious Temitope",
+      "name": "Precious Temitope",
+      "email": "atibaprecious40@gmail.com",
+      "phone": "+23409159807634",
+      "username": "Precious40",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$df716644629ecd666e1b9dbafb5fb66d$7a949dd335daa9289dc80b843401e2926783981475487818bd1cf5e83e88297310d70d2d724f55aaec0f8caedba7bd3fe47a64b9dcc0439cd517523b523ec47f",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797507571023_cb3a56201c738bd2",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-17T11:39:07.152Z",
+      "activatedAt": "2026-12-17T11:42:48.243Z"
     }
   ]
 }
