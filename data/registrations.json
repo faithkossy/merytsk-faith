@@ -9626,6 +9626,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T15:12:50.097Z",
       "activatedAt": "2026-12-17T15:32:51.469Z"
+    },
+    {
+      "id": "b9b334d7-ed08-471d-ac87-a924c805c05d",
+      "firstName": "Ella",
+      "lastName": "Princess",
+      "fullName": "Ella Princess",
+      "email": "bjoy14779@gmail.com",
+      "phone": "+23409133654617",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ellababe2",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f82d624db5932b8726373e180a59f96a$39d9053b112d9eda050e8c0def968707ef50f700cc23ff2adfb05310b6ab3e7703dd4d375db69e3e61d66be6918a896e3316c1f102770596cc3e53ea0459f4fc",
+      "registrationTokenHash": "afc8b9e064d332a8c17483f335169d8fa73f90d69ae6ea65bc41f899474a3a4b",
+      "status": "pending",
+      "createdAt": "2026-12-17T16:03:39.941Z",
+      "expiresAt": 1797609819941
     }
   ]
 }
