@@ -9760,9 +9760,13 @@
       "referredBy": "Youngmall",
       "passwordHash": "scrypt$99af0aef31d21ae0d817e49c303f2fb9$49769db05c8045b5b2b3311b24f7b94ccbc6b3deaaab9efc08396c1b39ebf91d8b64a5c81d93c8a10bcca5b899a7ea24763f60ccb1546de16b65a0d61c25d3a2",
       "registrationTokenHash": "fce57da2274107708cce9b6314471e53e3f5ce93e5d538d42a31a62814dd6da0",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-17T17:07:33.228Z",
-      "expiresAt": 1797613653228
+      "expiresAt": 1797613653228,
+      "selectedPackage": "novice",
+      "paymentId": "mt_1797527324318_a3e7a8ac9386e020",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-17T17:08:45.351Z"
     }
   ]
 }
