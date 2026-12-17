@@ -9603,6 +9603,23 @@
       "status": "pending",
       "createdAt": "2026-12-17T14:50:15.552Z",
       "expiresAt": 1797605415552
+    },
+    {
+      "id": "3f3b4b0d-ff0b-4cda-9d3d-afa84d831434",
+      "firstName": "Shaka",
+      "lastName": "Umaru",
+      "fullName": "Shaka Umaru",
+      "email": "umarushaka5@gmail.com",
+      "phone": "+23423491362868",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Youngmall",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$81c5a014be184f9fb14e30f9f6019d22$dcb5e24a0bc992c5f40e78a5b98dac2cd4e8feba998e7355dcf66044d208fe3f7fd52c830068628700a5ea57fba7676e5654899c5e3b3c280faa650e7a685e58",
+      "registrationTokenHash": "5d3082f00f214933c6077d0950fa76f435cfe2546842d4ae936dc3d3d63e9792",
+      "status": "pending",
+      "createdAt": "2026-12-17T15:12:17.767Z",
+      "expiresAt": 1797606737767
     }
   ]
 }
