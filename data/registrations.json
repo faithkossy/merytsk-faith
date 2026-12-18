@@ -10235,6 +10235,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T06:05:13.684Z",
       "expiresAt": 1797660313684
+    },
+    {
+      "id": "6183980e-df3d-4a74-921c-2a26a28b1dc7",
+      "firstName": "Fapohunda",
+      "lastName": "Oluwatoyin",
+      "fullName": "Fapohunda Oluwatoyin",
+      "email": "fapohundasaraholuwatoyin2025@gmail.com",
+      "phone": "+23408062370787",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "quincy2026",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$530189481591f27d5940226eaff06d5a$a1af9e93ec741c8c48198f794aefb899c40ec7b4daa2b34a78ad499b4e3f9331b75425a222b6419affaff8ae81f68702614fed02a846d6b5445d1896f1ffbfe8",
+      "registrationTokenHash": "165e432b282320a2f3362d559cdf61513a1dd3701edd51b3305c0cdd0bca3503",
+      "status": "pending",
+      "createdAt": "2026-12-18T06:13:22.913Z",
+      "expiresAt": 1797660802913
     }
   ]
 }
