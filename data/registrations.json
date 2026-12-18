@@ -10273,6 +10273,23 @@
       "paymentId": "mt_1797575051387_61efa9fbace6a5a5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-18T06:24:12.745Z"
+    },
+    {
+      "id": "5c1c803b-42c8-49dd-b93a-ccf8350c34d0",
+      "firstName": "Faithabraham",
+      "lastName": "Faith",
+      "fullName": "Faithabraham Faith",
+      "email": "faithfaithabraham6@gmail.com",
+      "phone": "+23408052444609",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Abraham",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$81918e3db98c84c2dd0ab19eea1ce886$73701fd3747a617ecdbb46b3d74324dec6152ab979cbc378fcaa2df8104ceea20d6ebe53e43052374b3c2c8e40a72276e7117d8a7959f0ef4c6fb5182a3f7e99",
+      "registrationTokenHash": "05715a2fcbf4b563fd7f1c27fe0af60d6ba401535113e816037cc79d11621cef",
+      "status": "pending",
+      "createdAt": "2026-12-18T06:49:36.432Z",
+      "expiresAt": 1797662976432
     }
   ]
 }
