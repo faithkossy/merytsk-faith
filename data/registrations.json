@@ -10730,6 +10730,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T18:54:43.577Z",
       "expiresAt": 1797706483577
+    },
+    {
+      "id": "19ca5627-ead2-47f3-82b2-952860ae7a55",
+      "firstName": "Nnor",
+      "lastName": "Faith",
+      "fullName": "Nnor Faith",
+      "email": "faithnnor75@gmail.com",
+      "phone": "+23407040094126",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "LeeLee",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$430ec39f37101b4b5024d0d5335e31a1$d48868d5c36e3a5e501250ffd8d8f2c9e8267b007a9a3e1159c067b8e306654adab7a20c51a0bd4622ce727bd7e49b21c966bb53b20749db66d139577d93a597",
+      "registrationTokenHash": "dbe74c9c0016ddd85201649abf1ac23411456a5fd5c855f226df5ef5656bb88e",
+      "status": "pending",
+      "createdAt": "2026-12-18T18:57:07.825Z",
+      "expiresAt": 1797706627825
     }
   ]
 }
