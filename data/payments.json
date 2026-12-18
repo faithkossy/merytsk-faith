@@ -15223,6 +15223,36 @@
       "createdAt": "2026-12-18T19:17:29.474Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-18T19:47:29.000Z"
+    },
+    {
+      "id": "mt_1797623008134_839d8bf6e373cbc6",
+      "registrationId": "6e33861d-ed63-4f5c-b0b7-236fbbeab70b",
+      "reference": "mt_1797623008135_6f992592bb",
+      "customerName": "Amadi Peace",
+      "firstName": "Amadi",
+      "lastName": "Peace",
+      "email": "amadipeace2005@gmail.com",
+      "phone": "+23407066658137",
+      "username": "Pretty",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$db8a38b7e63ff2ee5d50d3834f635362$e87a87c926767b16cf11798176f511cef5e4489b5e7274af02494a1ad985950d244b6fa69baf23964c71fe8d6e38503ae13988938de49addeba77cd8394cd55c",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0698868359",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "0577db064f585e96cc7167a3d748173730613800856ddd77dbc7f3c9d3b7078e",
+      "activation": true,
+      "createdAt": "2026-12-18T19:43:29.244Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-18T20:13:28.000Z"
     }
   ]
 }
