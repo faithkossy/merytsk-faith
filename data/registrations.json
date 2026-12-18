@@ -10832,6 +10832,23 @@
       "paymentId": "mt_1797623336304_5be5f06b04512ddd",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-18T19:48:57.584Z"
+    },
+    {
+      "id": "141e4c99-7a80-4f1c-bdbd-24bceaabc042",
+      "firstName": "Farida",
+      "lastName": "Yusha,u",
+      "fullName": "Farida Yusha,u",
+      "email": "yushaufarida4@gmail.com",
+      "phone": "+23408138090538",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Affah",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$2c8722dc26b72c202a16f577e9a90a20$0e041c63d6e7fc82c56ce9e37015c2aee1fd07fe713c510ba29d4eb4252aee5ba07ccfc4ca59ffbe5580aa596b5fcc5e8f6fb20bfd02d22bd97f58b6b05ccdb0",
+      "registrationTokenHash": "30a42f3ab20dcc57b25643ce82599e013040fe77be3f08303f5ee086eabcbe34",
+      "status": "pending",
+      "createdAt": "2026-12-18T19:50:44.733Z",
+      "expiresAt": 1797709844733
     }
   ]
 }
