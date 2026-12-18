@@ -10866,6 +10866,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T20:18:19.179Z",
       "expiresAt": 1797711499179
+    },
+    {
+      "id": "8d9855d5-c078-46c3-b7c5-60cdb0421698",
+      "firstName": "Chidinma",
+      "lastName": "Chimezie",
+      "fullName": "Chidinma Chimezie",
+      "email": "giftfavour123@gmail.co",
+      "phone": "+23409162629032",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chidinma",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6fc7298adc208fbb47accb0d1e5e7a6b$9470bc784a516ae545723654de3cf40f7b73603095c3a44e0b9c16617c3202142d34f15b31368095f1bc857f50dad841187cb59d9472577fc5ee053595b816fb",
+      "registrationTokenHash": "0e7a20eca0b6c5653ee678da4174bafee065571264db56b436c223293a7f569c",
+      "status": "pending",
+      "createdAt": "2026-12-18T20:19:05.956Z",
+      "expiresAt": 1797711545956
     }
   ]
 }
