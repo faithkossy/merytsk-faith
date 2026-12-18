@@ -10938,6 +10938,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T22:39:02.349Z",
       "expiresAt": 1797719942349
+    },
+    {
+      "id": "bce45a44-8629-4be9-ada2-7638b862a9d3",
+      "firstName": "Mary",
+      "lastName": "Odunyemi",
+      "fullName": "Mary Odunyemi",
+      "email": "jayeobamary577@gmail.com",
+      "phone": "+23409066272483",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "odunyemi1",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$2cce73342871db721f2c8878b39d8fcc$d4c39473a79492ca2ef2d9422712077b931bdafa261598e38bac556ab1ba55758b281a83101591588e509ab569c902cdca086c092f3e36c1ff1dfb62b96023f4",
+      "registrationTokenHash": "5869d49200067f207345fb9d0c847943376adca89651c29f3446b53784e4b9bc",
+      "status": "pending",
+      "createdAt": "2026-12-18T22:55:33.563Z",
+      "expiresAt": 1797720933563
     }
   ]
 }
