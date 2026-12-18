@@ -10179,6 +10179,23 @@
       "paymentId": "mt_1797549483851_a5faa34dccb75678",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-17T23:18:05.459Z"
+    },
+    {
+      "id": "a86c559a-a059-4936-a810-261f41289e4c",
+      "firstName": "Damilare",
+      "lastName": "Olamide",
+      "fullName": "Damilare Olamide",
+      "email": "ololadeibrahim1019@gmail.com",
+      "phone": "+23409070541966",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Dammix",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$aaff02208e64110292537e578b81d841$9dadc0927cf2d71364f7dabb9b7a618267edf210a9e9199576d63a76df1922f3d6ddf39de6e30c18f8b7ed2f86877fa66a560080cd636cbefdd31e1f096bec58",
+      "registrationTokenHash": "e3c4ce418439d4812114f53234b910cce85b7593d4fb7953ccc8c830493b1ea7",
+      "status": "pending",
+      "createdAt": "2026-12-18T01:14:59.451Z",
+      "expiresAt": 1797642899451
     }
   ]
 }
