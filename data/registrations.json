@@ -10672,9 +10672,13 @@
       "referredBy": "Fatyto0111",
       "passwordHash": "scrypt$fadf4a1f55ce6141e604f061b51baa66$2618f2f2475257835090c06aaa1c43d1fab282ddbb983e16737517d8672d473f3c7f6a5d0d5a35a77270b78523755f7c04593bf02d03920575ec67d8c7390047",
       "registrationTokenHash": "ae9ef9d316276927b7b34be9c302b7d2ea0c3d52adda1e1cf3cc2944fa700160",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-18T15:45:28.238Z",
-      "expiresAt": 1797695128238
+      "expiresAt": 1797695128238,
+      "selectedPackage": "novice",
+      "paymentId": "mt_1797608768723_1481669d6c495f18",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-18T15:46:10.221Z"
     }
   ]
 }
