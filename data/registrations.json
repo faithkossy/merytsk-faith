@@ -10393,6 +10393,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-18T07:13:45.742Z",
       "activatedAt": "2026-12-18T07:14:45.273Z"
+    },
+    {
+      "id": "18252c01-b8e1-418c-9665-fe4702e0c6f4",
+      "firstName": "Michael",
+      "lastName": "Badejo",
+      "fullName": "Michael Badejo",
+      "email": "michealbadejo174@gmail.com",
+      "phone": "+23408036591128",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mickie",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$476f34e5e69adc5ea09e3f4d61017dae$0aa1792cab52a63d0e028f54b2c460a3e51e0f17ea39fe089985efb7876cc670667ea7a4ffd1c4778101ce15e8916fc62b18ffd2502c9b36ece8ed08ef932c75",
+      "registrationTokenHash": "8294bfc85373bc4c6d4c144a766cc04d24978724ba2d494d93b26cfd45d7df6a",
+      "status": "pending",
+      "createdAt": "2026-12-18T08:14:47.505Z",
+      "expiresAt": 1797668087505
     }
   ]
 }
