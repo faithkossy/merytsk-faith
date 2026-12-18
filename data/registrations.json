@@ -10794,6 +10794,23 @@
       "paymentId": "mt_1797623008134_839d8bf6e373cbc6",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-18T19:43:29.244Z"
+    },
+    {
+      "id": "bcc7285b-a5ce-4d01-8357-e0845315dfab",
+      "firstName": "Elizabeth",
+      "lastName": "Ololo",
+      "fullName": "Elizabeth Ololo",
+      "email": "elizabethololo90@gmail.com",
+      "phone": "+23407049972265",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Feridah",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$62e4d35cb1c620a7264764857e8f8f35$0d7820ead0a3834b04f24cd436378819001c1e5ca01b58bf28722d0f302697c85d1eaea5635bd97e2b51d0c0192df860e4d87f2004427d86e64b5756955e670e",
+      "registrationTokenHash": "1e516ca3ccaf7eb2966d0bc19e88ca1df4199df9f2b4165379a76e3da5a9c07f",
+      "status": "pending",
+      "createdAt": "2026-12-18T19:46:22.493Z",
+      "expiresAt": 1797709582493
     }
   ]
 }
