@@ -10637,6 +10637,23 @@
       "paymentId": "mt_1797604064816_aad49d8d55125086",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-18T14:27:46.113Z"
+    },
+    {
+      "id": "5be5ce7a-5043-42cd-b9ff-f03dc9d5df8f",
+      "firstName": "Miracle",
+      "lastName": "Chiaka",
+      "fullName": "Miracle Chiaka",
+      "email": "miraclechiaka5@gmail.com",
+      "phone": "+23409034831893",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mirabella",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7030e891afa0144bae14006bc2c560b4$8ba7bd1d115b38f9f455fd51df7ff55ab75509d54e7e36dc9a9ab91bcdcbeefed3df8532347e82529e122c4fe98b94472c1e62e3310829e5f49db9f4a5e4d0c7",
+      "registrationTokenHash": "9c4ef009eadb536fb5bf35917c9571fd7284a514a93eab62a9d84d5748d76dba",
+      "status": "pending",
+      "createdAt": "2026-12-18T14:46:24.000Z",
+      "expiresAt": 1797691584000
     }
   ]
 }
