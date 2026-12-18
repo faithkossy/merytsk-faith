@@ -10519,6 +10519,23 @@
       "paymentId": "mt_1797594094913_9047b208d5d9558f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-18T11:41:35.913Z"
+    },
+    {
+      "id": "bec3e73f-f6de-46f5-bff5-cf6c34ebf3ba",
+      "firstName": "Okoye",
+      "lastName": "Ebuka",
+      "fullName": "Okoye Ebuka",
+      "email": "youngcanaan@gmail.com",
+      "phone": "+23408169883988",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Alesjandro",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1bf26627f24bce1f032675adc1db3a67$8cbb9345353d470e00f1cc4a049b5f17a84fa12e9ae3e7c01394b629783fe0791cfb560fa8426732dda9727f67b413c394a6eb9f932c8535ea51b7ec0996725d",
+      "registrationTokenHash": "b3a3a2a9fe3784c15e010deda7761df75370fe5c1417b2058fa4fb59db60a5c6",
+      "status": "pending",
+      "createdAt": "2026-12-18T13:06:46.764Z",
+      "expiresAt": 1797685606764
     }
   ]
 }
