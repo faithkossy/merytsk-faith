@@ -14947,6 +14947,36 @@
       "createdAt": "2026-12-18T11:05:43.698Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-18T11:35:43.000Z"
+    },
+    {
+      "id": "mt_1797594094913_9047b208d5d9558f",
+      "registrationId": "909af84b-24d6-41a1-9378-dc09ffa9325e",
+      "reference": "mt_1797594094913_9cba4fec9f",
+      "customerName": "Rocky Lenz",
+      "firstName": "Rocky",
+      "lastName": "Lenz",
+      "email": "chibuihedominion0@gmail.com",
+      "phone": "+23407035406101",
+      "username": "Rockylenz",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e6159a5bd5c4d43e112af5e64e53bd4a$5d02178b65a8a488945a40921e9aef7fcfdd870c4744acc06240943a6ef754d9d6593653eb8108545cb8bea2dfde21c78546a219d148a7f9cc5cd5b996d4a83b",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1085173320",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "061406797a490a66ba795324b67478c0bb45371fab96e5adb4ce026f03d9042f",
+      "activation": true,
+      "createdAt": "2026-12-18T11:41:35.913Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-18T12:11:35.000Z"
     }
   ]
 }
