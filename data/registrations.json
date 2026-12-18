@@ -10557,6 +10557,23 @@
       "paymentId": "mt_1797599919422_b2a906a689fbd785",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-18T13:18:40.772Z"
+    },
+    {
+      "id": "05c0d597-0faa-4595-a2ac-580a21cb832d",
+      "firstName": "Omeje",
+      "lastName": "Chinedu",
+      "fullName": "Omeje Chinedu",
+      "email": "shedrackchinedu009@gmail.com",
+      "phone": "+23407073139144",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ogstrike",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4706e12fb91c1b878790275de5b5c42d$940ae893db3fcc516590f1dabb950f0a1fedbafc7059430e444cd1863236a1b3e63510e2bdc3bc6aa2dd62a9ceec8cabd8d12397333858096296dd3163d80c4a",
+      "registrationTokenHash": "047573d05447d11c7a84613f8aba93e578551cae609db56595518a0f926123e6",
+      "status": "pending",
+      "createdAt": "2026-12-18T13:39:20.592Z",
+      "expiresAt": 1797687560592
     }
   ]
 }
