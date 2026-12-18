@@ -1919,6 +1919,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-17T19:12:38.487Z",
       "activatedAt": "2026-12-17T22:44:56.379Z"
+    },
+    {
+      "id": "mt_user_1797558358253_5c04a4465c7e",
+      "firstName": "Sandra",
+      "lastName": "Eseleose",
+      "fullName": "Sandra Eseleose",
+      "name": "Sandra Eseleose",
+      "email": "azibasandra11@gmail.com",
+      "phone": "+23408169205124",
+      "username": "Esele27",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7610d5b5dd508a6f18c0db72371d8f0c$27146d179ceba38abda3cb452e2ff94e33ebcaed14b4f8ed813b0c7ac96180a772b8a350d6aae3424b2a80bcd7beb8f9e5ca5b303e7bfc9292d2f41234bb6344",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797558246872_05e803540350f09b",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-18T01:43:56.161Z",
+      "activatedAt": "2026-12-18T01:45:58.253Z"
     }
   ]
 }
