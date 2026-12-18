@@ -14827,6 +14827,36 @@
       "createdAt": "2026-12-18T08:54:59.889Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-18T09:24:59.000Z"
+    },
+    {
+      "id": "mt_1797585685493_48b327e28f917a79",
+      "registrationId": "34939c30-7848-46d1-bd47-529ddea3590b",
+      "reference": "mt_1797585685494_90af655907",
+      "customerName": "Promise Agbor",
+      "firstName": "Promise",
+      "lastName": "Agbor",
+      "email": "agborpromise62@gmail.com",
+      "phone": "+23409162697819",
+      "username": "agborpromi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4e252c1cc3c4820a2761d8a8b651d91f$de360163e88179b15824155325dd30cb784447e9a84c1cc27526faecb4a7883ce88d9305c35673f912abb447c13c736c75c36ceb3905feb387f7ac9fd9225c28",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1036658816",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "ba7592bdcc5c8ee19686751d423b45318c2c3df4068d44c7b93a0b930ae52d9c",
+      "activation": true,
+      "createdAt": "2026-12-18T09:21:26.758Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-18T09:51:26.000Z"
     }
   ]
 }
