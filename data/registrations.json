@@ -10595,6 +10595,23 @@
       "paymentId": "mt_1797602901569_225f18c09446e07d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-18T14:08:22.874Z"
+    },
+    {
+      "id": "84f31791-601a-46f4-be58-6a4c48eb33a9",
+      "firstName": "Resident",
+      "lastName": "Goodluck",
+      "fullName": "Resident Goodluck",
+      "email": "residentgoodluck6@gmail.com",
+      "phone": "+23409167881369",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Goodluck",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0cc7859be2afc0468617253223c93502$6ed88c1dd39624cc8cf150d59655df084d158a0dbc7b5ca2fd631d0f232fc6b53724fe36be0fee8bc34ab0c4ee1357e431d5580cf18dd80ed52313ab57e0a512",
+      "registrationTokenHash": "68ced991f8d512478a9e52dc54b83c2a865b0fdb12940d120dc8047fd9f18938",
+      "status": "pending",
+      "createdAt": "2026-12-18T14:25:46.492Z",
+      "expiresAt": 1797690346492
     }
   ]
 }
