@@ -1959,6 +1959,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-18T07:13:05.148Z",
       "activatedAt": "2026-12-18T07:14:45.273Z"
+    },
+    {
+      "id": "mt_user_1797578624667_9f6ac5256e6c",
+      "firstName": "Patience",
+      "lastName": "Simeon",
+      "fullName": "Patience Simeon",
+      "name": "Patience Simeon",
+      "email": "patiencesimeon87@gmail.com",
+      "phone": "+23423491295460",
+      "username": "patlove",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$73bc3709119235c3520213432da06e5b$4e6046e2bc2fc64b438445b4fa1eca34e77a089c09eea8b9b75443bb6a4467fdba78f5d496fb418d4f73426bb7b3f228831a1f710e0647455441dadf24353e7a",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797578534893_a8bd983979e41a82",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-18T07:09:09.666Z",
+      "activatedAt": "2026-12-18T07:23:44.667Z"
     }
   ]
 }
