@@ -10900,6 +10900,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T21:15:23.826Z",
       "expiresAt": 1797714923826
+    },
+    {
+      "id": "5041ac9e-d43d-42d9-8614-298e9aff9be6",
+      "firstName": "Muhammad",
+      "lastName": "Hassa",
+      "fullName": "Muhammad Hassa",
+      "email": "o18824002@email.com",
+      "phone": "+23409014235490",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "useni",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d0f88ccbee4c02e042bc6acde5f17ef1$fae09015c3cf24d89311b29765a5a10b5af54d7417d22ebb7f68710d711ed70932d7bf36eb32a0631b76b75c9885690aab47044d2969f06372d897c112693e15",
+      "registrationTokenHash": "145ba6b9ad0ff0473faf73cd808db9f5f2a4b5c4e44d36e455f95addfd8c0956",
+      "status": "pending",
+      "createdAt": "2026-12-18T22:13:26.524Z",
+      "expiresAt": 1797718406524
     }
   ]
 }
