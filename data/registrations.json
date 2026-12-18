@@ -10811,6 +10811,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T19:46:22.493Z",
       "expiresAt": 1797709582493
+    },
+    {
+      "id": "fec3c779-139a-4793-bc38-d1129757f418",
+      "firstName": "Chidinma",
+      "lastName": "Chimezie",
+      "fullName": "Chidinma Chimezie",
+      "email": "chidinmachimezie110@gmail.com",
+      "phone": "+23408105905467",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chidinma",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$26c54a8bd13bba03cdf42f8fc71ab7e2$0c59d1c957d6259cba0bccd00e7e864dba5f3ed490c1d9aa1252f2baaf0b43bb66cce1dd44126c0a19de775af6222bedd292b4bb85aabbe5556aa7df58f7cba0",
+      "registrationTokenHash": "f5a5564b33365937fe8933f4ea24a3c822f84d4b0943b61aa1014a84df497c9f",
+      "status": "pending",
+      "createdAt": "2026-12-18T19:48:45.500Z",
+      "expiresAt": 1797709725500
     }
   ]
 }
