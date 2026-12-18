@@ -10773,6 +10773,23 @@
       "paymentId": "mt_1797621447902_8d5c0d57818d933d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-18T19:17:29.474Z"
+    },
+    {
+      "id": "6e33861d-ed63-4f5c-b0b7-236fbbeab70b",
+      "firstName": "Amadi",
+      "lastName": "Peace",
+      "fullName": "Amadi Peace",
+      "email": "amadipeace2005@gmail.com",
+      "phone": "+23407066658137",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Pretty",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$db8a38b7e63ff2ee5d50d3834f635362$e87a87c926767b16cf11798176f511cef5e4489b5e7274af02494a1ad985950d244b6fa69baf23964c71fe8d6e38503ae13988938de49addeba77cd8394cd55c",
+      "registrationTokenHash": "446048bfa1561cb4dc550ce5fa4c108dd27bb82f35327d9ddddc6b91e143b0d1",
+      "status": "pending",
+      "createdAt": "2026-12-18T19:43:17.426Z",
+      "expiresAt": 1797709397426
     }
   ]
 }
