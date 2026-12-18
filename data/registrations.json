@@ -10883,6 +10883,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T20:19:05.956Z",
       "expiresAt": 1797711545956
+    },
+    {
+      "id": "8887e183-f777-4a29-9758-e9d37efd6d8f",
+      "firstName": "Ngoka",
+      "lastName": "Sunday",
+      "fullName": "Ngoka Sunday",
+      "email": "ngokasundaychinonso@gmail.com",
+      "phone": "+23409138865878",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sunday",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$141bc663e95f3cc577f2beb485429109$b574bfabc93c7ec245ab0d51303f520d5f0b3bdbc6e1f1752c9daebec58141864ab4343cf22e4cc37f88935e5df8990ea09fef88ad988c1104ab29686b85a814",
+      "registrationTokenHash": "ecc2de1e158e0ee907c934f1fbe9605c9e86da9d98e7b90fd7f8bb32a2aaa76d",
+      "status": "pending",
+      "createdAt": "2026-12-18T21:15:23.826Z",
+      "expiresAt": 1797714923826
     }
   ]
 }
