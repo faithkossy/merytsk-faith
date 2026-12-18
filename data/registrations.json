@@ -10328,6 +10328,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T07:09:09.666Z",
       "expiresAt": 1797664149666
+    },
+    {
+      "id": "52172e72-a017-4cb0-a7dc-66ddccb7573a",
+      "firstName": "Emmanuel",
+      "lastName": "Ajuka",
+      "fullName": "Emmanuel Ajuka",
+      "email": "ajukae2@gmail.com",
+      "phone": "+23408069651905",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ajuke2",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3bd51ea4fff5d91617403e4a16c15594$b18341eaf602df7a39152c806fb64f1e5043389abf7f9186115dc4349545fb6f66f72148a113fecdcdc8d9c1f21eb67e0d09805b93217c388a02fd054ad1b286",
+      "registrationTokenHash": "95b768db608885b250f52d16d0565a8039cabf06b0ec58cad7893170126aca8d",
+      "status": "pending",
+      "createdAt": "2026-12-18T07:09:26.657Z",
+      "expiresAt": 1797664166657
     }
   ]
 }
