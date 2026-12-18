@@ -1939,6 +1939,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-18T01:43:56.161Z",
       "activatedAt": "2026-12-18T01:45:58.253Z"
+    },
+    {
+      "id": "mt_user_1797578085273_595479605aee",
+      "firstName": "odama",
+      "lastName": "Cecilia",
+      "fullName": "odama Cecilia",
+      "name": "odama Cecilia",
+      "email": "cc1892434@gmail.com",
+      "phone": "+23407072096887",
+      "username": "omali",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b0ff2e7f3f379b0a6c099840a24ea96a$22171c7000be24ff1f434b1bd6b0cd8663bd5b07c25bcc896fb123724f8fef393a2f80543e0466805d34d689407f36c0f84f0257ef927e70f28d8bf0fb831924",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797578024809_75dc619b49fbb248",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-18T07:13:05.148Z",
+      "activatedAt": "2026-12-18T07:14:45.273Z"
     }
   ]
 }
