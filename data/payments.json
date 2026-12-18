@@ -14690,12 +14690,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "060abf312192bfc7e5ce9b4b42c6248cbdefdb03c764c27e36b93842dd4f4219",
       "activation": true,
       "createdAt": "2026-12-18T07:09:28.866Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-18T07:39:28.000Z"
+      "activationExpiresAt": "2026-12-18T07:39:28.000Z",
+      "supersededAt": "2026-12-18T07:22:16.076Z"
     },
     {
       "id": "mt_1797577794082_bfb465e100c97065",
@@ -14761,6 +14762,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 350000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797578534893_a8bd983979e41a82",
+      "registrationId": "258ff5f8-80c7-47eb-a7a3-81ee736da632",
+      "reference": "mt_1797578534893_24f145be54",
+      "customerName": "Patience Simeon",
+      "firstName": "Patience",
+      "lastName": "Simeon",
+      "email": "patiencesimeon87@gmail.com",
+      "phone": "+23423491295460",
+      "username": "patlove",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$73bc3709119235c3520213432da06e5b$4e6046e2bc2fc64b438445b4fa1eca34e77a089c09eea8b9b75443bb6a4467fdba78f5d496fb418d4f73426bb7b3f228831a1f710e0647455441dadf24353e7a",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3691289323",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "7f7bfd4bc9253e03ef0424b66057e51ac9a3a9eda96f17f708318b8c9c1d3446",
+      "activation": true,
+      "createdAt": "2026-12-18T07:22:16.076Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-18T07:52:15.000Z"
     }
   ]
 }
