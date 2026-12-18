@@ -10713,6 +10713,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T18:06:27.085Z",
       "expiresAt": 1797703587085
+    },
+    {
+      "id": "7c3eb7f6-f01d-4544-a4d7-61557ffa67a5",
+      "firstName": "Tajudeen",
+      "lastName": "khadijat",
+      "fullName": "Tajudeen khadijat",
+      "email": "tajudeenkhadijat6@gmail.com",
+      "phone": "+23407032201621",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "tajudeenkh",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7e7cb79feeac2ae21d659b24bc1b64fb$6199e0667f6d216264d92ce339e1cf843450149ba97bd3c97148363b74fcd878c9c81672b1bf6fd47cc51cbd6de3629376a635a344f468f67e2a2ed2a41ce499",
+      "registrationTokenHash": "a0bcfc381982cfc353c489f6e7bd1badee3403113a2686f9b4ee57cd9a7f18b8",
+      "status": "pending",
+      "createdAt": "2026-12-18T18:54:43.577Z",
+      "expiresAt": 1797706483577
     }
   ]
 }
