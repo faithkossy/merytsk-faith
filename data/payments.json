@@ -14887,6 +14887,36 @@
       "createdAt": "2026-12-18T10:47:38.716Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-18T11:17:38.000Z"
+    },
+    {
+      "id": "mt_1797591105556_4eab9db0864194f7",
+      "registrationId": "855fd2ec-9163-4c97-b9ca-cc7e6ae84b70",
+      "reference": "mt_1797591105556_3ecdeb9499",
+      "customerName": "Regina Iripia",
+      "firstName": "Regina",
+      "lastName": "Iripia",
+      "email": "ushier3@gmail.com",
+      "phone": "+23409060813153",
+      "username": "Ginapret",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d5d9faf8ff317a8dceef2c2268cb3058$17885e53f2b0525d010ef38ba0096cc18cd3bdde714fbc1d6ef01ed95fc99d93544b0784736e477c04efbc2b961fef0c21d9e7cd19c057aa5a5e06abd8a771b0",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0483254808",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "7427da4c7ade9732e59bb2cda3ee0e8fb5ac7d1b6fafdafbda43d3192a100091",
+      "activation": true,
+      "createdAt": "2026-12-18T10:51:47.497Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-18T11:21:47.000Z"
     }
   ]
 }
