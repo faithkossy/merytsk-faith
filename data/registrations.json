@@ -10218,6 +10218,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-18T01:44:08.027Z",
       "activatedAt": "2026-12-18T01:45:58.253Z"
+    },
+    {
+      "id": "cb67ccd9-fbe3-4086-b5e3-8d985e2298b5",
+      "firstName": "Nkereuwem",
+      "lastName": "Eshiet",
+      "fullName": "Nkereuwem Eshiet",
+      "email": "eshietnkereuwem7@gmail.com",
+      "phone": "+23407017204937",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "smartfx",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1495657ebeccd5b7884d96acf0dbe912$882991a65a20734b4c03cb70f3c7fa77b82085d3ac4414b24f3d82fc98814568d88fb018cb4614ee2051439401b18b7ab329abfccfd0cde5b90e0c6d2687810b",
+      "registrationTokenHash": "023b2dd22096d93e17b1052b126a77aa9f2a71afad4623a3c8639c883da8b24f",
+      "status": "pending",
+      "createdAt": "2026-12-18T06:05:13.684Z",
+      "expiresAt": 1797660313684
     }
   ]
 }
