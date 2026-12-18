@@ -10696,6 +10696,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T16:44:14.655Z",
       "expiresAt": 1797698654655
+    },
+    {
+      "id": "3471212c-6018-4498-bce5-691dbb44bf38",
+      "firstName": "Isaac",
+      "lastName": "Jeremiah",
+      "fullName": "Isaac Jeremiah",
+      "email": "jidsmith123@gmail.com",
+      "phone": "+23408074359226",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Jidsmith",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5121617e09a60eaeaa9cd97c3170c83f$af1dc10566002e10caa36a798c9a26e707714dd5bb0495c6aea285484724caa699799ea0d63a3eea510219211f5db00e6a8da2a64a4e30768c4b736b9bd17a43",
+      "registrationTokenHash": "609a3472ec9c333301c6826e68cbdf9fea7e9eb6d81726bd24b3813324d6ff51",
+      "status": "pending",
+      "createdAt": "2026-12-18T18:06:27.085Z",
+      "expiresAt": 1797703587085
     }
   ]
 }
