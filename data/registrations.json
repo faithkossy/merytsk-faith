@@ -10536,6 +10536,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T13:06:46.764Z",
       "expiresAt": 1797685606764
+    },
+    {
+      "id": "cd293bfd-5549-4ea7-96d1-9e1c5f0151dd",
+      "firstName": "Lawrence",
+      "lastName": "ezeocha",
+      "fullName": "Lawrence ezeocha",
+      "email": "lawrenceezeochaezeocha@gmail.com",
+      "phone": "+23409031625224",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "oeze9052g",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d4b93d03b1e2b6b4b91eaa33b82bf161$3c271274d00c49fa7532f8d3fcef5cc88cb44ab179ee3d5820c0dd377231311d864e97ace736b10b9660f743ea2649bad00d91920ff1483fc6de04d04b3b1bfb",
+      "registrationTokenHash": "e7672001310c51b556b32faae1e62c26b750a3a18a1a6677a2db9b7db0de3d37",
+      "status": "pending",
+      "createdAt": "2026-12-18T13:17:37.405Z",
+      "expiresAt": 1797686257405
     }
   ]
 }
