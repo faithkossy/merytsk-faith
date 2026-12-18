@@ -1979,6 +1979,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-18T07:09:09.666Z",
       "activatedAt": "2026-12-18T07:23:44.667Z"
+    },
+    {
+      "id": "mt_user_1797620315315_79375ecf6d67",
+      "firstName": "Nnor",
+      "lastName": "Faith",
+      "fullName": "Nnor Faith",
+      "name": "Nnor Faith",
+      "email": "faithnnor75@gmail.com",
+      "phone": "+23407040094126",
+      "username": "LeeLee",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$430ec39f37101b4b5024d0d5335e31a1$d48868d5c36e3a5e501250ffd8d8f2c9e8267b007a9a3e1159c067b8e306654adab7a20c51a0bd4622ce727bd7e49b21c966bb53b20749db66d139577d93a597",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797620256540_bf2bbaaa1bcb2242",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-18T18:57:07.825Z",
+      "activatedAt": "2026-12-18T18:58:35.315Z"
     }
   ]
 }
