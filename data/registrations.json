@@ -10252,6 +10252,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T06:13:22.913Z",
       "expiresAt": 1797660802913
+    },
+    {
+      "id": "f23a26c2-3efe-49f0-a75f-b23cd8a0b2f8",
+      "firstName": "Miracle",
+      "lastName": "Ugboduma",
+      "fullName": "Miracle Ugboduma",
+      "email": "miracleugboduma3@gmail.com",
+      "phone": "+23407043170921",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Miracle",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e5882608fd3b1807bce9d54294f00639$ef328b69962e9dc617bf61fb5708299369e97ec69fda2d16259638c9f07d6c50bf8408ffcab96a9061c7f93febe9b83ebe55e2b24d1852ddd30729b74024e8bc",
+      "registrationTokenHash": "eccf8901c1d6fdb9cf615526b3b01747c827aecfee4c37090bc73c7030cf549c",
+      "status": "pending",
+      "createdAt": "2026-12-18T06:23:35.980Z",
+      "expiresAt": 1797661415980
     }
   ]
 }
