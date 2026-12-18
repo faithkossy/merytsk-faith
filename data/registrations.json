@@ -10679,6 +10679,23 @@
       "paymentId": "mt_1797608768723_1481669d6c495f18",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-18T15:46:10.221Z"
+    },
+    {
+      "id": "33ef066e-8ef8-4fce-9ad4-7429777df457",
+      "firstName": "Emmanuel",
+      "lastName": "Joseph",
+      "fullName": "Emmanuel Joseph",
+      "email": "josy0smart00.fundz@gmail.com",
+      "phone": "+23409028109439",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Joseph",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$052069a997f31abafc489cc482ff33c6$08ddc3f402a8c35b316145f91d2898e61aa315b28c93b58a3a4cf0246afd46b1fde5e788daa3a6e9723d0c8e77027c08cd3457152b00f84c4d11cb48517e2dba",
+      "registrationTokenHash": "5f6144dd230b548fa01183c6cc88f91e14d231045eea4820db21ad16886fecb0",
+      "status": "pending",
+      "createdAt": "2026-12-18T16:44:14.655Z",
+      "expiresAt": 1797698654655
     }
   ]
 }
