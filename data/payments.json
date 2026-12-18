@@ -15068,6 +15068,36 @@
       "createdAt": "2026-12-18T14:26:18.734Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-18T14:56:18.000Z"
+    },
+    {
+      "id": "mt_1797604064816_aad49d8d55125086",
+      "registrationId": "1821cd5b-f0a2-430c-9b0d-d5e1bbb2187e",
+      "reference": "mt_1797604064816_4f70926952",
+      "customerName": "Amaka Denis",
+      "firstName": "Amaka",
+      "lastName": "Denis",
+      "email": "amaka330denis@gmail.com",
+      "phone": "+23408133719588",
+      "username": "amarity",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9aa0fc3b1f1041b5aadfc85adc393e88$b7584f3e77be3e1c5829e2b2f4d3bad1b4207437c4390453041a8298230a30cd2663107d08e8c670ef39885188393f56a20744bd265528e39bbc43406b23e8a8",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3249595265",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "8868934e381e70148eaf33b0c47ff158822ddfb1c4e0545b909c60702ce25060",
+      "activation": true,
+      "createdAt": "2026-12-18T14:27:46.113Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-18T14:57:45.000Z"
     }
   ]
 }
