@@ -1,133 +1,133 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-17T23:29:13.761Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T23:29:14.050Z",
   "source": "dummyjson",
   "tasks": [
     {
-      "id": "2026-12-18-product-8-181",
+      "id": "2026-12-19-product-152-92",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Dior J'adore",
-        "image": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/thumbnail.webp",
+        "name": "Tennis Racket",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Marni Red & Black Suit",
-        "image": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/thumbnail.webp",
+        "name": "Sports Sneakers Off White Red",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-18-product-124-174",
+      "id": "2026-12-19-product-140-86",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "iPhone X",
-        "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp",
+        "name": "Basketball",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Prada Women Bag",
-        "image": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/thumbnail.webp",
+        "name": "Man Short Sleeve Shirt",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-18-product-194-31",
+      "id": "2026-12-19-product-192-121",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Women's Wrist Watch",
-        "image": "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/thumbnail.webp",
+        "name": "Rolex Datejust Women",
+        "image": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Lemon",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/lemon/thumbnail.webp",
+        "name": "iPhone 5s",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-18-product-161-11",
+      "id": "2026-12-19-product-127-14",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Samsung Galaxy Tab White",
-        "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp",
+        "name": "Oppo K1",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
+        "name": "Knoll Saarinen Executive Conference Chair",
+        "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-19-product-72-59",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Slotted Turner",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Glass",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-19-product-107-128",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Beats Flex Wireless Earphones",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Realme C35",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-19-product-11-89",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
         "name": "Annibale Colombo Bed",
         "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp",
         "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-18-product-99-178",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Amazon Echo Plus",
-        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp",
-        "emoji": "📦"
       },
       "productB": {
-        "name": "Corset Leather With Skirt",
-        "image": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/thumbnail.webp",
+        "name": "Nike Baseball Cleats",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-18-product-1-13",
+      "id": "2026-12-19-product-54-111",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Essence Mascara Lash Princess",
-        "image": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp",
+        "name": "Citrus Squeezer Yellow",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Bedside Table African Cherry",
-        "image": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-18-product-143-125",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Cricket Bat",
-        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Oppo A57",
-        "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-18-product-67-90",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Mug Tree Stand",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Puma Future Rider Trainers",
-        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp",
+        "name": "Selfie Stick Monopod",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/thumbnail.webp",
         "emoji": "📦"
       }
     }
