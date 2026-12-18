@@ -10849,6 +10849,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T19:50:44.733Z",
       "expiresAt": 1797709844733
+    },
+    {
+      "id": "70ee2faf-6c08-4974-820a-cd65e017964a",
+      "firstName": "Ikenna",
+      "lastName": "Ugwu",
+      "fullName": "Ikenna Ugwu",
+      "email": "mikechibike26@gmail.com",
+      "phone": "+23409067328555",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Daniel1415",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0f888c116555af3198a55e3b82c4082c$c50da2f80dc7765eab12ecb12d560ab85a6ed3b8117a2bfd36cd0f97b6a5c2da038305c759d6f153e91e1f0fbafaebdcbaf78ab91a41bf4ee76f591c0648f976",
+      "registrationTokenHash": "5c2c34f2e71bcf5c39aea627610322df86a79894270fd8e111d12be2452ceb50",
+      "status": "pending",
+      "createdAt": "2026-12-18T20:18:19.179Z",
+      "expiresAt": 1797711499179
     }
   ]
 }
