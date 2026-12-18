@@ -10410,6 +10410,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T08:14:47.505Z",
       "expiresAt": 1797668087505
+    },
+    {
+      "id": "f85acd1d-8da4-4f56-adc2-fd67ecd27518",
+      "firstName": "Suraj",
+      "lastName": "Bawa",
+      "fullName": "Suraj Bawa",
+      "email": "bawasuraj31@gmail.com",
+      "phone": "+23408103586445",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "bigjoh",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e060ea9a9538a09e0bc32f5f1a286c44$c6bf5520e52c75f756d6acf5628805a834548db17a1a2a04b322a0e107831e5a8ec1e24c82d2ffbaa7f58d275bb62c1a3c5d21452fac840bce3f5d9b11fc5c27",
+      "registrationTokenHash": "8802e1d80ebd528984c1059d81017c9f246427fc0d3a50444942683c0f8cdf80",
+      "status": "pending",
+      "createdAt": "2026-12-18T08:54:13.775Z",
+      "expiresAt": 1797670453775
     }
   ]
 }
