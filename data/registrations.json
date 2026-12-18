@@ -10452,6 +10452,23 @@
       "paymentId": "mt_1797585685493_48b327e28f917a79",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-18T09:21:26.758Z"
+    },
+    {
+      "id": "08731ae5-2ee8-4e2c-af8b-dd1c459369e7",
+      "firstName": "Zachang",
+      "lastName": "Yakubu",
+      "fullName": "Zachang Yakubu",
+      "email": "zachangyakubu6@gmail.com",
+      "phone": "+23409161644098",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "System",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d42dfb51b6b5e755122deba76399e20d$ff7a77f2b15478f8d88fb9eab4cd88489755d735bbd69102c08296dafbe917475f00f06dff5e96f48e127b08c0ca4db8181fe6fa97cdb365d66d6af5f546aacd",
+      "registrationTokenHash": "e8b36adf61e5491ec02ea451f3808954cb5593e33c05de4ff773f33b43189a51",
+      "status": "pending",
+      "createdAt": "2026-12-18T10:46:34.639Z",
+      "expiresAt": 1797677194639
     }
   ]
 }
