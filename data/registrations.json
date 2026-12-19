@@ -10612,10 +10612,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-18T14:25:46.492Z",
       "expiresAt": 1797690346492,
-      "selectedPackage": "trial",
-      "paymentId": "mt_1797603977460_012f81cb39c8b8f6",
+      "selectedPackage": "creator",
+      "paymentId": "mt_1797676402426_2946a72479cbf787",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-18T14:26:18.734Z"
+      "updatedAt": "2026-12-19T10:33:23.732Z"
     },
     {
       "id": "1821cd5b-f0a2-430c-9b0d-d5e1bbb2187e",
