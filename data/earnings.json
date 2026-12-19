@@ -6701,10 +6701,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-18T05:09:11.507Z"
+        },
+        {
+          "id": "earn_upload_1797657149981_quarkwejdr",
+          "reference": "upload_2026-12-19_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-19T05:12:34.567Z"
         }
       ],
-      "total": 3270,
-      "updatedAt": "2026-12-18T05:09:11.507Z"
+      "total": 4360,
+      "updatedAt": "2026-12-19T05:12:34.567Z"
     },
     "mt_user_1797448608311_2e603c101eae": {
       "transactions": [
