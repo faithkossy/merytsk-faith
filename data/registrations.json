@@ -11010,10 +11010,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-19T06:20:28.585Z",
       "expiresAt": 1797747628585,
-      "selectedPackage": "director",
-      "paymentId": "mt_1797715263240_2c068b6c59cf9879",
+      "selectedPackage": "novice",
+      "paymentId": "mt_1797715328172_391e44da8bf73e6b",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-19T21:21:04.580Z"
+      "updatedAt": "2026-12-19T21:22:09.194Z"
     },
     {
       "id": "c1c8f41f-c865-4e4a-ac51-ee6ea2d634c2",
