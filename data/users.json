@@ -2039,6 +2039,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-19T09:30:08.036Z",
       "activatedAt": "2026-12-19T11:07:33.851Z"
+    },
+    {
+      "id": "mt_user_1797690896770_0b2a5183a862",
+      "firstName": "George",
+      "lastName": "Justice",
+      "fullName": "George Justice",
+      "name": "George Justice",
+      "email": "gjustice530@gmail.com",
+      "phone": "+23408134376334",
+      "username": "betapikin",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f3c7002903d49b126c6f4c1323f8ef3c$1b198e625fb1c8fd17eb00299ba05f10ae6589a4181842b656d6af9a3a4a71420542eca60ae0488a698cad61820069cef0a697c1c2d2e345362700088232adcb",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797690646885_7aef4b5785724f7d",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-19T13:36:02.168Z",
+      "activatedAt": "2026-12-19T14:34:56.770Z"
     }
   ]
 }
