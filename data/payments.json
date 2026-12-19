@@ -15062,12 +15062,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "dd4464168498065320c26031b2611f86abc921ac0027773fddbe13c80b3703c3",
       "activation": true,
       "createdAt": "2026-12-18T14:26:18.734Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-18T14:56:18.000Z"
+      "activationExpiresAt": "2026-12-18T14:56:18.000Z",
+      "supersededAt": "2026-12-19T10:33:23.732Z"
     },
     {
       "id": "mt_1797604064816_aad49d8d55125086",
@@ -15409,6 +15410,36 @@
       "createdAt": "2026-12-19T08:28:13.299Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-19T08:58:13.000Z"
+    },
+    {
+      "id": "mt_1797676402426_2946a72479cbf787",
+      "registrationId": "84f31791-601a-46f4-be58-6a4c48eb33a9",
+      "reference": "mt_1797676402427_0951aba266",
+      "customerName": "Resident Goodluck",
+      "firstName": "Resident",
+      "lastName": "Goodluck",
+      "email": "residentgoodluck6@gmail.com",
+      "phone": "+23409167881369",
+      "username": "Goodluck",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0cc7859be2afc0468617253223c93502$6ed88c1dd39624cc8cf150d59655df084d158a0dbc7b5ca2fd631d0f232fc6b53724fe36be0fee8bc34ab0c4ee1357e431d5580cf18dd80ed52313ab57e0a512",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0845429648",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "5499d2d29c96e4020bcddbf64b28ebd92b5af375d2ddcddb22df310971d80823",
+      "activation": true,
+      "createdAt": "2026-12-19T10:33:23.732Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-19T11:03:23.000Z"
     }
   ]
 }
