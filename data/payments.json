@@ -15319,6 +15319,36 @@
       "createdAt": "2026-12-18T22:14:00.226Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-18T22:44:00.000Z"
+    },
+    {
+      "id": "mt_1797660704271_b091bca7f6dfd72c",
+      "registrationId": "9dd32c00-9811-4d99-8102-2eecbffd8bc9",
+      "reference": "mt_1797660704272_cc68614f63",
+      "customerName": "Oko Uhure",
+      "firstName": "Oko",
+      "lastName": "Uhure",
+      "email": "sanctus@gmail.com",
+      "phone": "+23481472571321",
+      "username": "uhere",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5c2d0cdade29ff2cb2fbf1f06dd5fa56$6d0a5e65fb824e1e418192634ae2dc2bfec891e17fba5876200cba1995c94967f057017dd517bc629fad6dcb15c3fd797adaef405dce527641ad3f7e53d19dae",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1284599695",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "ee942c075acac6b1946f1f14b16796f7dc092a86598947d80b0855bf28024b17",
+      "activation": true,
+      "createdAt": "2026-12-19T06:11:45.645Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-19T06:41:45.000Z"
     }
   ]
 }
