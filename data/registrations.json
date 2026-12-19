@@ -10993,6 +10993,23 @@
       "paymentId": "mt_1797660704271_b091bca7f6dfd72c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-19T06:11:45.645Z"
+    },
+    {
+      "id": "13b1d48d-19fb-4920-82ab-e4b51610f0c7",
+      "firstName": "Blessing",
+      "lastName": "Imeh",
+      "fullName": "Blessing Imeh",
+      "email": "blessingimeh63@gmail.com",
+      "phone": "+23408167939672",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Berri556",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6660977a0a8859f51273a7463662c4da$11924e98af635d3d5267e4131a1c1e343462524acd8224b7b530e0072ad86c19ffe643a8238f82803fc58d4ca8ca8c539e6c3ef536c5215edb5cfb65be6fb5b2",
+      "registrationTokenHash": "c11fcb4943c0a4dbecc2c88660134f9d1bcfbee40264eb0f8b6ac65463848124",
+      "status": "pending",
+      "createdAt": "2026-12-19T06:20:28.585Z",
+      "expiresAt": 1797747628585
     }
   ]
 }
