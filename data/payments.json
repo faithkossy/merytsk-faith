@@ -14943,12 +14943,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "430f6b11501cc387fa926c78abbe456391aec818d5ed2a17cb924e0bffa16d28",
       "activation": true,
       "createdAt": "2026-12-18T11:05:43.698Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-18T11:35:43.000Z"
+      "activationExpiresAt": "2026-12-18T11:35:43.000Z",
+      "supersededAt": "2026-12-19T21:21:04.580Z"
     },
     {
       "id": "mt_1797594094913_9047b208d5d9558f",
@@ -15819,6 +15820,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 1550000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797715263240_2c068b6c59cf9879",
+      "registrationId": "13b1d48d-19fb-4920-82ab-e4b51610f0c7",
+      "reference": "mt_1797715263241_9166d14b40",
+      "customerName": "Blessing Imeh",
+      "firstName": "Blessing",
+      "lastName": "Imeh",
+      "email": "blessingimeh63@gmail.com",
+      "phone": "+23408167939672",
+      "username": "Berri556",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6660977a0a8859f51273a7463662c4da$11924e98af635d3d5267e4131a1c1e343462524acd8224b7b530e0072ad86c19ffe643a8238f82803fc58d4ca8ca8c539e6c3ef536c5215edb5cfb65be6fb5b2",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1445884642",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "5ad5473f7857afa97e87e165eddf142d9e6ac31ddc9955e50140da8a2f364e36",
+      "activation": true,
+      "createdAt": "2026-12-19T21:21:04.580Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-19T21:51:04.000Z"
     }
   ]
 }
