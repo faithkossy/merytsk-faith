@@ -11171,6 +11171,23 @@
       "paymentId": "mt_1797683814186_1a6694ed0820a204",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-19T12:36:55.532Z"
+    },
+    {
+      "id": "e91a7963-2b3d-4d41-ab0f-f6e07164c8f8",
+      "firstName": "Anna",
+      "lastName": "Mandam",
+      "fullName": "Anna Mandam",
+      "email": "mandamanacaleb@gmail.com",
+      "phone": "+23408100476574",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mandamAnn",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1b8112023cfdfd81b8b48cb6917af710$c07ec97f3f23858a5fc7bbb7f69484b71a82441f2219206fdc89a4e6c6181975a55210726a0ef9bf808aae6688c8902b65b8fbd6bebc296cae1df445cb9d9183",
+      "registrationTokenHash": "65937fa1f36f5a6a89d66be21f4c020ee49baef75465556cf855d16a186713c2",
+      "status": "pending",
+      "createdAt": "2026-12-19T13:13:28.290Z",
+      "expiresAt": 1797772408290
     }
   ]
 }
