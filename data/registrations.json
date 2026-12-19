@@ -10955,6 +10955,23 @@
       "status": "pending",
       "createdAt": "2026-12-18T22:55:33.563Z",
       "expiresAt": 1797720933563
+    },
+    {
+      "id": "49bca748-5283-4043-b864-e8c76fef58bd",
+      "firstName": "Nifemi",
+      "lastName": "Esther",
+      "fullName": "Nifemi Esther",
+      "email": "nifemioludetaiwo@gmail.com",
+      "phone": "+23409033122956",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "nifemi5",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d413d560676d4ac9b0597373de26f6ad$4355debc2098f7a01ddd6ef8542a507478229680ee663507b43110880b9dbf5275e6f8c65caf1d1c741615987029799792486e446f94683c21818291da6621ca",
+      "registrationTokenHash": "ffb9058ceb4162fb2f4b9c6c931bdb6c8fd0d6389f80dded5c0b6b6e35da8886",
+      "status": "pending",
+      "createdAt": "2026-12-19T00:26:07.494Z",
+      "expiresAt": 1797726367494
     }
   ]
 }
