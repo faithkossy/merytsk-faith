@@ -6157,10 +6157,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-18T08:52:30.958Z"
+        },
+        {
+          "id": "earn_upload_1797672344088_nmpl93zh22",
+          "reference": "upload_2026-12-19_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-19T09:25:45.576Z"
         }
       ],
-      "total": 80190,
-      "updatedAt": "2026-12-18T08:52:30.958Z"
+      "total": 81280,
+      "updatedAt": "2026-12-19T09:25:45.576Z"
     },
     "mt_user_1797166319749_002f22163417": {
       "transactions": [
