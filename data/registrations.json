@@ -11231,6 +11231,23 @@
       "status": "pending",
       "createdAt": "2026-12-19T13:45:00.823Z",
       "expiresAt": 1797774300823
+    },
+    {
+      "id": "a59298ab-53c7-41aa-b53e-d28c61d13862",
+      "firstName": "Joshua",
+      "lastName": "Abutu",
+      "fullName": "Joshua Abutu",
+      "email": "abutujoshua7@gmail.com",
+      "phone": "+23407079502057",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Muller001",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$15d2b51fd330069112be1a423b2fbf6c$398f32f17733308fd18a8fa6f9dfed6ee49bbf8412675c3af4b267910f8e56dde515d4a15321cdaf901475fd13b97fd8e1086d3955ee9ab70bbc0061c374b5f1",
+      "registrationTokenHash": "b9302fd76f732f141e943e833ca4f6b182761fdcd33fac7ea0f13f14c23fa279",
+      "status": "pending",
+      "createdAt": "2026-12-19T14:50:56.111Z",
+      "expiresAt": 1797778256111
     }
   ]
 }
