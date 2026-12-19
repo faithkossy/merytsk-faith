@@ -2059,6 +2059,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-19T13:36:02.168Z",
       "activatedAt": "2026-12-19T14:34:56.770Z"
+    },
+    {
+      "id": "mt_user_1797711723104_8a589450c395",
+      "firstName": "Lauratu",
+      "lastName": "Bello",
+      "fullName": "Lauratu Bello",
+      "name": "Lauratu Bello",
+      "email": "bellolauratu090@gmail.com",
+      "phone": "+23408031580769",
+      "username": "Laura12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9da7d5d87de968ee1d31f9c4a32ce8b9$ccc146a39559307aa7ee8d0f7d0bf525dc0ffd76a378447ee8d70393cba0e94bfafca0a154b284c8f69bdaad0a9d0b6aa3d51c7153c8185336344fa92c55d005",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797711391725_c506a35cd302fd34",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-19T20:14:10.910Z",
+      "activatedAt": "2026-12-19T20:22:03.104Z"
     }
   ]
 }
