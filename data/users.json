@@ -2019,6 +2019,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-18T19:48:45.500Z",
       "activatedAt": "2026-12-18T19:50:43.701Z"
+    },
+    {
+      "id": "mt_user_1797678453851_cb2e73d54b9e",
+      "firstName": "Oduwole",
+      "lastName": "Kenny",
+      "fullName": "Oduwole Kenny",
+      "name": "Oduwole Kenny",
+      "email": "bellajeferry803@gmail.com",
+      "phone": "+23409030421333",
+      "username": "Temilola",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$59e45aa3b695597bc1dd3229b7c923c0$694d2ddf9496a6614d8b57f0099ea2f52a69bf65219a532262d78b9a36d630b3fa1077ad1b4bac4f08a471564ad57f75d770c5bbef34133cb05c8f62b8d3e5b4",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797677352744_40e34b0537de2771",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-19T09:30:08.036Z",
+      "activatedAt": "2026-12-19T11:07:33.851Z"
     }
   ]
 }
