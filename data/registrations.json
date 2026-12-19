@@ -11213,6 +11213,23 @@
       "paymentId": "mt_1797687382694_4fcb7b1aa86fc5a2",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-19T13:36:23.871Z"
+    },
+    {
+      "id": "7b156f5c-42c3-4f9e-94ad-ce3cf8900e97",
+      "firstName": "Prosper",
+      "lastName": "Favour",
+      "fullName": "Prosper Favour",
+      "email": "prosperfavour364@gmail.com",
+      "phone": "+23407078607595",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "prosper",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$561e19530cc6956ddbb7ba96567472ef$ca189835ecac7327ca9eb06da954ae972dd3cd8500f9dba3c2b87ff20f4385c6eb0a9cd78da56deeb9bf8282534db71a043eeb6152e96d25ea96439ec32fb3d4",
+      "registrationTokenHash": "98aceaad97bca96ca01a714aeec2ee1dc3442b634aaa28f3d9dbccde5edabb86",
+      "status": "pending",
+      "createdAt": "2026-12-19T13:45:00.823Z",
+      "expiresAt": 1797774300823
     }
   ]
 }
