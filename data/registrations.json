@@ -11248,6 +11248,23 @@
       "status": "pending",
       "createdAt": "2026-12-19T14:50:56.111Z",
       "expiresAt": 1797778256111
+    },
+    {
+      "id": "ce8acf0d-079e-4c73-ad18-5ea78f073214",
+      "firstName": "Dauda",
+      "lastName": "Dauda",
+      "fullName": "Dauda Dauda",
+      "email": "faruqdauda16@gmail.com",
+      "phone": "+23408169509909",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "OGEXCHANGE",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$fbdc1aefe175a1c94f0feaaac5517d55$3456eb6f56c630f0d5ee30bc2e12459630362d785d37b3e56e38f98cc65a9dc62e91897f4069e167b79140895b79713598da3d8708c683cc5d3be8db3df7fd03",
+      "registrationTokenHash": "82765456062fefbc30566c7789783e63bd5ad023b98453069beb2e0bba0909cc",
+      "status": "pending",
+      "createdAt": "2026-12-19T16:23:21.395Z",
+      "expiresAt": 1797783801395
     }
   ]
 }
