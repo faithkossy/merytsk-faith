@@ -11010,6 +11010,23 @@
       "status": "pending",
       "createdAt": "2026-12-19T06:20:28.585Z",
       "expiresAt": 1797747628585
+    },
+    {
+      "id": "c1c8f41f-c865-4e4a-ac51-ee6ea2d634c2",
+      "firstName": "Grace",
+      "lastName": "Nyiahule",
+      "fullName": "Grace Nyiahule",
+      "email": "nyiahuleg@gmail.com",
+      "phone": "+23408158166628",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Shine22",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b22602ac019ea33d6413a09b5de9ab2b$6596ea029ccca2e6b035ce581507efc34b076d1346cce0719cd309bc2df1ae5388b137074061111ddb6387eeb82636b0b32f8c8cfc403c9b094adab7e9609ee9",
+      "registrationTokenHash": "9e33b806746417d39d87d8f94694403fb0d6c031b362f34255056c9f5c90cb14",
+      "status": "pending",
+      "createdAt": "2026-12-19T06:23:40.572Z",
+      "expiresAt": 1797747820572
     }
   ]
 }
