@@ -9851,10 +9851,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-19T20:45:52.296Z"
+        },
+        {
+          "id": "earn_recommendation_1797798091892_hoarzidxrf",
+          "reference": "recommendation_2026-12-20_2026-12-20-product-167-7",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-20T20:21:33.452Z"
         }
       ],
-      "total": 9650,
-      "updatedAt": "2026-12-19T20:45:52.296Z"
+      "total": 10700,
+      "updatedAt": "2026-12-20T20:21:33.452Z"
     }
   }
 }
