@@ -11544,6 +11544,23 @@
       "paymentId": "mt_1797796896258_5c9fd90f401bbb6d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-20T20:01:37.615Z"
+    },
+    {
+      "id": "f4f14a76-abd3-4dd9-9d9b-d778b8ca3481",
+      "firstName": "Nelson",
+      "lastName": "Akachukwu",
+      "fullName": "Nelson Akachukwu",
+      "email": "nelsonakachukwu81@gmail.com",
+      "phone": "+23409067928654",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Neil",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$741bb978690a47f162df0a8b8adbae26$5e54326a732ed133526b33d0a537f63ef7ec60e4e3e1b94a2f4778c7453dfedc65303a789437d3cd6a9e5820bbe12d9b0cb7562fc47a0fd61ef657fd40fe37be",
+      "registrationTokenHash": "be2bc70cd9c7d8991f854192555467034ec8a04b6cae43738068aece9d6472d5",
+      "status": "pending",
+      "createdAt": "2026-12-20T21:07:51.112Z",
+      "expiresAt": 1797887271112
     }
   ]
 }
