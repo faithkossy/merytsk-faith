@@ -11409,6 +11409,23 @@
       "paymentId": "mt_1797747362134_96ea6d435ccc3da0",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-20T06:16:03.387Z"
+    },
+    {
+      "id": "70d2fbe8-afd2-4e39-a713-dd13d9e5fe2f",
+      "firstName": "Ogbonna",
+      "lastName": "Nneoma",
+      "fullName": "Ogbonna Nneoma",
+      "email": "faithnneoma008@gmail.com",
+      "phone": "+23408137022134",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "faithnneom",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$052b7e8d744f6107a73be6b375ac3ae4$2518caedf4dc3e15df0c904c2e562a866584e1a5e8824afad7a4ab19715f315a6635a8c1948121cabf117dd2f3f9e5d4b1da52e079f2a8e201aaefad8e597950",
+      "registrationTokenHash": "8e1d32105933f334201dd8e835c8396ab138c786612ea53caf69e621e5f9c06e",
+      "status": "pending",
+      "createdAt": "2026-12-20T09:40:27.266Z",
+      "expiresAt": 1797846027266
     }
   ]
 }
