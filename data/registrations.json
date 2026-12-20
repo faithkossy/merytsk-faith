@@ -11489,6 +11489,23 @@
       "paymentId": "mt_1797790364607_ced6978d3b78a116",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-20T18:12:45.857Z"
+    },
+    {
+      "id": "9eb1800d-6cd9-4f6d-bbc0-5b8c1ad52b22",
+      "firstName": "Selina",
+      "lastName": "Gomez",
+      "fullName": "Selina Gomez",
+      "email": "abbahselinagomez@gmail.com",
+      "phone": "+23409165591255",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mai",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$50a6d535af6ed4d9370a4a00ce6e1a5e$1519e9b58bbcb7f2db63a576791a315065077f2f574c3f4dbb60669e841d136c51b2f73197c707a1d3ac8aebfe44a4692f9948dbff58919205a46789dc39a406",
+      "registrationTokenHash": "d8df2e6352fb8a7fd5fc50d2cf6de0e1c661c0fc4319675621ff9c96348f5136",
+      "status": "pending",
+      "createdAt": "2026-12-20T18:49:10.601Z",
+      "expiresAt": 1797878950601
     }
   ]
 }
