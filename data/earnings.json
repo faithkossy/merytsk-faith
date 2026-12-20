@@ -7093,10 +7093,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-19T05:12:34.567Z"
+        },
+        {
+          "id": "earn_upload_1797743407080_xs0j7cm4p5",
+          "reference": "upload_2026-12-20_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-20T05:10:08.345Z"
         }
       ],
-      "total": 4360,
-      "updatedAt": "2026-12-19T05:12:34.567Z"
+      "total": 5450,
+      "updatedAt": "2026-12-20T05:10:08.345Z"
     },
     "mt_user_1797448608311_2e603c101eae": {
       "transactions": [
