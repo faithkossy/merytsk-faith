@@ -11506,6 +11506,23 @@
       "status": "pending",
       "createdAt": "2026-12-20T18:49:10.601Z",
       "expiresAt": 1797878950601
+    },
+    {
+      "id": "da2203f0-ac04-422b-a918-8e445f2fe187",
+      "firstName": "Egbegi",
+      "lastName": "Samuel",
+      "fullName": "Egbegi Samuel",
+      "email": "egbegisamuel@gmail.com",
+      "phone": "+23408154790197",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ACHIKII",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$26b2d23586405a28a8cf8b15069625c5$fcc16bfc444a90289bdf68b0b1d2cd9f0edd93d85658cfd85bcc2645793205f9aa818c5922174267e64f5bb533fdcb152eff5629685f7640f721d6ea6f3c27e2",
+      "registrationTokenHash": "cd490066c879f2d164e137021753d872ecbe54b721dec74176946754d121ab8b",
+      "status": "pending",
+      "createdAt": "2026-12-20T19:04:40.996Z",
+      "expiresAt": 1797879880996
     }
   ]
 }
