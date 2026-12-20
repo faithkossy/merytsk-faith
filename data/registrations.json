@@ -11402,9 +11402,13 @@
       "referredBy": "lazarus50",
       "passwordHash": "scrypt$410bf8a804af3e775970c6abd67ec375$c5d7fe12091402aca9cad7adb0917eb1292ff7ae35bcaf9bd2e40128da9dd39cbeb1203d45161dcffb53ca37efde4cf07305c13c5f5d608a679dba5106f089b2",
       "registrationTokenHash": "03448bc7fce43d9930a2e6b89fd969f806a1a64b6cb5699c7b2f50d376dfa219",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-20T06:15:43.177Z",
-      "expiresAt": 1797833743177
+      "expiresAt": 1797833743177,
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797747362134_96ea6d435ccc3da0",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-20T06:16:03.387Z"
     }
   ]
 }
