@@ -11426,6 +11426,23 @@
       "status": "pending",
       "createdAt": "2026-12-20T09:40:27.266Z",
       "expiresAt": 1797846027266
+    },
+    {
+      "id": "d7a72ab1-73a7-4f04-8b5b-ecd8a1789ee6",
+      "firstName": "Chinonye",
+      "lastName": "Rejoice",
+      "fullName": "Chinonye Rejoice",
+      "email": "rejoicechinonye520@gmail.com",
+      "phone": "+23409134477720",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chibaby",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ea16b7a6877052cf25bf8d058c52ecd4$78a06e05603a430ab4137942fdb9ad375797e26415558607ebcef7dd729af65a6e26d3956e3104a7428b5d04e8706f4db47324b9c8b726ff1bb2fde538de5dc2",
+      "registrationTokenHash": "6ae6eea87ad756e259e3a6b3136d614dc08fb6d503960acd351ae65c43455a29",
+      "status": "pending",
+      "createdAt": "2026-12-20T13:38:40.714Z",
+      "expiresAt": 1797860320714
     }
   ]
 }
