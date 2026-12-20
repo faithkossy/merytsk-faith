@@ -11447,6 +11447,23 @@
       "paymentId": "mt_1797773951564_e1914fc65b396354",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-20T13:39:13.038Z"
+    },
+    {
+      "id": "28cb977c-8863-4916-9492-7d23ea09b1a0",
+      "firstName": "Deborah",
+      "lastName": "chiwar",
+      "fullName": "Deborah chiwar",
+      "email": "chiwarkabu8@gmail.com",
+      "phone": "+23409065740704",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Debbie1234",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4ea8716e91ce15cf006437ba590b811e$9d4fcd54a9b01d337277da7915e0e7b327d42f721c7c725db6939629cced0a8bbada321dab23053e84d5774ec9fba13f8e1b6ed93914e2e59fd10dabcfd38057",
+      "registrationTokenHash": "48695861fc205b1b49c00dc819ec7d16783facded5f738551657287124a1caa3",
+      "status": "pending",
+      "createdAt": "2026-12-20T14:55:40.543Z",
+      "expiresAt": 1797864940543
     }
   ]
 }
