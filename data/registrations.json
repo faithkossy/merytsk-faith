@@ -11582,6 +11582,23 @@
       "paymentId": "mt_1797812032844_6165805770a79eb6",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-21T00:13:54.211Z"
+    },
+    {
+      "id": "ce352bc1-8534-4d50-9959-1de54cad42d1",
+      "firstName": "Samuel",
+      "lastName": "Ekuase",
+      "fullName": "Samuel Ekuase",
+      "email": "ekuaseiwinosa22@gmail.com",
+      "phone": "+23408025997889",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Pennywise2",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5d6a3ee561a4ab62ebc9d7f9cb6bf9ca$8cabd272af31e5fab016409730818baf5b8b97cc8e3db06616c461065d8f54356ab47224d9a09be3c62b35bd540c8d6dd3604ae92f4f95e975ffcb1304a81381",
+      "registrationTokenHash": "25394637368cb356e07a709db23812f79bf4fb75950efe51eb731d94fb875e1e",
+      "status": "pending",
+      "createdAt": "2026-12-21T07:21:08.372Z",
+      "expiresAt": 1797924068372
     }
   ]
 }
