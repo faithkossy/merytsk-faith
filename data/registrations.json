@@ -11645,6 +11645,23 @@
       "paymentId": "mt_1797843868998_3219d40719874e5a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-21T09:04:30.152Z"
+    },
+    {
+      "id": "aaac2922-5ba6-47a6-8311-7d55b847ba3b",
+      "firstName": "Destiny",
+      "lastName": "Godwin",
+      "fullName": "Destiny Godwin",
+      "email": "dg504221@gmail.com",
+      "phone": "+23408147374727",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Heisdestin",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7836b2882c3291d103f6672d0bc92f35$712dd6729c6a00480530c8a5731692edb34b24205a2ec7ac20a84e997da620df82a2941be658e9fd9dd191f3bddb204fa2a9d298527632b232ee29682465dabc",
+      "registrationTokenHash": "f73f9e536b672085d4cf8cb2e9f97f0adbda2a6cf3e14a6aa589421c16bfec65",
+      "status": "pending",
+      "createdAt": "2026-12-21T09:49:57.912Z",
+      "expiresAt": 1797932997912
     }
   ]
 }
