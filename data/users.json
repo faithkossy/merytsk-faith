@@ -2079,6 +2079,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-19T20:14:10.910Z",
       "activatedAt": "2026-12-19T20:22:03.104Z"
+    },
+    {
+      "id": "mt_user_1797889312131_466fc26551ee",
+      "firstName": "Mike",
+      "lastName": "Nwaufo",
+      "fullName": "Mike Nwaufo",
+      "name": "Mike Nwaufo",
+      "email": "mikechukwuemeka97@gmail.com",
+      "phone": "+23408104083274",
+      "username": "mike",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3a79ec42ba43715f47df7cde50495ea1$cbc03afb161a456824f0d7019094a60ee87c85c422a6485e48c40e7037c571b4e6e9dfdbbe9396f4d2ab9b7b1d6b5e4d371d170c3f02b04f3534cba10e407c93",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797889064348_ef527b0619163206",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-21T21:32:37.118Z",
+      "activatedAt": "2026-12-21T21:41:52.131Z"
     }
   ]
 }
