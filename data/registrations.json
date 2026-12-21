@@ -11603,6 +11603,23 @@
       "paymentId": "mt_1797837678053_d4ebdaae13433667",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-21T07:21:19.393Z"
+    },
+    {
+      "id": "56b5b4f2-2b09-4172-a02e-3d398262b875",
+      "firstName": "Meremnma",
+      "lastName": "Favour",
+      "fullName": "Meremnma Favour",
+      "email": "meremnma2010@gmail.com",
+      "phone": "+23409018391548",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "meremnma",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$92d28b3407eb4abba84c66502505cd3b$f5b3bee560ebbe7e5fa63ed51144a638cc1be67809aaf27d313bf856a6c38343529e37316686fe2495eb31e52d4f3b44ae01ca6a0daf936fc48323b1eee07888",
+      "registrationTokenHash": "a6128b381697294329388d68ec372d624839cd0a41ff72d8e4ca6f660d168e01",
+      "status": "pending",
+      "createdAt": "2026-12-21T07:35:44.449Z",
+      "expiresAt": 1797924944449
     }
   ]
 }
