@@ -38,8 +38,9 @@
       "bank": "Moniepoint Microfinance Bank",
       "accountNumber": "5539905021",
       "accountName": "IKENYE MICHAEL EBUBE",
-      "status": "Pending",
-      "createdAt": "2026-12-17T20:40:02.603Z"
+      "status": "Approved",
+      "createdAt": "2026-12-17T20:40:02.603Z",
+      "processedAt": "2026-12-21T19:34:07.916Z"
     }
   ]
 }
