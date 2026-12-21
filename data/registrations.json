@@ -11561,6 +11561,23 @@
       "status": "pending",
       "createdAt": "2026-12-20T21:07:51.112Z",
       "expiresAt": 1797887271112
+    },
+    {
+      "id": "e4a033e4-b8f3-44e9-a2d6-1bf3442a9395",
+      "firstName": "Gideob",
+      "lastName": "OLASUNKAMI",
+      "fullName": "Gideob OLASUNKAMI",
+      "email": "gideobdamilare@gmail.com",
+      "phone": "+23409127141288",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "OLASUNKAMI",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$fe478b59e577e76b80ca1cec55c018fc$f93d51b25fa48c5c9731b73464cd495dbedbf86462b82208e2464eda6a20254238b8c1254e8fce3252a50f4118b0f1f9c3e1cee20e1d3206bfff5abf5f38666d",
+      "registrationTokenHash": "e6c895d664c89d6bbca87ba4a4a8fdd1cb9e148ef7da3432aafd0fa50bc1bb3f",
+      "status": "pending",
+      "createdAt": "2026-12-21T00:13:42.835Z",
+      "expiresAt": 1797898422835
     }
   ]
 }
