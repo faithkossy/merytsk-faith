@@ -11696,6 +11696,23 @@
       "status": "pending",
       "createdAt": "2026-12-21T16:00:40.975Z",
       "expiresAt": 1797955240975
+    },
+    {
+      "id": "32228280-e886-4b9b-87b5-3b7b78d72a99",
+      "firstName": "Edeh",
+      "lastName": "Ifeoma",
+      "fullName": "Edeh Ifeoma",
+      "email": "edehifeoma.ei@gmail.com",
+      "phone": "+23407031323208",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Iphymoney",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$55d46914e661791ab7b366a6b330d0f3$8e35b5ece8046f4901938919fd9e03cba11ca1507dfe574aeb3896f909279a6c37366f763c651d24c09006de2c8cd66cf369f40447f51579d19ae8203571ca1c",
+      "registrationTokenHash": "330d897a8d81625b991d0f76a0f1fb42c37bc20036070c6830afc95754a2da7e",
+      "status": "pending",
+      "createdAt": "2026-12-21T17:10:30.984Z",
+      "expiresAt": 1797959430984
     }
   ]
 }
