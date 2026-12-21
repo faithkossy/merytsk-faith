@@ -11717,6 +11717,23 @@
       "paymentId": "mt_1797873048438_47ced91e0a4d9259",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-21T17:10:49.583Z"
+    },
+    {
+      "id": "edfd5de8-e3ad-4ee7-9552-8a2541ef9ffc",
+      "firstName": "Mike",
+      "lastName": "Nwaufo",
+      "fullName": "Mike Nwaufo",
+      "email": "mikechukwuemeka97@gmail.com",
+      "phone": "+23408104083274",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mike",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3a79ec42ba43715f47df7cde50495ea1$cbc03afb161a456824f0d7019094a60ee87c85c422a6485e48c40e7037c571b4e6e9dfdbbe9396f4d2ab9b7b1d6b5e4d371d170c3f02b04f3534cba10e407c93",
+      "registrationTokenHash": "32f5bf6d3134d5301698921fe15c13add568414ecba156438bf0efe5857d3a7b",
+      "status": "pending",
+      "createdAt": "2026-12-21T21:32:37.118Z",
+      "expiresAt": 1797975157118
     }
   ]
 }
