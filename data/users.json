@@ -2099,6 +2099,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-21T21:32:37.118Z",
       "activatedAt": "2026-12-21T21:41:52.131Z"
+    },
+    {
+      "id": "mt_user_1797951244717_c14570da6b9d",
+      "firstName": "Rose",
+      "lastName": "Ime",
+      "fullName": "Rose Ime",
+      "name": "Rose Ime",
+      "email": "berri1066@gmail.com",
+      "phone": "+23409019363412",
+      "username": "Roseline",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ded421c438f962ca44c5972006b88fc7$10119746bd2e763515054821d0316a8c7642334c7a782809bb437a7243ad461c4367b4160c3900717c2846785573f0928dc02a1be0815833435297cb8a2d3ecc",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797951164386_948b5beffdf07e72",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-22T14:52:38.544Z",
+      "activatedAt": "2026-12-22T14:54:04.717Z"
     }
   ]
 }
