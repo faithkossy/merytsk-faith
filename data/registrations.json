@@ -11756,6 +11756,23 @@
       "status": "pending",
       "createdAt": "2026-12-22T11:58:39.181Z",
       "expiresAt": 1798027119181
+    },
+    {
+      "id": "f7a664ac-7aaa-4f1f-afe2-771d1f7fe32f",
+      "firstName": "Rose",
+      "lastName": "Ime",
+      "fullName": "Rose Ime",
+      "email": "berri1066@gmail.com",
+      "phone": "+23409019363412",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Roseline",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ded421c438f962ca44c5972006b88fc7$10119746bd2e763515054821d0316a8c7642334c7a782809bb437a7243ad461c4367b4160c3900717c2846785573f0928dc02a1be0815833435297cb8a2d3ecc",
+      "registrationTokenHash": "91e3e0c27a2c3c44bafe6ddd70599f08d82c77beda297109b238374f06e3cd80",
+      "status": "pending",
+      "createdAt": "2026-12-22T14:52:38.544Z",
+      "expiresAt": 1798037558544
     }
   ]
 }
