@@ -2119,6 +2119,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-22T14:52:38.544Z",
       "activatedAt": "2026-12-22T14:54:04.717Z"
+    },
+    {
+      "id": "mt_user_1797976842424_ca92c4d928f1",
+      "firstName": "Emmanuel",
+      "lastName": "Chukwuma",
+      "fullName": "Emmanuel Chukwuma",
+      "name": "Emmanuel Chukwuma",
+      "email": "chukwumajeremiah420@gmail.com",
+      "phone": "+23408067645587",
+      "username": "emmyawards",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7ede9bb10ea5fe98d6590f9b61aa2f50$d5f7d8e0c2bd7b929d52c38dee51c64d20dc8ada3da82052d0be378b47771cb21f1c7baa89dacccedd91c9d74b98ea47f67f338e06684d7eaf9ded838cf9946d",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797976668612_965514358b22e648",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-22T21:51:04.506Z",
+      "activatedAt": "2026-12-22T22:00:42.424Z"
     }
   ]
 }
