@@ -11778,6 +11778,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-22T14:52:45.811Z",
       "activatedAt": "2026-12-22T14:54:04.717Z"
+    },
+    {
+      "id": "bb3ceea4-eafe-49e5-a0b1-4209b72c3ca1",
+      "firstName": "Bella",
+      "lastName": "Zara",
+      "fullName": "Bella Zara",
+      "email": "faithnzemeke@gmail.com",
+      "phone": "+23409065898934",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Zeebella",
+      "referredBy": "Michael",
+      "passwordHash": "scrypt$68668300b94be72e340b54bd14799443$cbeb111ca0157db269678c22560ec62a53a91db76f99d8ca39a5c34d71afab21f0d9fbf44e6cff2c241e45fde1fcd467fb9733e2c35eeec177bf1589221e9763",
+      "registrationTokenHash": "4bc51a02a8599f17e3e4de635463d31b1f6ec6e954e49821d44f110af6ee7733",
+      "status": "pending",
+      "createdAt": "2026-12-22T16:02:12.079Z",
+      "expiresAt": 1798041732079
     }
   ]
 }
