@@ -11862,6 +11862,23 @@
       "paymentId": "mt_1797972249310_1390262c2bfa6305",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-22T20:44:10.423Z"
+    },
+    {
+      "id": "4788255a-ce74-4677-a6dd-e7002294b9f5",
+      "firstName": "Benjamin",
+      "lastName": "Mensah",
+      "fullName": "Benjamin Mensah",
+      "email": "benjac24life@gmail.com",
+      "phone": "+23407073975847",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "benjac24li",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c9c5c5913d5678271bbdf0edb1b4f1cc$4b9e3426f3a62661b587c5aa5ce3c73113df1bfb786112a3d1467d9a776ebf6d391030440c2efc43acb4e1bb46ac900f762688210f1c56e6064484379beec7c3",
+      "registrationTokenHash": "a6fcbdd4abbd6852a13c89675c713d12894f15bf5cf04a0f76dc7160a0194bbd",
+      "status": "pending",
+      "createdAt": "2026-12-22T20:56:22.527Z",
+      "expiresAt": 1798059382527
     }
   ]
 }
