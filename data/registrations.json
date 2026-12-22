@@ -11879,6 +11879,23 @@
       "status": "pending",
       "createdAt": "2026-12-22T20:56:22.527Z",
       "expiresAt": 1798059382527
+    },
+    {
+      "id": "626d5d43-df97-431c-a462-74bd5da52bbe",
+      "firstName": "Big",
+      "lastName": "Nemi",
+      "fullName": "Big Nemi",
+      "email": "sonemibams431@gmail.com",
+      "phone": "+23407036751534",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "nemibb",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$bcddc370b9d26023298067a2e29a3fbe$21433382e587418c8586f16c75897bb3bfca5de46d5a2fca2d033f6a4fc563c5780c617d5f6b1577cb7b1e40d640524a0872ca1e64f7055472e0aa8fc2aabe38",
+      "registrationTokenHash": "a8a69bea5aee46f6fdc1a9208973998756dd984547c5ce84f6419bf83b97e3d5",
+      "status": "pending",
+      "createdAt": "2026-12-22T21:14:46.166Z",
+      "expiresAt": 1798060486166
     }
   ]
 }
