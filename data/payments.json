@@ -6859,12 +6859,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "1a9814b91c62369cf99d07f86499e017464276f90bb89d0bcae3099dabfba450",
       "activation": true,
       "createdAt": "2026-12-11T20:49:34.231Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T21:19:34.000Z"
+      "activationExpiresAt": "2026-12-11T21:19:34.000Z",
+      "supersededAt": "2026-12-22T21:51:27.262Z"
     },
     {
       "id": "mt_1797022306703_246055f1269363e0",
@@ -16619,6 +16620,36 @@
       "createdAt": "2026-12-22T21:16:41.244Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-22T21:46:41.000Z"
+    },
+    {
+      "id": "mt_1797976285756_69e738a4bec4ee8e",
+      "registrationId": "63b8564c-ac30-461c-8756-71e76934f2fc",
+      "reference": "mt_1797976285756_58d447e76a",
+      "customerName": "Emmanuel Chukwuma",
+      "firstName": "Emmanuel",
+      "lastName": "Chukwuma",
+      "email": "chukwumajeremiah420@gmail.com",
+      "phone": "+23408067645587",
+      "username": "emmyawards",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7ede9bb10ea5fe98d6590f9b61aa2f50$d5f7d8e0c2bd7b929d52c38dee51c64d20dc8ada3da82052d0be378b47771cb21f1c7baa89dacccedd91c9d74b98ea47f67f338e06684d7eaf9ded838cf9946d",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3411809608",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "76080715e429dc75d495a36ee065a43935ba55455346aa4bcddcc86c5ebb4e6f",
+      "activation": true,
+      "createdAt": "2026-12-22T21:51:27.262Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-22T22:21:27.000Z"
     }
   ]
 }
