@@ -11739,6 +11739,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-21T21:37:57.675Z",
       "activatedAt": "2026-12-21T21:41:52.131Z"
+    },
+    {
+      "id": "a6fe6b6f-bb82-4fa2-8e12-263377f156d5",
+      "firstName": "Chukwuka",
+      "lastName": "Emmaunella",
+      "fullName": "Chukwuka Emmaunella",
+      "email": "chukwukachideraemmaunella@gmail.com",
+      "phone": "+23408125231603",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chukwuka",
+      "referredBy": "Michael",
+      "passwordHash": "scrypt$61897dd99047d173bb6306621f546f8c$639d3ba954ef3857866c5af6426cccb22b89b23ea6502477b115a3c877ab1a4dd5673112f02d73b4c5a66d1f43d73df97c3520926fd32b5830a8c6011245374f",
+      "registrationTokenHash": "d3951630fa61c9c153caf3e223f11258e8e0c07b23266d8e76657716c1d6455f",
+      "status": "pending",
+      "createdAt": "2026-12-22T11:58:39.181Z",
+      "expiresAt": 1798027119181
     }
   ]
 }
