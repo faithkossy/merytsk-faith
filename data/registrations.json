@@ -11964,6 +11964,23 @@
       "paymentId": "mt_1798064039292_6ff841501d967330",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-23T22:14:00.698Z"
+    },
+    {
+      "id": "86f80ddf-df81-4c8e-a5cd-ba516fd7b374",
+      "firstName": "Jeremiah",
+      "lastName": "Chukwuma",
+      "fullName": "Jeremiah Chukwuma",
+      "email": "chukwumajeremiah05@gmail.com",
+      "phone": "+23408067645587",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chukwuma",
+      "referredBy": "emmyawards",
+      "passwordHash": "scrypt$06ae965649bfac226c8efc8305112305$8d141f4cdfc3860376ab8e7bc95c3c983c19b376e5edf8dbcf9a243d4c6a178895931aaa8447fd75991705136e018b48c19faab2b48736f2d0898d817412ee08",
+      "registrationTokenHash": "e11b5d0becef1a3b0db21d87fdc9f82581f7c83e5b276960a01c1d0dfd177ff0",
+      "status": "pending",
+      "createdAt": "2026-12-23T23:05:03.783Z",
+      "expiresAt": 1798153503783
     }
   ]
 }
