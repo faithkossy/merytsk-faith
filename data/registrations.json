@@ -11957,9 +11957,13 @@
       "referredBy": "Michael",
       "passwordHash": "scrypt$7892288950ebb7b309007dc9efe40054$5b7a86569df7901cf3e7c7fbc5e27cccd2936412f2eafcd1ea70578ac56773c8fa77514660e0f2830be03cdffa4f67d4bf0241fca3e78574f57fd41f120c1c35",
       "registrationTokenHash": "40d9b369d323ade72f5ad930766664db30918eca544dfa223168fa11f9dd37b8",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-23T22:13:10.802Z",
-      "expiresAt": 1798150390802
+      "expiresAt": 1798150390802,
+      "selectedPackage": "creator",
+      "paymentId": "mt_1798064039292_6ff841501d967330",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-23T22:14:00.698Z"
     }
   ]
 }
