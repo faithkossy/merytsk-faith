@@ -9697,10 +9697,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-23T20:13:55.280Z"
+        },
+        {
+          "id": "earn_recommendation_1798056783547_uscwilqcmx",
+          "reference": "recommendation_2026-12-23_2026-12-23-product-6-90",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-23T20:13:58.892Z"
         }
       ],
-      "total": 115320,
-      "updatedAt": "2026-12-23T20:13:55.280Z"
+      "total": 116370,
+      "updatedAt": "2026-12-23T20:13:58.892Z"
     },
     "mt_user_1797450246278_b88f67de7806": {
       "transactions": [
