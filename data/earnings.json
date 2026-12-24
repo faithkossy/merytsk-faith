@@ -6967,10 +6967,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-14T09:03:15.672Z"
+        },
+        {
+          "id": "earn_upload_1798121872271_gc3iitgaxi",
+          "reference": "upload_2026-12-24_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-24T14:17:54.565Z"
         }
       ],
-      "total": 2180,
-      "updatedAt": "2026-12-14T09:03:15.672Z"
+      "total": 3270,
+      "updatedAt": "2026-12-24T14:17:54.565Z"
     },
     "mt_user_1797164298641_bdc7191515df": {
       "transactions": [
