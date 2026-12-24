@@ -11981,6 +11981,23 @@
       "status": "pending",
       "createdAt": "2026-12-23T23:05:03.783Z",
       "expiresAt": 1798153503783
+    },
+    {
+      "id": "56067f48-1e5c-4dd8-905b-6d186e009728",
+      "firstName": "Ohiaeri",
+      "lastName": "Jude Ikechukwu",
+      "fullName": "Ohiaeri Jude Ikechukwu",
+      "email": "ohiaerijude@gmail.com",
+      "phone": "+23408033447200",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Dignity",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$aef89a00022b65a43f512e01d91fa1a0$c8eb528b632fdac0e6735262ebcc3a7dfd59654e13230214a8ed85165bb6c1da9835b842be10c6d81814c991cf6e873771f96eb7d68c3dcc8ffa02aa6d404880",
+      "registrationTokenHash": "5d631f24682206110ac90cc262d65bdadd633bf84af7bd32b0c423544779ecb2",
+      "status": "pending",
+      "createdAt": "2026-12-24T07:11:47.122Z",
+      "expiresAt": 1798182707122
     }
   ]
 }
