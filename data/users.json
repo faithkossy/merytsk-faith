@@ -2139,6 +2139,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-22T21:51:04.506Z",
       "activatedAt": "2026-12-22T22:00:42.424Z"
+    },
+    {
+      "id": "mt_user_1798135742358_2f8129da6c44",
+      "firstName": "Favour",
+      "lastName": "Attah",
+      "fullName": "Favour Attah",
+      "name": "Favour Attah",
+      "email": "attahakayi@gmail.com",
+      "phone": "+23408061717880",
+      "username": "Favour234",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9376f0fa18eb10f20af83b649590210f$a702a4c1ed8c316ed360461d96324cd5c811ec9117b56fb3674582fef5c0a6e981f2ec254a619e18385c18709308572f52edc1bdc4d5affe38b4eb30eaeefcfe",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798135653934_04270ca10f5f2531",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-24T18:07:20.203Z",
+      "activatedAt": "2026-12-24T18:09:02.358Z"
     }
   ]
 }
