@@ -10081,10 +10081,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-24T21:18:03.153Z"
+        },
+        {
+          "id": "earn_upload_1798147031623_tognt32tfd",
+          "reference": "upload_2026-12-24_5",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-24T21:18:07.690Z"
         }
       ],
-      "total": 121780,
-      "updatedAt": "2026-12-24T21:18:03.153Z"
+      "total": 122870,
+      "updatedAt": "2026-12-24T21:18:07.690Z"
     },
     "mt_user_1797450246278_b88f67de7806": {
       "transactions": [
