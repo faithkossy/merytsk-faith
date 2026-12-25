@@ -12570,6 +12570,23 @@
       "paymentId": "mt_1798205826222_4efef3630e9fc67f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T13:37:07.261Z"
+    },
+    {
+      "id": "c96e3671-4124-441a-b2bc-224ec79caee3",
+      "firstName": "Victoria",
+      "lastName": "Ime",
+      "fullName": "Victoria Ime",
+      "email": "bur77397@gmail.com",
+      "phone": "+23409019363412",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Favy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$2a96422f37150f2f9c3583f5a018a1ca$2dbd74144f7be0ebb5b8be43584266fe726d11ae854d7846f34c9ecd16054ca2e31d678ca8161934c442a877b92b8f25c755426701563b49a4a54de8e1e8ca1c",
+      "registrationTokenHash": "2f909afb559105669567662965380a3a6093d0c9d1cc1b14eb60a03f6fa6635d",
+      "status": "pending",
+      "createdAt": "2026-12-25T13:39:02.709Z",
+      "expiresAt": 1798292342709
     }
   ]
 }
