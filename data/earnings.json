@@ -13449,6 +13449,20 @@
       ],
       "total": 9650,
       "updatedAt": "2026-12-25T20:06:41.690Z"
+    },
+    "mt_user_1798227504342_acfaf1108745": {
+      "transactions": [
+        {
+          "id": "earn_upload_1798229300499_ex2devlhql",
+          "reference": "upload_2026-12-25_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-25T20:08:24.269Z"
+        }
+      ],
+      "total": 1090,
+      "updatedAt": "2026-12-25T20:08:24.269Z"
     }
   }
 }
