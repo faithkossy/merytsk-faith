@@ -13016,6 +13016,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T18:46:57.912Z",
       "expiresAt": 1798310817912
+    },
+    {
+      "id": "a3da8e48-e90c-4f9d-883e-7c1a0d65a2bd",
+      "firstName": "Joy",
+      "lastName": "Bruno",
+      "fullName": "Joy Bruno",
+      "email": "samuelkelvin1082@gmail.com",
+      "phone": "+23408166860807",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "smiley",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a9a7589d3844cc1b43c3c9a036170ff8$e5e66ed3aeedd95899ba2eebd3a9f1a806832dc9ce21cddb9e509296021ce4e62d9429d0d5cf3c87bb0a05308290c4650a177a1f149c83a9d893ae1e1d723bbb",
+      "registrationTokenHash": "439a794883d01cccec70653962d40568b34a09534153307f1c8e205914615962",
+      "status": "pending",
+      "createdAt": "2026-12-25T19:00:54.449Z",
+      "expiresAt": 1798311654449
     }
   ]
 }
