@@ -12934,6 +12934,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T18:00:06.730Z",
       "expiresAt": 1798308006730
+    },
+    {
+      "id": "87debaf8-565c-447f-ace1-0198d392beee",
+      "firstName": "Grace",
+      "lastName": "Ogbonna",
+      "fullName": "Grace Ogbonna",
+      "email": "grace76@gmail.com",
+      "phone": "+23407036897235",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Deegee24",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$cf6284c95c7f6c16b6a08ca81f73ea29$feac313a882ce69220be3a7148f806dc9edce0990813e3f3c8339280bc1710f348602ca67c804c6d9d0722a89d6bafd5bbfa27ae4373a9528e4f723f4d0bb1a2",
+      "registrationTokenHash": "44718bce33b0c34b908f05b453c5ac911c7e8df6b6c5e0785293020dfa108621",
+      "status": "pending",
+      "createdAt": "2026-12-25T18:20:19.584Z",
+      "expiresAt": 1798309219584
     }
   ]
 }
