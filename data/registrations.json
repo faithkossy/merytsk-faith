@@ -12054,6 +12054,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T10:14:23.523Z",
       "expiresAt": 1798280063523
+    },
+    {
+      "id": "4a7b09e4-ddf5-4b23-9fbc-2397929d5f7a",
+      "firstName": "Ikpor",
+      "lastName": "Sunday Nwaenya",
+      "fullName": "Ikpor Sunday Nwaenya",
+      "email": "ikporsundaynwaenya@gmail.com",
+      "phone": "+23409067161635",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "sunday1",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$86ab81af080278e9264441ace4b4bad2$3f67cc15b9994f23fbf9615369d77e862c037dc0be9594568eff5dfc7c0e754f1a6ba30cc44309bc6b9e530c5cb49e238fd73958242afe85b2534e6a43313f45",
+      "registrationTokenHash": "c70fa57689b737d36e934ffa98937280af709111e0cd2817c639ce8cc6d8d4e1",
+      "status": "pending",
+      "createdAt": "2026-12-25T10:24:15.348Z",
+      "expiresAt": 1798280655348
     }
   ]
 }
