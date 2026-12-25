@@ -12694,6 +12694,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T14:17:12.216Z",
       "expiresAt": 1798294632216
+    },
+    {
+      "id": "c2256998-60de-41f3-802a-27ec8e869a18",
+      "firstName": "Wisdom",
+      "lastName": "Wisdom",
+      "fullName": "Wisdom Wisdom",
+      "email": "wisdom123@gmail.com",
+      "phone": "+23408074751447",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Wisdom1234",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$595e59b50df69f8deb640e1e5696b981$e335e6f30f6b5fa4dd7be6223ca70888b81c48ae420eb91280d9690f05900004536ca57f02526deb5126d792e52cf1abe643b4e6a5880c66c57adccbd8a8b4c9",
+      "registrationTokenHash": "97f13b0f4d49f6cd0926ca937e777b46ac959d84efbe6d2ca4726a22c33c9ce6",
+      "status": "pending",
+      "createdAt": "2026-12-25T14:28:43.936Z",
+      "expiresAt": 1798295323936
     }
   ]
 }
