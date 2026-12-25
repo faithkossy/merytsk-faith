@@ -12528,6 +12528,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T13:10:11.701Z",
       "expiresAt": 1798290611701
+    },
+    {
+      "id": "96a72b39-2e32-415c-bb86-395d931c16b9",
+      "firstName": "Ayomide",
+      "lastName": "Hannah",
+      "fullName": "Ayomide Hannah",
+      "email": "ayomidehannah950@gmai.com",
+      "phone": "+23409041362874",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayomide",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5c5a2d3e5b9c4766230d0992a90a5b82$c67504da79eb745cb928dac5f4e9471e3a6724095141608b0cbcf57e70b2e1d64dd79f76890aeafcd053c8a0232559ed05b19098d32591accb62bfcc00dbe066",
+      "registrationTokenHash": "de88708832634269651714f956c83fe5bea3704e721177fd11f11d1fbba335d3",
+      "status": "pending",
+      "createdAt": "2026-12-25T13:26:47.938Z",
+      "expiresAt": 1798291607938
     }
   ]
 }
