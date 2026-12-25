@@ -12332,6 +12332,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T11:52:31.332Z",
       "expiresAt": 1798285951332
+    },
+    {
+      "id": "f3a198a8-4f50-4972-b458-033be2334c80",
+      "firstName": "Ayinke",
+      "lastName": "Susan",
+      "fullName": "Ayinke Susan",
+      "email": "ayinkekolawole760@gmail.coma",
+      "phone": "+23409064209935",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ayinke",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$858892a4b76241fbefe684ceb8d90876$c7a0d8155580a237f5c3eb4d17648fde407e5331ec49e81b38dc9967da16f2d50f826cde7209e248c316b68095ca25007bae21f3b2244855c95cc8da5eb983f8",
+      "registrationTokenHash": "afd2d0fe71176fa95ed2a70624a3ab3dd89b32ffe412c56a6c848f426ef30d3e",
+      "status": "pending",
+      "createdAt": "2026-12-25T12:03:59.850Z",
+      "expiresAt": 1798286639850
     }
   ]
 }
