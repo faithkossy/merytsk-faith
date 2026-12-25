@@ -12071,6 +12071,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T10:24:15.348Z",
       "expiresAt": 1798280655348
+    },
+    {
+      "id": "070e6e92-990f-4347-b51e-707583635a14",
+      "firstName": "Oduwole",
+      "lastName": "Taiwo",
+      "fullName": "Oduwole Taiwo",
+      "email": "eniolaoduwole33@gmail.con",
+      "phone": "+23409030421233",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Eniola",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5a1567b4ae84798ba3680bcc3b1a188d$c3237704e2a4cdcbd1d87592165cf34c310cd72820869530d8e642a8af55237e401cf98cb0fd5169a48390c13174b41db76c631666f2ff431b5773155515a0af",
+      "registrationTokenHash": "1a222ce4e998a9f0f13c511cf2cf0fecaf2aecf412c73be53a0117ce155e36c3",
+      "status": "pending",
+      "createdAt": "2026-12-25T10:24:39.912Z",
+      "expiresAt": 1798280679912
     }
   ]
 }
