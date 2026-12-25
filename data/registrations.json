@@ -12277,6 +12277,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T11:34:51.041Z",
       "expiresAt": 1798284891041
+    },
+    {
+      "id": "58d6c3ca-4773-4958-886b-5c1472af853e",
+      "firstName": "Momoh",
+      "lastName": "Abdulbasit",
+      "fullName": "Momoh Abdulbasit",
+      "email": "momohabdulbasit2@gmail.com",
+      "phone": "+23408159458772",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "basit",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$260d0a743bb10f31bad519dd320b9006$2a7e501b20ca9848eb35d8b5677a718a0f398b9d68287a7a7ad8631c4ab141078a8803d7635641aecd564645d6053d323ac0dacfc24a7776c960aff52cf534d1",
+      "registrationTokenHash": "76cc4476a59de047772909567e0ff8c935211d5e53de2659eecf6c1c7d066c0b",
+      "status": "pending",
+      "createdAt": "2026-12-25T11:42:27.309Z",
+      "expiresAt": 1798285347309
     }
   ]
 }
