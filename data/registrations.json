@@ -13059,6 +13059,23 @@
       "paymentId": "mt_1798225653258_09aebd54fdc3e09c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T19:07:34.309Z"
+    },
+    {
+      "id": "8e856f40-30c7-439a-898f-4a33b3a78e4b",
+      "firstName": "Emmanuel",
+      "lastName": "Peter",
+      "fullName": "Emmanuel Peter",
+      "email": "emmanuelpeterayo@gmail.com",
+      "phone": "+23407075609113",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "emmy",
+      "referredBy": "smiley",
+      "passwordHash": "scrypt$0868ab20a52db26f20352cc6fd6e044c$3fecb0c0f8164dcbf9ffc9f3c644af6c7fcd2e51f5bf3ead7d407efb0c41bd59704f5da26d1cf7b3220b3755b0cacb4433e997743ecfd9b8820a665f74e0e1f3",
+      "registrationTokenHash": "76c38db4566030a8d7b669afd545b2de82b80cac983fed180aa2f8563c0cd4c1",
+      "status": "pending",
+      "createdAt": "2026-12-25T19:27:05.002Z",
+      "expiresAt": 1798313225002
     }
   ]
 }
