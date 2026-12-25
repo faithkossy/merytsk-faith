@@ -17946,12 +17946,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "67dbd0b383cc526bb285ef802ad2ef0d80d232fc38d37c2996ba1d85171b2466",
       "activation": true,
       "createdAt": "2026-12-25T19:41:42.733Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-25T20:11:42.000Z"
+      "activationExpiresAt": "2026-12-25T20:11:42.000Z",
+      "supersededAt": "2026-12-25T21:51:31.801Z"
     },
     {
       "id": "mt_1798228939670_af5e3f3b76f25647",
@@ -18052,6 +18053,36 @@
       "createdAt": "2026-12-25T21:44:44.274Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-25T22:14:44.000Z"
+    },
+    {
+      "id": "mt_1798235490519_abb61ebe5b7ad77a",
+      "registrationId": "ebce4254-8777-4c73-87bd-99947b96a49c",
+      "reference": "mt_1798235490519_e12e70e690",
+      "customerName": "Divine Samuel",
+      "firstName": "Divine",
+      "lastName": "Samuel",
+      "email": "favourmacaulay480@gmail.com",
+      "phone": "+23409036991158",
+      "username": "sapphire",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cc3f0db0558b5bf7518a2b2c116a59f8$99c7cc983b766305fd3adce9165dfb78d8f180f998c422b0b37a3b0004728df764788680c221479394b348b9fc676f5352cf0ed0696b173e0514e4d28731d9fa",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0552277585",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "1facc81f3189efd581695fd09836e7f00dd82362d9938f87b25913f60cfd9fe6",
+      "activation": true,
+      "createdAt": "2026-12-25T21:51:31.801Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-25T22:21:31.000Z"
     }
   ]
 }
