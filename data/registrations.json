@@ -12178,6 +12178,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T11:01:08.010Z",
       "expiresAt": 1798282868010
+    },
+    {
+      "id": "a861fc55-cd90-40e1-a588-245f7a533eb3",
+      "firstName": "Joy",
+      "lastName": "Etim",
+      "fullName": "Joy Etim",
+      "email": "jolexambriee@gmail.com",
+      "phone": "+23409126723565",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "jolex",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1ec644d54fe61feca388fac40e72e5f4$083ad283fe80bc39edc9c7f3b616303156478c93f0095be64cc49aaadfc9cec31407011c8fc4f766e1249bea97a5013c656c5d2825d4c841c8bb1985c66afd51",
+      "registrationTokenHash": "2d4676cf5eeb099a1fdd04b70c3206c09e3ad1143142492a093e61983144d6db",
+      "status": "pending",
+      "createdAt": "2026-12-25T11:06:15.143Z",
+      "expiresAt": 1798283175143
     }
   ]
 }
