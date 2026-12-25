@@ -2499,6 +2499,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-25T20:24:15.931Z",
       "activatedAt": "2026-12-25T20:30:13.245Z"
+    },
+    {
+      "id": "mt_user_1798235588491_a3148a891bd1",
+      "firstName": "Divine",
+      "lastName": "Samuel",
+      "fullName": "Divine Samuel",
+      "name": "Divine Samuel",
+      "email": "favourmacaulay480@gmail.com",
+      "phone": "+23409036991158",
+      "username": "sapphire",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cc3f0db0558b5bf7518a2b2c116a59f8$99c7cc983b766305fd3adce9165dfb78d8f180f998c422b0b37a3b0004728df764788680c221479394b348b9fc676f5352cf0ed0696b173e0514e4d28731d9fa",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798235490519_abb61ebe5b7ad77a",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-25T21:50:52.756Z",
+      "activatedAt": "2026-12-25T21:53:08.491Z"
     }
   ]
 }
