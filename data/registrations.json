@@ -12388,6 +12388,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T12:36:21.965Z",
       "expiresAt": 1798288581965
+    },
+    {
+      "id": "1883383e-5311-40c9-bd0c-b0900d160334",
+      "firstName": "Benjamin",
+      "lastName": "Bassey",
+      "fullName": "Benjamin Bassey",
+      "email": "benjaminbassey302@gmail.com",
+      "phone": "+23409037549433",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Davido123",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$44ac3e131334713f4cd4adb5db391591$5ceea13205df1b0a98ab9cb3dd7ae0aa3826860530ac732a20be3c6387fc259ce6bf1d37c10fa82e21a6444c718d7588d63a2954a3a3f4b8dc09178d0281903c",
+      "registrationTokenHash": "2d3f3dd0fa772de21417492504e125f00d8c48f6af45d569b7e033ff6fe8a83e",
+      "status": "pending",
+      "createdAt": "2026-12-25T12:36:38.902Z",
+      "expiresAt": 1798288598902
     }
   ]
 }
