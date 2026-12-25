@@ -12315,6 +12315,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T11:45:47.698Z",
       "expiresAt": 1798285547698
+    },
+    {
+      "id": "af5d72d0-50aa-4b37-b3f7-cd1cd2db8439",
+      "firstName": "akinwale",
+      "lastName": "Joshua",
+      "fullName": "akinwale Joshua",
+      "email": "akinwalejoshua850@gmail.com",
+      "phone": "+23408146164319",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kayboyteck",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e804bd851e03848cf550ea191da2a75d$575b4ab3792c2f46ff39218f0ff4fa0d0b3f3b8154624d241c765560028d31d2f83c7fe4b055c67565b3b02d003ace43f679050b2c7a8dfbe0fee155238ccf81",
+      "registrationTokenHash": "2886f33793a16bd697d1753a283e804c3a2eedfa9757d4e9967ef8a9a3f7a377",
+      "status": "pending",
+      "createdAt": "2026-12-25T11:52:31.332Z",
+      "expiresAt": 1798285951332
     }
   ]
 }
