@@ -12955,6 +12955,23 @@
       "paymentId": "mt_1798222873401_a0b6b67f8b27cd9d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T18:21:15.155Z"
+    },
+    {
+      "id": "eaf50843-9b02-4dea-8ffd-f8b42d154749",
+      "firstName": "Grace",
+      "lastName": "Ogbonna",
+      "fullName": "Grace Ogbonna",
+      "email": "onyemaechi24@gmail.com",
+      "phone": "+23409030676784",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Onyibest",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$56109202a67624392524f90fe397b3fd$88a453cc646b0685e094d00dc1cbc51f86ffed4984d7419b62851f9827119ec05c7652d41b9fac67436fba577b6a23d7ce265087e273a70ed47b3e4732d25f0d",
+      "registrationTokenHash": "bda7101a2c9fa8ac12bfb459ce38b7dcc989a9c85e367085b4939a1d37a99443",
+      "status": "pending",
+      "createdAt": "2026-12-25T18:30:12.073Z",
+      "expiresAt": 1798309812073
     }
   ]
 }
