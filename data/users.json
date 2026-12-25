@@ -2319,6 +2319,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-25T14:56:00.575Z",
       "activatedAt": "2026-12-25T14:57:04.591Z"
+    },
+    {
+      "id": "mt_user_1798215419982_7cfbd64f8653",
+      "firstName": "David",
+      "lastName": "Peace",
+      "fullName": "David Peace",
+      "name": "David Peace",
+      "email": "davidpeace12@gmail.com",
+      "phone": "+23408023535365",
+      "username": "Peace12345",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$bb20075495d0c1edbb6efd17cd67491e$c1eb45bd7073d4cffd950bc73864af91e525198edcd73bd1b8913a1fa8db1457e8d29e9b7c5e4b322d58585ebf64ba891698f376218fb9caae38b5aec4232666",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1798215217458_88dd76c0aaf3898a",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-25T16:09:47.523Z",
+      "activatedAt": "2026-12-25T16:16:59.982Z"
     }
   ]
 }
