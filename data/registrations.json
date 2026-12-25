@@ -12629,6 +12629,23 @@
       "paymentId": "mt_1798207828754_ef15772bc6d1f7b5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T14:10:29.967Z"
+    },
+    {
+      "id": "ce0a6ab5-0727-4ae0-a342-94d58e08471d",
+      "firstName": "Chika",
+      "lastName": "Mary",
+      "fullName": "Chika Mary",
+      "email": "chikamary@gmail.com",
+      "phone": "+23408056532247",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chikamary2",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8d95c3934f7a3362c7e52fdc3bec9f7d$fcad9a683b630d239085630348dd98220fd250710fe5874da39635c4154b518338f0d211fc375c0a04ba905d403338b5429a41edd62bf0c88c0d14fe48ea73c1",
+      "registrationTokenHash": "bdbb149dc05aebfaf90367fbf753efd00a0b93d964315d68b821fb924dfaaa32",
+      "status": "pending",
+      "createdAt": "2026-12-25T14:14:50.077Z",
+      "expiresAt": 1798294490077
     }
   ]
 }
