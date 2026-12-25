@@ -12667,6 +12667,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T14:17:00.688Z",
       "expiresAt": 1798294620688
+    },
+    {
+      "id": "6da3320a-d84f-4261-958c-ad68e0fd3f7e",
+      "firstName": "Quinn",
+      "lastName": "Faith",
+      "fullName": "Quinn Faith",
+      "email": "shodiyatumise@gmail.com",
+      "phone": "+23409125933188",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "quinnfaith",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$df635835d81a3fdd2e77b54fc3ed8788$f62b267a8e06d096e615c7950737bdf34c91934a103582c8d29996d8492f02d430aab8eac59fdf77a31a0e2f9050d326abc0a8f539993721f8ac401e0e0f1f5a",
+      "registrationTokenHash": "5054bc483bfe1339849e3492e8d54c4c54e8730562df29e441246d5e89267559",
+      "status": "pending",
+      "createdAt": "2026-12-25T14:17:12.216Z",
+      "expiresAt": 1798294632216
     }
   ]
 }
