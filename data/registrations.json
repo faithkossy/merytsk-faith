@@ -12895,6 +12895,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T17:35:30.670Z",
       "expiresAt": 1798306530670
+    },
+    {
+      "id": "a879796b-28d0-4b90-b797-ee340f0f5117",
+      "firstName": "Michael",
+      "lastName": "Mendie",
+      "fullName": "Michael Mendie",
+      "email": "ziglofentltd@gmail.com",
+      "phone": "+23408032559632",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mikegold27",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$97015685664940db8f668b34739231bd$03a598a2a2fdc8370a5158f22d2c29d0b1bd8d8e3a6fdae4a8f1d584fbaeb0f25da88bd89ef24819414b5645422cf6fa6625c47521d6b0e771e1bf5842ae800f",
+      "registrationTokenHash": "d6c588d2ec29b7d450ba52ea466c614be6ce7248dc19fe7e00992de092786611",
+      "status": "pending",
+      "createdAt": "2026-12-25T17:46:36.602Z",
+      "expiresAt": 1798307196602
     }
   ]
 }
