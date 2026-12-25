@@ -13227,10 +13227,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-25T22:12:15.481Z",
       "expiresAt": 1798323135481,
-      "selectedPackage": "novice",
-      "paymentId": "mt_1798236765781_2e65f05d423c4fa1",
+      "selectedPackage": "master",
+      "paymentId": "mt_1798237273895_f88068af053b1b82",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-25T22:12:47.059Z"
+      "updatedAt": "2026-12-25T22:21:15.508Z"
     },
     {
       "id": "a04b4b68-7c74-440b-a694-219e68d9f210",
