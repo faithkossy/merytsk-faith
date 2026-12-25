@@ -12413,6 +12413,23 @@
       "paymentId": "mt_1798202210695_af3b146471401430",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T12:36:52.072Z"
+    },
+    {
+      "id": "69525687-8c6d-4f7d-b443-9baf45a4d03d",
+      "firstName": "Percy",
+      "lastName": "Jessica",
+      "fullName": "Percy Jessica",
+      "email": "percyjessica504@gmail.com",
+      "phone": "+23407026524391",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "percy01",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3701aa720719c5258aa3d62553708a1d$000eaa33ec959856a048b2c41ceb8fdf94dc84f820c19359a94309708216eb790914fa8ec5d764f5461c124b436f988a39f835033ceb964e6606aefdd45d929f",
+      "registrationTokenHash": "0df34abd72d1a9ebda3d7b6c042b2b1f004c2ce835a282336d88b4375009caf7",
+      "status": "pending",
+      "createdAt": "2026-12-25T12:48:45.713Z",
+      "expiresAt": 1798289325713
     }
   ]
 }
