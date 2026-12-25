@@ -12139,6 +12139,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T10:57:41.946Z",
       "expiresAt": 1798282661946
+    },
+    {
+      "id": "0d349c9f-6c88-4939-b00f-b99149a3a63e",
+      "firstName": "Aguma",
+      "lastName": "Amarachi",
+      "fullName": "Aguma Amarachi",
+      "email": "agumaloveth22@gmail.com",
+      "phone": "+23409014164750",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "nwa",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3cf63e65b4565e6e735307c07a19f2e6$5d36275e05dc1453f4cce184fcd41d687185f59e292444d7c1deda365b29e1b3ad6a672cbcfe89a5faf2fbd0173beff970aff4e0a06b640aca146d99397322a2",
+      "registrationTokenHash": "de5e6a9b5d1a3fbf78f6efb5f56b830c4de53fbd2ecb63094a8bedb35ae74283",
+      "status": "pending",
+      "createdAt": "2026-12-25T11:00:43.507Z",
+      "expiresAt": 1798282843507
     }
   ]
 }
