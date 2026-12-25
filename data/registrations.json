@@ -12221,6 +12221,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T11:14:26.411Z",
       "activatedAt": "2026-12-25T11:15:36.448Z"
+    },
+    {
+      "id": "450f1abc-ff0c-4c09-acc2-1d1c26ef987a",
+      "firstName": "Sado",
+      "lastName": "Sidi",
+      "fullName": "Sado Sidi",
+      "email": "sidikatsado50@gmail.com",
+      "phone": "+23407066926032",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sado",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$dfc2c33e75c5bc40ca38864aa8e9d246$11e0aaf33cda67f4c268096e9c6fa4771bf18f16fbb804db3abcb98d8af75b9e99148bdc35ff714546b9e0da3427fefc4af336b28b73f85d9844be1279b26e17",
+      "registrationTokenHash": "c3dc8d4df6d0e1b8fbd74dc4a3bec00acd4c423fe3d153988364d60d54f332a8",
+      "status": "pending",
+      "createdAt": "2026-12-25T11:17:40.135Z",
+      "expiresAt": 1798283860135
     }
   ]
 }
