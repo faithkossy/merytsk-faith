@@ -12430,6 +12430,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T12:48:45.713Z",
       "expiresAt": 1798289325713
+    },
+    {
+      "id": "6bd47e2f-d7da-421c-bbb9-e2ede374f02d",
+      "firstName": "Evelyn",
+      "lastName": "Alex",
+      "fullName": "Evelyn Alex",
+      "email": "evelynalex263@gmail.com",
+      "phone": "+23407011080227",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Evelyn",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4515eb7232e1dc9d4dfd67a1b7b0aaee$a4679f7b9b71f40e65fbcf46d3722a6207255332db77ee22d29d14367ad325f172fa5739ae99cf90c3153aad50bd96e7c33d50102597a3d09ba1d44215e53605",
+      "registrationTokenHash": "3e81706e7464e1a5285709dbf07b02dfe922a019817ffd8efc92d54b1158ad40",
+      "status": "pending",
+      "createdAt": "2026-12-25T12:52:08.932Z",
+      "expiresAt": 1798289528932
     }
   ]
 }
