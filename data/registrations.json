@@ -12776,6 +12776,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T16:31:58.256Z",
       "expiresAt": 1798302718256
+    },
+    {
+      "id": "ca989545-818d-459c-8aad-dd81e32756e1",
+      "firstName": "Tokoni",
+      "lastName": "John",
+      "fullName": "Tokoni John",
+      "email": "tokonij22@gmail.com",
+      "phone": "+23408166129756",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Pretty",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$43071c739056f4923003aee9bca4d91f$079efc63e4733f829aa6cecb9ee6ab0542d4f038ba97eb3a845ef2b899b103544b2ba45e4f8a55f3f00bade513a51264de52de506d966b13eafa72ec7ec4e054",
+      "registrationTokenHash": "481f0a9dbcfdd67e8fd822b8473c0c3416942d930ac722c7adc93f0faa03f243",
+      "status": "pending",
+      "createdAt": "2026-12-25T16:34:32.441Z",
+      "expiresAt": 1798302872441
     }
   ]
 }
