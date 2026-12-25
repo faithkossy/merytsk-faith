@@ -13167,6 +13167,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T20:24:23.804Z",
       "activatedAt": "2026-12-25T20:30:13.245Z"
+    },
+    {
+      "id": "a48be8af-81ac-4925-87ff-a20d4d3fdb72",
+      "firstName": "Abudurasheed",
+      "lastName": "Rukayat",
+      "fullName": "Abudurasheed Rukayat",
+      "email": "romokeashabi060@gmail.com",
+      "phone": "+23409011877293",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Abudurashe",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$491038e0286308bdf1f334caf01599d1$cd9caad013fcd40f2ef6c7f500e04c7f961b2552ec39a6bc67f10497ae7bd218dda94777dc51f4492e3b03563a980c7c31e711248e8ab6eabc68633a36097f40",
+      "registrationTokenHash": "df495aeaf04004d126af4bdb96bef4f743a3fb521a0f681dbaa47ed15f293cfc",
+      "status": "pending",
+      "createdAt": "2026-12-25T21:44:34.582Z",
+      "expiresAt": 1798321474582
     }
   ]
 }
