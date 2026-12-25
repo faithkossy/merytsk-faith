@@ -12861,6 +12861,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T17:09:05.641Z",
       "activatedAt": "2026-12-25T17:14:37.400Z"
+    },
+    {
+      "id": "b8f185a1-810c-4317-824c-f71f6b2e481e",
+      "firstName": "Kosisochukwu",
+      "lastName": "Muoghalu",
+      "fullName": "Kosisochukwu Muoghalu",
+      "email": "felicitakosi6@gmail.com",
+      "phone": "+23408103350289",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kosi",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$901a3538024c50db2d8f5c2e7a8259f2$454b0434a462874edb0fa00e370658018e5d0f8069121e6f88a4e5eaf985c6ee940e4da3f36556f4555651ced3355aea7ab4764b063366be044accd57607fcae",
+      "registrationTokenHash": "10b4cff5532cca474c48f7590d883473f06a9912babd3ace1068aae92b438c57",
+      "status": "pending",
+      "createdAt": "2026-12-25T17:29:33.846Z",
+      "expiresAt": 1798306173846
     }
   ]
 }
