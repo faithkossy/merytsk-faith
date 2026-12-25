@@ -2279,6 +2279,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-25T14:14:50.077Z",
       "activatedAt": "2026-12-25T14:21:30.795Z"
+    },
+    {
+      "id": "mt_user_1798208791624_21f362f92106",
+      "firstName": "SIDIYA SUNUSI",
+      "lastName": "SHARIFF",
+      "fullName": "SIDIYA SUNUSI SHARIFF",
+      "name": "SIDIYA SUNUSI SHARIFF",
+      "email": "anishaharunaabdullahi@gmail.com",
+      "phone": "+23409113225705",
+      "username": "SIDIYA",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c4339ce597a4dca85e132fe243a775a2$37dcb51308f73c3693ee6f0043aa8373ea2efef1b0a92ce1fd792edd44d01dff9fdd123505b52acc831a8a84399a1fda8790ddbc16a7aef23cd290379be29a8a",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1798208673387_07ca92b7d8df5319",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-25T14:04:39.697Z",
+      "activatedAt": "2026-12-25T14:26:31.624Z"
     }
   ]
 }
