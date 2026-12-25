@@ -2259,6 +2259,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-25T13:08:19.983Z",
       "activatedAt": "2026-12-25T13:09:31.013Z"
+    },
+    {
+      "id": "mt_user_1798208490795_149b08065c88",
+      "firstName": "Chika",
+      "lastName": "Mary",
+      "fullName": "Chika Mary",
+      "name": "Chika Mary",
+      "email": "chikamary@gmail.com",
+      "phone": "+23408056532247",
+      "username": "Chikamary2",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8d95c3934f7a3362c7e52fdc3bec9f7d$fcad9a683b630d239085630348dd98220fd250710fe5874da39635c4154b518338f0d211fc375c0a04ba905d403338b5429a41edd62bf0c88c0d14fe48ea73c1",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798208096715_d4baa2350f20a27c",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-25T14:14:50.077Z",
+      "activatedAt": "2026-12-25T14:21:30.795Z"
     }
   ]
 }
