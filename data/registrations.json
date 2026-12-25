@@ -12160,6 +12160,23 @@
       "paymentId": "mt_1798196451082_a2a2994b4f8ac934",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T11:00:52.196Z"
+    },
+    {
+      "id": "189de126-10be-46ed-80b9-ac357e9389a1",
+      "firstName": "Abasifreke",
+      "lastName": "Clement",
+      "fullName": "Abasifreke Clement",
+      "email": "abasifrekec77@gmail.com",
+      "phone": "+23408080254140",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "abasifreke",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6c2feb6554f9c56456e93c38cab4da81$f096cdf56d7d84ffef722288d8878c755525fe06e4ca38950a33d6899c64d0c55d3164d351e931e92e76417784db13ee3e0991c783a8a2181ab7f6deece79be1",
+      "registrationTokenHash": "4589e79fa38349de98f2c551540d07ec48f713064d4207966726b08f01d57342",
+      "status": "pending",
+      "createdAt": "2026-12-25T11:01:08.010Z",
+      "expiresAt": 1798282868010
     }
   ]
 }
