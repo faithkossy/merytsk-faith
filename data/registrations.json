@@ -12020,6 +12020,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-24T18:07:35.705Z",
       "activatedAt": "2026-12-24T18:09:02.358Z"
+    },
+    {
+      "id": "d6fa14dd-8d5d-482e-8bd5-2f4c3b8dd85a",
+      "firstName": "Okechukwu",
+      "lastName": "Princess",
+      "fullName": "Okechukwu Princess",
+      "email": "op632951@gmail.com",
+      "phone": "+23409131179206",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "okechukwu",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$63b403a59842eae48d66e4d2bc1b5eec$5772029fd285ee2dd075ccbd108c9db3e3a9d538fb87e855816154a8bd859b7f77e65814e5b329dc1f167bdae3a47f1f0648f0f3e8d01fcfc1892f5723718b29",
+      "registrationTokenHash": "0c72110ec03c1b75a62ff3d72b078cedb6da5c1ec3231fbb928ecddb0a9e3408",
+      "status": "pending",
+      "createdAt": "2026-12-25T10:03:53.517Z",
+      "expiresAt": 1798279433517
     }
   ]
 }
