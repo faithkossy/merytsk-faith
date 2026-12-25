@@ -3819,12 +3819,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "28bbf83fe79e97f4b7ca7c7fd682bfad8435d0726dc25c22b1a88676a56655df",
       "activation": true,
       "createdAt": "2026-12-11T14:07:35.725Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T14:37:35.000Z"
+      "activationExpiresAt": "2026-12-11T14:37:35.000Z",
+      "supersededAt": "2026-12-25T12:04:34.357Z"
     },
     {
       "id": "mt_1796998321833_6fb3e3c49527a933",
@@ -16947,6 +16948,36 @@
       "createdAt": "2026-12-25T11:43:34.847Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-25T12:13:34.000Z"
+    },
+    {
+      "id": "mt_1798200273097_f408d5c3c7194d77",
+      "registrationId": "f3a198a8-4f50-4972-b458-033be2334c80",
+      "reference": "mt_1798200273098_bdbf7d28e4",
+      "customerName": "Ayinke Susan",
+      "firstName": "Ayinke",
+      "lastName": "Susan",
+      "email": "ayinkekolawole760@gmail.coma",
+      "phone": "+23409064209935",
+      "username": "ayinke",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$858892a4b76241fbefe684ceb8d90876$c7a0d8155580a237f5c3eb4d17648fde407e5331ec49e81b38dc9967da16f2d50f826cde7209e248c316b68095ca25007bae21f3b2244855c95cc8da5eb983f8",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0177386310",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "b809b77067cfe8cc9b82f8bd98e3448dc762e437c156a4201528807a71887f8c",
+      "activation": true,
+      "createdAt": "2026-12-25T12:04:34.357Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-25T12:34:34.000Z"
     }
   ]
 }
