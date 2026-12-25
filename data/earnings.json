@@ -13429,10 +13429,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-25T20:06:27.578Z"
+        },
+        {
+          "id": "earn_upload_1798229191774_2homa9g1rc",
+          "reference": "upload_2026-12-25_4",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-25T20:06:33.712Z"
         }
       ],
-      "total": 7470,
-      "updatedAt": "2026-12-25T20:06:27.578Z"
+      "total": 8560,
+      "updatedAt": "2026-12-25T20:06:33.712Z"
     }
   }
 }
