@@ -12243,6 +12243,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T11:20:06.907Z",
       "activatedAt": "2026-12-25T11:21:06.571Z"
+    },
+    {
+      "id": "2315cfcd-cd83-4759-9aec-e5fa6bea4183",
+      "firstName": "Taiwo",
+      "lastName": "Tosintaiwo",
+      "fullName": "Taiwo Tosintaiwo",
+      "email": "taiwo123456@gmail.com",
+      "phone": "+23408036801055",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "taiwo12345",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$94e0d3e34beacbb057e2b0540fcdf439$613dae692d012daed103e7bf87c1ec5b921b69499e3e89ee65c3febbae34d0448a0fba1c97f3df5b668dbc50e36f7aad41ba85a245d8c63be46c24da4fa0b02d",
+      "registrationTokenHash": "fc4e4bbe67baac4112c41262671b6723d61c431935a47d3ddf3e9d09c281f8ab",
+      "status": "pending",
+      "createdAt": "2026-12-25T11:23:32.641Z",
+      "expiresAt": 1798284212641
     }
   ]
 }
