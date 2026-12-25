@@ -2239,6 +2239,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-25T12:03:59.850Z",
       "activatedAt": "2026-12-25T12:24:04.156Z"
+    },
+    {
+      "id": "mt_user_1798204171013_668550d61915",
+      "firstName": "Prosper",
+      "lastName": "Favour",
+      "fullName": "Prosper Favour",
+      "name": "Prosper Favour",
+      "email": "prosperfavour764@gmail.com",
+      "phone": "+23407078607595",
+      "username": "favour",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7cc19f6953fe7ae996b4966381864681$55fc628d49c6f29213d4282914869e2351767e39add43014d316fbaf9138b572ceb9a0c915db6cf5a4f9264280f92cf2c57a975620ca51e495a755b301ba2192",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1798204107759_5e4e51409185415b",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-25T13:08:19.983Z",
+      "activatedAt": "2026-12-25T13:09:31.013Z"
     }
   ]
 }
