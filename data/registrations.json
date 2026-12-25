@@ -12839,6 +12839,23 @@
       "paymentId": "mt_1798218049440_e0be4c5b14336ceb",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T17:00:50.708Z"
+    },
+    {
+      "id": "f65ca60b-6049-4369-8546-caa6e4e283bf",
+      "firstName": "Sonemi",
+      "lastName": "Bama",
+      "fullName": "Sonemi Bama",
+      "email": "sonemibams@gmail.com",
+      "phone": "+23408066354412",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sonemi1234",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4473897f24ec0e6241a5aee77be72d2b$732273ae3d4c00b07d6ca361eb3475185aaa3779c8a648821ac03bca8fc0d8e4477c5199957a537b6b14c34d4f067b79626dba7a927987ec9232f0faa808df26",
+      "registrationTokenHash": "8015b4ba6de5afdea7a61f9d2f3731b28503a0345f21d56e328d2465884be32d",
+      "status": "pending",
+      "createdAt": "2026-12-25T17:08:57.217Z",
+      "expiresAt": 1798304937217
     }
   ]
 }
