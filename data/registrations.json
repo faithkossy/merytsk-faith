@@ -12447,6 +12447,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T12:52:08.932Z",
       "expiresAt": 1798289528932
+    },
+    {
+      "id": "96504510-f15d-4419-aad5-9650a9b1c0c4",
+      "firstName": "Cathrine",
+      "lastName": "Anajekwu",
+      "fullName": "Cathrine Anajekwu",
+      "email": "karenpatrick817@gmail.com",
+      "phone": "+23407079265056",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Karen4040",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4834be4a45fab9d4fec095747f3582a3$d3687d3aabdafa65ef9a1b73302ec35e435cf92510d78a154212915c231062bdf1a6789c09ba129239fccc16f9fca5e533d58f7c9e8764fbbd59ec12e3a5675a",
+      "registrationTokenHash": "f9606c5e3c758825b62f681be166e3556bc4cb0b75da4934658f68cb57721408",
+      "status": "pending",
+      "createdAt": "2026-12-25T13:04:37.015Z",
+      "expiresAt": 1798290277015
     }
   ]
 }
