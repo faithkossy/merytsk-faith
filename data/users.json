@@ -2479,6 +2479,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-25T20:02:13.755Z",
       "activatedAt": "2026-12-25T20:13:06.357Z"
+    },
+    {
+      "id": "mt_user_1798230613245_c4d9ae01e460",
+      "firstName": "Ogbodo",
+      "lastName": "Chibuike",
+      "fullName": "Ogbodo Chibuike",
+      "name": "Ogbodo Chibuike",
+      "email": "ogbodochibuike@gmail.com",
+      "phone": "+23408039356541",
+      "username": "Chibuike12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6a3079a61955d11d6e7f19ea442df49c$ca9101cd302fa79867a0c5ab910cda9f320514bad078da5dda0d41e6274f470ddb11d1292ad6cdd58ab2523c5bfd898762b189a1cb496470bcdfe424dd9c304b",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798230262466_e4a3a0b192c2848e",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-25T20:24:15.931Z",
+      "activatedAt": "2026-12-25T20:30:13.245Z"
     }
   ]
 }
