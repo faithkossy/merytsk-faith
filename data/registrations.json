@@ -12591,6 +12591,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T13:39:02.709Z",
       "expiresAt": 1798292342709
+    },
+    {
+      "id": "cba6b587-95aa-460e-93a5-0a1f626cc562",
+      "firstName": "SIDIYA SUNUSI",
+      "lastName": "SHARIFF",
+      "fullName": "SIDIYA SUNUSI SHARIFF",
+      "email": "anishaharunaabdullahi@gmail.com",
+      "phone": "+23409113225705",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "SIDIYA",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c4339ce597a4dca85e132fe243a775a2$37dcb51308f73c3693ee6f0043aa8373ea2efef1b0a92ce1fd792edd44d01dff9fdd123505b52acc831a8a84399a1fda8790ddbc16a7aef23cd290379be29a8a",
+      "registrationTokenHash": "71726faf2617396d43a73bf7b36ad14f7a4a53e07bf11c4ab613acff3f42a796",
+      "status": "pending",
+      "createdAt": "2026-12-25T14:04:39.697Z",
+      "expiresAt": 1798293879697
     }
   ]
 }
