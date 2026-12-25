@@ -2439,6 +2439,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-25T19:00:54.449Z",
       "activatedAt": "2026-12-25T19:04:43.281Z"
+    },
+    {
+      "id": "mt_user_1798227504342_acfaf1108745",
+      "firstName": "Wisdom",
+      "lastName": "Osho",
+      "fullName": "Wisdom Osho",
+      "name": "Wisdom Osho",
+      "email": "oshowisdom60@gmail.com",
+      "phone": "+23409032497067",
+      "username": "Oshobmw",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$63d325e6d6a3776f67360925e41f505e$daf2b06b31ccd964ac7951c9d8f252c6769bfbaa33689bc969eda3180206aea6a3bfeb5f1b2996737bd72ba1613e6f831a170cf4747582ac19d6524db2eab7c5",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798227176648_d6e48949725d1d25",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-25T19:32:34.744Z",
+      "activatedAt": "2026-12-25T19:38:24.342Z"
     }
   ]
 }
