@@ -13038,6 +13038,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T19:01:13.160Z",
       "activatedAt": "2026-12-25T19:04:43.281Z"
+    },
+    {
+      "id": "a935ee93-427a-4494-b59a-3c3bdae32933",
+      "firstName": "Adelabu",
+      "lastName": "Adesewa",
+      "fullName": "Adelabu Adesewa",
+      "email": "adelabuadesewa62@gmail.com",
+      "phone": "+23409136808572",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ade",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0c0ef1422b897edcf0d581802f4a282d$8c16f9134ea99f2bc8437e0c1703f1e52c4c4588b90ab4253f0043fb9ae6d44c14eefddd2326bbaf83a186462dc65311c4ef1cc9c3062a4d3a8f08b132e7002f",
+      "registrationTokenHash": "0bc3ad4ec7e76ebcd9f5c0738cfce3ccb183b3b5d069d02c611b738bd538718b",
+      "status": "pending",
+      "createdAt": "2026-12-25T19:07:13.260Z",
+      "expiresAt": 1798312033260
     }
   ]
 }
