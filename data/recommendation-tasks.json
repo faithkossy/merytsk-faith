@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-24T23:29:13.477Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T23:29:13.513Z",
   "source": "dummyjson",
   "tasks": [
     {
-      "id": "2026-12-25-product-65-39",
+      "id": "2026-12-26-product-65-122",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
@@ -14,120 +14,120 @@
         "emoji": "📦"
       },
       "productB": {
-        "name": "Soft Drinks",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/thumbnail.webp",
+        "name": "iPhone 6",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-25-product-70-16",
+      "id": "2026-12-26-product-168-34",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Red Tongs",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Apple",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/apple/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-25-product-153-128",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Volleyball",
-        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Realme C35",
-        "image": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-25-product-54-168",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Citrus Squeezer Yellow",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
         "name": "Charger SXT RWD",
         "image": "https://cdn.dummyjson.com/product-images/vehicle/charger-sxt-rwd/thumbnail.webp",
         "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-25-product-2-103",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Eyeshadow Palette with Mirror",
-        "image": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp",
-        "emoji": "📦"
       },
       "productB": {
-        "name": "Apple HomePod Mini Cosmic Grey",
-        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
+        "name": "Nescafe Coffee",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-25-product-31-47",
+      "id": "2026-12-26-product-117-161",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Lemon",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/lemon/thumbnail.webp",
+        "name": "Sportbike Motorcycle",
+        "image": "https://cdn.dummyjson.com/product-images/motorcycle/sportbike-motorcycle/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Table Lamp",
-        "image": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/thumbnail.webp",
+        "name": "Samsung Galaxy Tab White",
+        "image": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-25-product-51-135",
+      "id": "2026-12-26-product-22-92",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Boxed Blender",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/thumbnail.webp",
+        "name": "Dog Food",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/dog-food/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Vivo V9",
-        "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp",
+        "name": "Sports Sneakers Off White Red",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-red/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-25-product-53-28",
+      "id": "2026-12-26-product-26-91",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Chopping Board",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/thumbnail.webp",
+        "name": "Green Chili Pepper",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Ice Cream",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/thumbnail.webp",
+        "name": "Sports Sneakers Off White & Red",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-26-product-72-140",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Slotted Turner",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Basketball",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-26-product-25-131",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Green Bell Pepper",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Samsung Galaxy S7",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-26-product-163-19",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Girl Summer Dress",
+        "image": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Chicken Meat",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/thumbnail.webp",
         "emoji": "📦"
       }
     }
