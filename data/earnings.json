@@ -8445,10 +8445,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-25T11:50:00.857Z"
+        },
+        {
+          "id": "earn_recommendation_1798199402479_7skldhtfn1",
+          "reference": "recommendation_2026-12-25_2026-12-25-product-31-47",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-25T11:50:04.803Z"
         }
       ],
-      "total": 179520,
-      "updatedAt": "2026-12-25T11:50:00.857Z"
+      "total": 180570,
+      "updatedAt": "2026-12-25T11:50:04.803Z"
     },
     "mt_user_1797166319749_002f22163417": {
       "transactions": [
