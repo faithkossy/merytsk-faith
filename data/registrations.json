@@ -12260,6 +12260,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T11:23:32.641Z",
       "expiresAt": 1798284212641
+    },
+    {
+      "id": "4bef7342-d17e-446b-b7a7-035c7f47bb6b",
+      "firstName": "Chiedoziem",
+      "lastName": "Miracle",
+      "fullName": "Chiedoziem Miracle",
+      "email": "miraclechinecherem883@gmail.com",
+      "phone": "+23409114695018",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Abita",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$526351be9afdbe987fa94ebf179f447b$d54daa8e2f697bf5aba331c24dce46f7851f0a81e77345bcd48237a5c0cb359e86501898d49d6396e98fb3b73057b26c444044005fe659c39793251e20c0b9cf",
+      "registrationTokenHash": "2d92e609e449e3a7e130976dd38f58885ad376219e52c37489a8a65953170b80",
+      "status": "pending",
+      "createdAt": "2026-12-25T11:34:51.041Z",
+      "expiresAt": 1798284891041
     }
   ]
 }
