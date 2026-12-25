@@ -12088,6 +12088,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T10:24:39.912Z",
       "expiresAt": 1798280679912
+    },
+    {
+      "id": "c16d4032-058c-4b03-b015-a02484c85c6f",
+      "firstName": "Sunday",
+      "lastName": "Nwaenya",
+      "fullName": "Sunday Nwaenya",
+      "email": "nwaeku3@gmail.com",
+      "phone": "+23409019464470",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "sund12",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1b518bcb81868738e6b5ca6d721fdb2d$b6a98ec8fc4d4e48323a42375f4098b295e630a7160cbdb76c011ca43fbfba7556229475dca3259001e11508d41fdb8c768c661ba6ecb7fa9001d539809bf335",
+      "registrationTokenHash": "024d2bd582085b114c6ee0ddd71a2074cf8dc1ea853938bd2220327cd0cf001c",
+      "status": "pending",
+      "createdAt": "2026-12-25T10:27:45.870Z",
+      "expiresAt": 1798280865870
     }
   ]
 }
