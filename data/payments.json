@@ -17258,6 +17258,36 @@
       "createdAt": "2026-12-25T14:10:29.967Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-25T14:40:29.000Z"
+    },
+    {
+      "id": "mt_1798208096715_d4baa2350f20a27c",
+      "registrationId": "ce0a6ab5-0727-4ae0-a342-94d58e08471d",
+      "reference": "mt_1798208096715_776619e15f",
+      "customerName": "Chika Mary",
+      "firstName": "Chika",
+      "lastName": "Mary",
+      "email": "chikamary@gmail.com",
+      "phone": "+23408056532247",
+      "username": "Chikamary2",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8d95c3934f7a3362c7e52fdc3bec9f7d$fcad9a683b630d239085630348dd98220fd250710fe5874da39635c4154b518338f0d211fc375c0a04ba905d403338b5429a41edd62bf0c88c0d14fe48ea73c1",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0946832181",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "56d3533e7106edd87e6b9394b6e49b53dba51d372e365c7fa4514f21467095a7",
+      "activation": true,
+      "createdAt": "2026-12-25T14:14:57.904Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-25T14:44:57.000Z"
     }
   ]
 }
