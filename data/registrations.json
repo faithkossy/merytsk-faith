@@ -13080,6 +13080,23 @@
       "paymentId": "mt_1798226842914_8e7986df9044c1d5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T19:27:24.545Z"
+    },
+    {
+      "id": "4780a1b3-0e1e-4a45-952d-2ad56b1ac45b",
+      "firstName": "Wisdom",
+      "lastName": "Osho",
+      "fullName": "Wisdom Osho",
+      "email": "oshowisdom60@gmail.com",
+      "phone": "+23409032497067",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Oshobmw",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$63d325e6d6a3776f67360925e41f505e$daf2b06b31ccd964ac7951c9d8f252c6769bfbaa33689bc969eda3180206aea6a3bfeb5f1b2996737bd72ba1613e6f831a170cf4747582ac19d6524db2eab7c5",
+      "registrationTokenHash": "7706b91d26e79e9f6c788932d490af428691860d063c5bde4e3aa0a68ca77339",
+      "status": "pending",
+      "createdAt": "2026-12-25T19:32:34.744Z",
+      "expiresAt": 1798313554744
     }
   ]
 }
