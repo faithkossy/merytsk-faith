@@ -12105,6 +12105,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T10:27:45.870Z",
       "expiresAt": 1798280865870
+    },
+    {
+      "id": "21339c56-c286-45b1-bba1-b34fb9ad0b6f",
+      "firstName": "Mbato",
+      "lastName": "Bethel",
+      "fullName": "Mbato Bethel",
+      "email": "bethelvortex@gmail.com",
+      "phone": "+23408086826318",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "vortex001",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4512c1329f99c231bfe7b8ec9d034ec4$83c9db6fb4ad3be6003e73c30750c5bade0b5d2d3d799bb60a025bb18a86ab72ff07ea31df0990676221fee108cfdd36ed648bc32f6bf14eb626ee10b3dd7c66",
+      "registrationTokenHash": "b49157fc7affaa589223973acfd2fdce0b92fc57157995c772e0eab0afa4581d",
+      "status": "pending",
+      "createdAt": "2026-12-25T10:38:13.015Z",
+      "expiresAt": 1798281493015
     }
   ]
 }
