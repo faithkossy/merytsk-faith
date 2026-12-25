@@ -2419,6 +2419,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-25T18:39:59.852Z",
       "activatedAt": "2026-12-25T18:46:27.208Z"
+    },
+    {
+      "id": "mt_user_1798225483282_0dbc1d936e29",
+      "firstName": "Joy",
+      "lastName": "Bruno",
+      "fullName": "Joy Bruno",
+      "name": "Joy Bruno",
+      "email": "samuelkelvin1082@gmail.com",
+      "phone": "+23408166860807",
+      "username": "smiley",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a9a7589d3844cc1b43c3c9a036170ff8$e5e66ed3aeedd95899ba2eebd3a9f1a806832dc9ce21cddb9e509296021ce4e62d9429d0d5cf3c87bb0a05308290c4650a177a1f149c83a9d893ae1e1d723bbb",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798225272066_9a354b8a381b3c9f",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-25T19:00:54.449Z",
+      "activatedAt": "2026-12-25T19:04:43.281Z"
     }
   ]
 }
