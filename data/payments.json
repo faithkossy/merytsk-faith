@@ -17043,6 +17043,36 @@
       "createdAt": "2026-12-25T12:36:58.851Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-25T13:06:58.000Z"
+    },
+    {
+      "id": "mt_1798203969999_8de847b85b93d70c",
+      "registrationId": "96504510-f15d-4419-aad5-9650a9b1c0c4",
+      "reference": "mt_1798203969999_3d7042be8a",
+      "customerName": "Cathrine Anajekwu",
+      "firstName": "Cathrine",
+      "lastName": "Anajekwu",
+      "email": "karenpatrick817@gmail.com",
+      "phone": "+23407079265056",
+      "username": "Karen4040",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4834be4a45fab9d4fec095747f3582a3$d3687d3aabdafa65ef9a1b73302ec35e435cf92510d78a154212915c231062bdf1a6789c09ba129239fccc16f9fca5e533d58f7c9e8764fbbd59ec12e3a5675a",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0106775439",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "beb5b901e53d4199acc0410edc4694725f45d2a0e6f48a792fe63f12fb5ec029",
+      "activation": true,
+      "createdAt": "2026-12-25T13:06:11.298Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-25T13:36:11.000Z"
     }
   ]
 }
