@@ -18112,12 +18112,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "d497a9faa9dcf22176fa6edfb78c6a1469d8df6f64b47250308fbbf1bc64479a",
       "activation": true,
       "createdAt": "2026-12-25T22:12:47.059Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-25T22:42:46.000Z"
+      "activationExpiresAt": "2026-12-25T22:42:46.000Z",
+      "supersededAt": "2026-12-25T22:21:15.508Z"
     },
     {
       "id": "mt_1798237241416_ccfbfa6172e35752",
@@ -18148,6 +18149,36 @@
       "createdAt": "2026-12-25T22:20:42.834Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-25T22:50:42.000Z"
+    },
+    {
+      "id": "mt_1798237273895_f88068af053b1b82",
+      "registrationId": "18ba537f-1537-4150-b7d3-e9f058ec0807",
+      "reference": "mt_1798237273895_71866ce2a2",
+      "customerName": "Nkechinyere Obayi",
+      "firstName": "Nkechinyere",
+      "lastName": "Obayi",
+      "email": "annastesian@gmail.com",
+      "phone": "+23408067091642",
+      "username": "Nkechim",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7d9c675f8ea7a0ddcf15e07729eef7f9$e60ba891acac0d3396836324d3a0985bbd34c0f22132088342ccbd41255d27973f88c3b5ad672643fae06f2cdf2f279a81a76fcf9ef775f61c87f40c66020041",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0871411545",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "bcc1327216632ac67eae972ce7fd45a2c086f0460c332af6ef1f46d940e75dde",
+      "activation": true,
+      "createdAt": "2026-12-25T22:21:15.508Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-25T22:51:15.000Z"
     }
   ]
 }
