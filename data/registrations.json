@@ -12797,6 +12797,23 @@
       "paymentId": "mt_1798216479194_4f07174b18cea011",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T16:34:42.185Z"
+    },
+    {
+      "id": "d2ddb617-b5d5-42cc-8822-e81c4dd14ae5",
+      "firstName": "GLORY",
+      "lastName": "TAKIM",
+      "fullName": "GLORY TAKIM",
+      "email": "takimglory497@gmail.com",
+      "phone": "+23407035401944",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gozzytee",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0ddc99d7f2812add1c390a875f7ff728$99495e01b8071098a332afb4b3eeadcece3b378d497179980df7337814b1d0ff6b0fe590633b68c9324e5c6368b6c66d74a20220f334941da72e3bdbed4504c1",
+      "registrationTokenHash": "34dcb67ce1339a89a87f1237c753e763875c57af364917a48f05b37954d1ea8f",
+      "status": "pending",
+      "createdAt": "2026-12-25T16:50:24.583Z",
+      "expiresAt": 1798303824583
     }
   ]
 }
