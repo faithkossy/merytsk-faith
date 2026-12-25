@@ -2179,6 +2179,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-25T11:00:43.507Z",
       "activatedAt": "2026-12-25T11:02:11.984Z"
+    },
+    {
+      "id": "mt_user_1798197336448_c7209a6e6d80",
+      "firstName": "Joy",
+      "lastName": "Igwe",
+      "fullName": "Joy Igwe",
+      "name": "Joy Igwe",
+      "email": "igwejoyce070@gmail.com",
+      "phone": "+23407043298782",
+      "username": "Amakajoy23",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ff390bd51c5c4cd006051cd8d2e3367e$ef0f9d64c76f2af0c9fb7851e17458178932adc35d4cfbe777120d72dc7bed29051796bf57a6fd92d4323c2fde26462e2a756008e965a605dfb2186d73346128",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798197265331_8627dc68d77814bf",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-25T11:14:01.716Z",
+      "activatedAt": "2026-12-25T11:15:36.448Z"
     }
   ]
 }
