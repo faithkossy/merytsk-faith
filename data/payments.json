@@ -17321,12 +17321,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1510000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "fae35f70948c552fbe6756be40ed89ea214b2a7ecc40a61fe38de63160f0a4f3",
       "activation": true,
       "createdAt": "2026-12-25T14:17:23.556Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-25T14:47:23.000Z"
+      "activationExpiresAt": "2026-12-25T14:47:23.000Z",
+      "supersededAt": "2026-12-25T19:32:58.276Z"
     },
     {
       "id": "mt_1798208458667_c95b85f58f64c6fe",
@@ -17886,6 +17887,36 @@
       "createdAt": "2026-12-25T19:27:24.545Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-25T19:57:24.000Z"
+    },
+    {
+      "id": "mt_1798227176648_d6e48949725d1d25",
+      "registrationId": "4780a1b3-0e1e-4a45-952d-2ad56b1ac45b",
+      "reference": "mt_1798227176649_e5dea63f7f",
+      "customerName": "Wisdom Osho",
+      "firstName": "Wisdom",
+      "lastName": "Osho",
+      "email": "oshowisdom60@gmail.com",
+      "phone": "+23409032497067",
+      "username": "Oshobmw",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$63d325e6d6a3776f67360925e41f505e$daf2b06b31ccd964ac7951c9d8f252c6769bfbaa33689bc969eda3180206aea6a3bfeb5f1b2996737bd72ba1613e6f831a170cf4747582ac19d6524db2eab7c5",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2444456227",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "f5b4fc0397a2fb9f12259dbf4d672b1d972a9be24c258b221261350fc7f56612",
+      "activation": true,
+      "createdAt": "2026-12-25T19:32:58.276Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-25T20:02:58.000Z"
     }
   ]
 }
