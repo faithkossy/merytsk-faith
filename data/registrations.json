@@ -12999,6 +12999,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T18:40:07.056Z",
       "activatedAt": "2026-12-25T18:46:27.208Z"
+    },
+    {
+      "id": "97528157-7f30-474e-beed-64287a6343e4",
+      "firstName": "Blessing",
+      "lastName": "Chukwuemeka",
+      "fullName": "Blessing Chukwuemeka",
+      "email": "blessalex784@gmail.com",
+      "phone": "+23407076379454",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chloe",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4b4cd5662b247e68c89cf9a0308f3979$e6c43a6f95940d305c1390a6d5a51aced59f6fc1ae22d49faa2698e02c8f54a96d26512d75ce073af085921029da21abad7b1bf7769e1edf253e589867384f83",
+      "registrationTokenHash": "7f932f797951725b643940b4aef2b55d1a2f8ebdf0d7e7d7a83259279a33ff68",
+      "status": "pending",
+      "createdAt": "2026-12-25T18:46:57.912Z",
+      "expiresAt": 1798310817912
     }
   ]
 }
