@@ -2339,6 +2339,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-25T16:09:47.523Z",
       "activatedAt": "2026-12-25T16:16:59.982Z"
+    },
+    {
+      "id": "mt_user_1798218877400_fb674f5c435d",
+      "firstName": "Sonemi",
+      "lastName": "Bama",
+      "fullName": "Sonemi Bama",
+      "name": "Sonemi Bama",
+      "email": "sonemibams@gmail.com",
+      "phone": "+23408066354412",
+      "username": "Sonemi1234",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4473897f24ec0e6241a5aee77be72d2b$732273ae3d4c00b07d6ca361eb3475185aaa3779c8a648821ac03bca8fc0d8e4477c5199957a537b6b14c34d4f067b79626dba7a927987ec9232f0faa808df26",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798218544291_1a82ae6ca43093a0",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-25T17:08:57.217Z",
+      "activatedAt": "2026-12-25T17:14:37.400Z"
     }
   ]
 }
