@@ -2299,6 +2299,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-25T14:04:39.697Z",
       "activatedAt": "2026-12-25T14:26:31.624Z"
+    },
+    {
+      "id": "mt_user_1798210624591_1a93238190da",
+      "firstName": "Joy",
+      "lastName": "Ime",
+      "fullName": "Joy Ime",
+      "name": "Joy Ime",
+      "email": "mhizemmy26@gmail.com",
+      "phone": "+23408066772998",
+      "username": "Joyyyyyyyy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$916e1fcc6645309b57d60bb1fc0244d5$fd3dd270cbbdf5f5093f43995e3cef46cad42612242c2a0c1ae0213f303a3828ee09a65ba57970a92e3e3abf8b0be71c97789345651d6cbfbd443f7789cf207d",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798210566399_216a633f12a5c0d0",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-25T14:56:00.575Z",
+      "activatedAt": "2026-12-25T14:57:04.591Z"
     }
   ]
 }
