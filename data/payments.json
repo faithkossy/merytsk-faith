@@ -17013,6 +17013,36 @@
       "createdAt": "2026-12-25T12:36:52.072Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-25T13:06:51.000Z"
+    },
+    {
+      "id": "mt_1798202217839_053dd6865cde2819",
+      "registrationId": "68655ca5-9cb4-47fc-accd-e96e4e5a763d",
+      "reference": "mt_1798202217839_d21248958c",
+      "customerName": "Busola Oreofe",
+      "firstName": "Busola",
+      "lastName": "Oreofe",
+      "email": "busolaoreofe647@gmail.com",
+      "phone": "+23407073924762",
+      "username": "oreofe",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d7c8da5b5c071d6098b254e45fbc4136$44cccfb5544265d39cab7935f6e84acfea0760b3a3b943e0fb99e72bcaf53458786ab552457902c9eb29757705b91c0ee8d008d52116827556130bcb9d552eba",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2600122030",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "6e4af66c4354c21a1acc777a52ffffced96cf10026e679e47e77fd37b22af602",
+      "activation": true,
+      "createdAt": "2026-12-25T12:36:58.851Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-25T13:06:58.000Z"
     }
   ]
 }
