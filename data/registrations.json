@@ -12037,6 +12037,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T10:03:53.517Z",
       "expiresAt": 1798279433517
+    },
+    {
+      "id": "bdbcbfe1-b2a3-4583-b46e-37fb99f80a2b",
+      "firstName": "imrana",
+      "lastName": "alhassan",
+      "fullName": "imrana alhassan",
+      "email": "imranaa7356@gmail.com",
+      "phone": "+23407025966161",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "combatan",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$19ef2596b5f2206b5a70307e6ca4a6cf$ae100e008c7a807f7271a220b4d553829ebba7c2c24d4b6a073c0d6bfc0e53f4a6e1531dd3d26080bff6b621281bda61203cf9ba211d9d4fb76dc9b4b2ccc41b",
+      "registrationTokenHash": "f4f1d6c41922f30d643b7c508017642c3633f974c552d2524eaf8642cbc0b36f",
+      "status": "pending",
+      "createdAt": "2026-12-25T10:14:23.523Z",
+      "expiresAt": 1798280063523
     }
   ]
 }
