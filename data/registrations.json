@@ -12917,6 +12917,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T17:47:31.773Z",
       "activatedAt": "2026-12-25T17:56:31.333Z"
+    },
+    {
+      "id": "b6bc2a7f-ab58-4d0d-910b-f3e61a8c5374",
+      "firstName": "mateen",
+      "lastName": "Abdulmateen",
+      "fullName": "mateen Abdulmateen",
+      "email": "winjobiabdulmateen8@gmail.com",
+      "phone": "+23408151203929",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "matinnery0",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c173816938f1c631b39af3e43ab18e69$def000a6373515284db3c91f3da8152016b3b50c9c9542f5c7ac700604b239cb06dec670e6430c33a6b2b6bbebf9209514d371d4a8da04da4f2a4574f0fb2601",
+      "registrationTokenHash": "1205cab768d35579043b9e9d142288210f76f1a37d0776053b087a46263da678",
+      "status": "pending",
+      "createdAt": "2026-12-25T18:00:06.730Z",
+      "expiresAt": 1798308006730
     }
   ]
 }
