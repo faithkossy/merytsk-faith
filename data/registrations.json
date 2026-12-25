@@ -12122,6 +12122,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T10:38:13.015Z",
       "expiresAt": 1798281493015
+    },
+    {
+      "id": "e152ef99-f658-4c5a-a60f-05f2a4c7f88f",
+      "firstName": "Nwanga",
+      "lastName": "Munachi",
+      "fullName": "Nwanga Munachi",
+      "email": "muna45492@gmail.com",
+      "phone": "+23409123296847",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "muna",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$20fa495824fea3f5f533fcb033966d30$bf887459a15b7e6711ea2fecdd494fbb5f6c6832cc8337fbd9574aa59f67f3a96803bb3daf82916a0df671705015e8d464603ae7eec55f8004cc08ca3c772e75",
+      "registrationTokenHash": "417ed4d45a5134c23500d0c8768d43d94d29496df8444048770befa55e290c4c",
+      "status": "pending",
+      "createdAt": "2026-12-25T10:57:41.946Z",
+      "expiresAt": 1798282661946
     }
   ]
 }
