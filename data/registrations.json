@@ -12353,6 +12353,23 @@
       "paymentId": "mt_1798200273097_f408d5c3c7194d77",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T12:04:34.357Z"
+    },
+    {
+      "id": "d9975a74-e18f-46bf-be38-8f4fd8ef7fdb",
+      "firstName": "Johnsohn",
+      "lastName": "Ibe",
+      "fullName": "Johnsohn Ibe",
+      "email": "johnsonibe567@gemail.com",
+      "phone": "+23409114370067",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "johnson",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$9cff6f94f77669f62edaadd0dcfa5bc6$578d2af1ae6e4a4736663e43afae12184d12072a5b0821a893b038895b9e72af6839a974004eb2926f3a33455b8edad5878b8d1ab4625a6bf833464150c51239",
+      "registrationTokenHash": "8e0edd9240d00517c1c525839720c7a7d1c0f340552f744198ccd3050a240cdf",
+      "status": "pending",
+      "createdAt": "2026-12-25T12:21:30.180Z",
+      "expiresAt": 1798287690180
     }
   ]
 }
