@@ -13231,6 +13231,23 @@
       "paymentId": "mt_1798236765781_2e65f05d423c4fa1",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T22:12:47.059Z"
+    },
+    {
+      "id": "a04b4b68-7c74-440b-a694-219e68d9f210",
+      "firstName": "Kingjames",
+      "lastName": "Apoede",
+      "fullName": "Kingjames Apoede",
+      "email": "mummyesther86@gmail.com",
+      "phone": "+23407035933075",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "KjApoede",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4b8a317167ba5b97cad13873ba61aed3$bcd91f22de8f918704fe5aec85b273af6fc4f70cd905e714345e4e040cbc5312e0779d518e00e279eb2cf8999688c0b67bcfcf6f93478a8736f72fef888ca5be",
+      "registrationTokenHash": "dcc0a7d47b480253181d613194274a3a487a0bce47eb21459fb565002cc17bb3",
+      "status": "pending",
+      "createdAt": "2026-12-25T22:20:03.293Z",
+      "expiresAt": 1798323603293
     }
   ]
 }
