@@ -12878,6 +12878,23 @@
       "status": "pending",
       "createdAt": "2026-12-25T17:29:33.846Z",
       "expiresAt": 1798306173846
+    },
+    {
+      "id": "fcfc30cd-9469-4dc9-bdfc-171e1c59960d",
+      "firstName": "Mofe",
+      "lastName": "Great",
+      "fullName": "Mofe Great",
+      "email": "mofeakpokona@gmail.com",
+      "phone": "+23409164005911",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mofe",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$70c72786bf6b78bed09440cebd42969e$320e769c766b042604d1db8a88c0ff81227fac565c704068867f72b95c18af5a9b7c3afc0c72ea0dbb9f0c8dccf1ec77723f5100234d4cb60dadc4162ec06354",
+      "registrationTokenHash": "8adbc51043baebf4ea8b7ea303c8b23925bc8471cf4bb88267a915db26f35db8",
+      "status": "pending",
+      "createdAt": "2026-12-25T17:35:30.670Z",
+      "expiresAt": 1798306530670
     }
   ]
 }
