@@ -2159,6 +2159,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-24T18:07:20.203Z",
       "activatedAt": "2026-12-24T18:09:02.358Z"
+    },
+    {
+      "id": "mt_user_1798196531984_9f4c137e12a4",
+      "firstName": "Aguma",
+      "lastName": "Amarachi",
+      "fullName": "Aguma Amarachi",
+      "name": "Aguma Amarachi",
+      "email": "agumaloveth22@gmail.com",
+      "phone": "+23409014164750",
+      "username": "nwa",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3cf63e65b4565e6e735307c07a19f2e6$5d36275e05dc1453f4cce184fcd41d687185f59e292444d7c1deda365b29e1b3ad6a672cbcfe89a5faf2fbd0173beff970aff4e0a06b640aca146d99397322a2",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1798196451082_a2a2994b4f8ac934",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-25T11:00:43.507Z",
+      "activatedAt": "2026-12-25T11:02:11.984Z"
     }
   ]
 }
