@@ -12468,6 +12468,23 @@
       "paymentId": "mt_1798203969999_8de847b85b93d70c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T13:06:11.298Z"
+    },
+    {
+      "id": "484097c4-6abb-43c7-aaf1-9146a96ec6b2",
+      "firstName": "Olaoye",
+      "lastName": "Moses",
+      "fullName": "Olaoye Moses",
+      "email": "mosesolaoye839@gmail.com",
+      "phone": "+23408149719822",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mosco11",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$38a10775b29bee6ce8d0099228fec577$2e36b58f9ad3fa0a6d97ff294a8067c09d41f83860093e06f54968d08edafd94a79a3532caed5782ce39e8832bf28fb9081cc9f1b93d5b152e7206cba758d2a0",
+      "registrationTokenHash": "7ed3976397ce6f5230b7d955d3648fc2e96620033ee2d4e81bb738caf15ed73d",
+      "status": "pending",
+      "createdAt": "2026-12-25T13:06:46.020Z",
+      "expiresAt": 1798290406020
     }
   ]
 }
