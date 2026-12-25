@@ -7790,12 +7790,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "f817e38919f085d6a7b04f27938ef348db4c3dbd30f5b677ba7048a542eb4a36",
       "activation": true,
       "createdAt": "2026-12-11T22:59:29.402Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T23:29:29.000Z"
+      "activationExpiresAt": "2026-12-11T23:29:29.000Z",
+      "supersededAt": "2026-12-25T11:06:53.551Z"
     },
     {
       "id": "mt_1797030287384_f75aa68067dabe01",
@@ -16816,6 +16817,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 1050000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1798196812096_5672bf85b73f46c4",
+      "registrationId": "a861fc55-cd90-40e1-a588-245f7a533eb3",
+      "reference": "mt_1798196812097_fb4396ecac",
+      "customerName": "Joy Etim",
+      "firstName": "Joy",
+      "lastName": "Etim",
+      "email": "jolexambriee@gmail.com",
+      "phone": "+23409126723565",
+      "username": "jolex",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$1ec644d54fe61feca388fac40e72e5f4$083ad283fe80bc39edc9c7f3b616303156478c93f0095be64cc49aaadfc9cec31407011c8fc4f766e1249bea97a5013c656c5d2825d4c841c8bb1985c66afd51",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2796791533",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "e16da493f92fe52d1f67a97afede61546ffbb18710bc53de4447037d6acc3766",
+      "activation": true,
+      "createdAt": "2026-12-25T11:06:53.551Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-25T11:36:53.000Z"
     }
   ]
 }
