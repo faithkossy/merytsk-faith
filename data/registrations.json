@@ -14459,6 +14459,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T19:33:37.571Z",
       "expiresAt": 1798400017571
+    },
+    {
+      "id": "e2b0641e-e248-437a-8f5b-bc9882a62a33",
+      "firstName": "God's own",
+      "lastName": "Fyneface",
+      "fullName": "God's own Fyneface",
+      "email": "fynefacegodsown@gmail.com",
+      "phone": "+23408107608757",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nickygurl",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3e533f6cce99194696d12ed162320d00$c70d15c019a156f4c5894f7b43a4d416fdb8b932cf92a6ff8ecfdc6f33b88bbcf9be4feed45bf066dc40936ea27be86d6285ac3da3300b12c766baaaad22c386",
+      "registrationTokenHash": "9c1c04b27f089f241757fce59f32a98fcc959fe97ccba9cd8cdd51bc1448cc7c",
+      "status": "pending",
+      "createdAt": "2026-12-26T19:40:02.917Z",
+      "expiresAt": 1798400402917
     }
   ]
 }
