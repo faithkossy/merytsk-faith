@@ -14743,6 +14743,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T21:09:50.496Z",
       "expiresAt": 1798405790496
+    },
+    {
+      "id": "00ea2bb7-0563-4b0e-8d90-9507d879f4c6",
+      "firstName": "PEACE",
+      "lastName": "WILLIAMSON",
+      "fullName": "PEACE WILLIAMSON",
+      "email": "peacemathiaswilliamson@gmail.com",
+      "phone": "+23409012443874",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mathiasjnr",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a4d8617f00d558fdf72a6924ea70cd77$fab0dad695d1114515f071a6b5743c5e70eafd4d98dc58e9298ae3c78e6030ebe2b1948f098b5061259ff1b280ca77b4d796a3f18c8699f20b19518d56bf71a9",
+      "registrationTokenHash": "ad0fe035e227f2842f459b1436e4ef9f63e9b6d2cb436edab1a645a80b38992e",
+      "status": "pending",
+      "createdAt": "2026-12-26T21:10:45.226Z",
+      "expiresAt": 1798405845226
     }
   ]
 }
