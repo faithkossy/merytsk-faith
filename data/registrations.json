@@ -14339,6 +14339,23 @@
       "paymentId": "mt_1798312857308_cd48ed8b28419bf0",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T19:20:58.294Z"
+    },
+    {
+      "id": "5efb1869-88bf-4e29-a85e-e5851e5accaf",
+      "firstName": "Abigail",
+      "lastName": "Ogbu",
+      "fullName": "Abigail Ogbu",
+      "email": "ogochukwuabigail75@gmail.com",
+      "phone": "+23407077405254",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Abinwa",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3e9d08ca06e98d1abfa9dce683d10faf$b4880c53b85665f946f1d3870b3d7813579e325298e7728d42cab741cdfdca2c67396e1a88cc5e8a958d05795e17f24117f14bc8ae3e64dbc270a74d01db5d0b",
+      "registrationTokenHash": "078cb43dd6a61da0517bf6ced6e6bc08a6a8fee34eeb30cfc1f18cdec6d96ad7",
+      "status": "pending",
+      "createdAt": "2026-12-26T19:22:15.584Z",
+      "expiresAt": 1798399335584
     }
   ]
 }
