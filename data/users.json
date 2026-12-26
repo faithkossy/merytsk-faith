@@ -2679,6 +2679,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-26T16:23:33.112Z",
       "activatedAt": "2026-12-26T19:03:17.163Z"
+    },
+    {
+      "id": "mt_user_1798313668791_bf4f92a121b5",
+      "firstName": "Sopuruchi",
+      "lastName": "Onyekwere",
+      "fullName": "Sopuruchi Onyekwere",
+      "name": "Sopuruchi Onyekwere",
+      "email": "aliciahansen286@gmail.com",
+      "phone": "+23409054160243",
+      "username": "Auxxi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f2b04f5599aeecff24ed59f0a8d8c289$c8a81c1cf322bad8ec2cc444fb0faf2eb41ed770b7dea39548422299ca77165f05e01b9b7d5760ee0efedb9aa629dfb2eb9885fd4fa2f70fc45a8b71963bdbe3",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798313597714_baacd3b29bb5510f",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-26T18:35:26.990Z",
+      "activatedAt": "2026-12-26T19:34:28.791Z"
     }
   ]
 }
