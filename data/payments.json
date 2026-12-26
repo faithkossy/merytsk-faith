@@ -18588,12 +18588,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "88e9f9ba78268fb0a76437e43978e157607aff2f4de9abe68006593e1488e567",
       "activation": true,
       "createdAt": "2026-12-26T17:51:23.319Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-26T18:21:23.000Z"
+      "activationExpiresAt": "2026-12-26T18:21:23.000Z",
+      "supersededAt": "2026-12-26T18:30:22.874Z"
     },
     {
       "id": "mt_1798307677901_c1f27eb4d5b9ea1f",
@@ -18784,6 +18785,36 @@
       "createdAt": "2026-12-26T18:21:35.713Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T18:51:35.000Z"
+    },
+    {
+      "id": "mt_1798309821824_49c432be183e261c",
+      "registrationId": "7c75f89a-c35d-4d78-8e31-332766aa6545",
+      "reference": "mt_1798309821825_4404b7a164",
+      "customerName": "Chinedu Okechukwu",
+      "firstName": "Chinedu",
+      "lastName": "Okechukwu",
+      "email": "chineduokechukwu621@gmail.com",
+      "phone": "+23409131210814",
+      "username": "chinedu",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b7dc5def77b30823284d6ab852ae4436$55b6861df78e31094d2637938d4f9e477e2606dcc3836c312c853ad2230dc1e5d2d767c04ccffc78b93269130c71583a93f60214e6540deadfa83aa66d24a5fe",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3330900080",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "1306252c7fb757ecc6ac13ffe3403afe28eeccb2acadeb90442f35e9b7e7761d",
+      "activation": true,
+      "createdAt": "2026-12-26T18:30:22.874Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T19:00:22.000Z"
     }
   ]
 }
