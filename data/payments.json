@@ -18779,12 +18779,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "d3600d60d5c60d1f12ad36a8b276c79a35489f78181b164947dd1da9ff561cf5",
       "activation": true,
       "createdAt": "2026-12-26T18:21:35.713Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-26T18:51:35.000Z"
+      "activationExpiresAt": "2026-12-26T18:51:35.000Z",
+      "supersededAt": "2026-12-26T22:05:10.501Z"
     },
     {
       "id": "mt_1798309821824_49c432be183e261c",
@@ -20542,6 +20543,36 @@
       "createdAt": "2026-12-26T21:57:27.960Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T22:27:27.000Z"
+    },
+    {
+      "id": "mt_1798322709283_2386cff353edf45a",
+      "registrationId": "c6856052-93d4-47e9-b833-83d18aeee0cd",
+      "reference": "mt_1798322709283_90fb8ae1c9",
+      "customerName": "Mukhtar Umar",
+      "firstName": "Mukhtar",
+      "lastName": "Umar",
+      "email": "mukhtar05.ascll@gmail.com",
+      "phone": "+23409011087037",
+      "username": "243254mu",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$103c3cd233c45a1295bcc10b9b0df326$dc104541ac8ca5e2c69bd4bdb394cccd649559c83571678b6bccdc1392e5a828a7b140c6ad510cf7326819704f09719e74b41466321e5572effdafe224146c69",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3277412334",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "50f7de2204abf7180938944fe40f7aa6fb0dd379bf9d19252b2895e97130f2df",
+      "activation": true,
+      "createdAt": "2026-12-26T22:05:10.501Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T22:35:10.000Z"
     }
   ]
 }
