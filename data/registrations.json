@@ -13866,6 +13866,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T18:22:43.343Z",
       "expiresAt": 1798395763343
+    },
+    {
+      "id": "5593aa68-7ad5-48a6-93b0-8d6de9d623e0",
+      "firstName": "Nosakhare",
+      "lastName": "Japhet",
+      "fullName": "Nosakhare Japhet",
+      "email": "ezomonosakhare@gmail.com",
+      "phone": "+23408157735015",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nosakhare",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$cbdd32a3472e3cf0a9d1a1a21922d64f$2af13edaab85d4e65d564ef6413888ba1ecc96a7122e4f6a4feb31ee22bd63bfd1496122f36013ac1668a8828c9871c91741481d38a673f7f8c4aaf78e1e25e7",
+      "registrationTokenHash": "434e4a658d539df01e03202fa17d93083bbabe7ca1a624edfafa4c9b7151b1f5",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:24:17.872Z",
+      "expiresAt": 1798395857872
     }
   ]
 }
