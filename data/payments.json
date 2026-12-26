@@ -20134,12 +20134,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "fd878e69eee95c40437521c5ba71f4188e7f3b530a61ec2e17c530aa34fe4b56",
       "activation": true,
       "createdAt": "2026-12-26T20:06:54.191Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-26T20:36:52.000Z"
+      "activationExpiresAt": "2026-12-26T20:36:52.000Z",
+      "supersededAt": "2026-12-26T20:16:16.278Z"
     },
     {
       "id": "mt_1798315714840_c121be9a5de65e7b",
@@ -20170,6 +20171,36 @@
       "createdAt": "2026-12-26T20:08:36.131Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T20:38:35.000Z"
+    },
+    {
+      "id": "mt_1798316175163_6994453b8ce20221",
+      "registrationId": "a4c90bed-3d06-49e7-8b8f-85ea4140ccd2",
+      "reference": "mt_1798316175163_09c607e31a",
+      "customerName": "Blessing gift",
+      "firstName": "Blessing",
+      "lastName": "gift",
+      "email": "successful13890032@gmail.com",
+      "phone": "+23407056835754",
+      "username": "blessings",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f1d5a5a4259a3a994d3bb467c149ccc4$a1cf732f492147533402733af2ba8f015d05e256602ad07ff26791997cff1fb1d0162a3e1ecb2ecb1de27925e666fdb242b81d7190cfd725e1cc42c0ca785d57",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1248272514",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "eefbdedf7ab095a279f0d3189dd682c33087cfd8c7fbd2954daa6165cda2bcd2",
+      "activation": true,
+      "createdAt": "2026-12-26T20:16:16.278Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T20:46:16.000Z"
     }
   ]
 }
