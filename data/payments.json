@@ -18714,6 +18714,36 @@
       "createdAt": "2026-12-26T18:12:58.326Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T18:42:58.000Z"
+    },
+    {
+      "id": "mt_1798308999766_82ed8458b069088b",
+      "registrationId": "8ac4f7db-b617-406d-bf30-595cd132606f",
+      "reference": "mt_1798308999766_3fdb523252",
+      "customerName": "Annabel Dera",
+      "firstName": "Annabel",
+      "lastName": "Dera",
+      "email": "xioachen729@gmail.com",
+      "phone": "+23408141626757",
+      "username": "Annabel35",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a614098ea6faba21fd06e3c804748cec$bd39dce516942ee1ce48e76f34a2f91ce2f57b58a288812357f094715f004437e46b4eadadc7a42e8d5a0fc854087b63eb5e7505979f38360060fb02fe7afee4",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3083053378",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "096eca825a2fcf32a95c942dac48cefba6a30fa8054f3e0f723fd344c36efea0",
+      "activation": true,
+      "createdAt": "2026-12-26T18:16:41.045Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T18:46:40.000Z"
     }
   ]
 }
