@@ -13973,10 +13973,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-26T11:23:44.424Z"
+        },
+        {
+          "id": "earn_recommendation_1798284248289_alvsibwelp",
+          "reference": "recommendation_2026-12-26_2026-12-26-product-168-34",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-26T11:24:09.369Z"
         }
       ],
-      "total": 1050,
-      "updatedAt": "2026-12-26T11:23:44.424Z"
+      "total": 2100,
+      "updatedAt": "2026-12-26T11:24:09.369Z"
     }
   }
 }
