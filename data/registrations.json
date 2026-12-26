@@ -14670,6 +14670,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T20:35:15.179Z",
       "expiresAt": 1798403715179
+    },
+    {
+      "id": "b088bcce-f5aa-4a3d-b098-7d4436d04b3c",
+      "firstName": "Ismail",
+      "lastName": "Bello",
+      "fullName": "Ismail Bello",
+      "email": "bitemi2200@gmail.com",
+      "phone": "+23408027819374",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Segun123",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$20f583001c05dcd801558dda42fbe4ad$7d449a8344a2e0202f7b32353a35e4adb625b6002c3d20157d1e27cc119fde3ed94b82f51d47ee0221196b6d1d2d74425b9dcd34ea147e501fe1fe1955813403",
+      "registrationTokenHash": "0ea32493d2d20622b98fc53cf56e0924703d8b13ad957d1a6abcf197c6ecbb09",
+      "status": "pending",
+      "createdAt": "2026-12-26T20:38:47.322Z",
+      "expiresAt": 1798403927322
     }
   ]
 }
