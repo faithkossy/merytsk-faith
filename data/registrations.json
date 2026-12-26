@@ -14398,6 +14398,23 @@
       "paymentId": "mt_1798313422276_c8fff14a61baada5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T19:30:24.087Z"
+    },
+    {
+      "id": "2d1e9100-1e35-42de-bca7-93edee992112",
+      "firstName": "Chidimma",
+      "lastName": "Jacinta",
+      "fullName": "Chidimma Jacinta",
+      "email": "chidimmajacinta468@gmail.com",
+      "phone": "+23409038046315",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nmabae",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$88e9ee0be287f0c52dd5b090b60537b4$33b22fc573e528758d7e94e167e977221b858483923e14e4fabee50111d9dbe1d6954a2437fff3410abce489b5301030845737677c23b3540c6fb37924ebba4e",
+      "registrationTokenHash": "e416e877bc8e67050248c60dec99df76ebdd7cb395bdec6a8bf72e8191541687",
+      "status": "pending",
+      "createdAt": "2026-12-26T19:31:12.023Z",
+      "expiresAt": 1798399872023
     }
   ]
 }
