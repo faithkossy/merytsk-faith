@@ -2599,6 +2599,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-26T11:12:55.730Z",
       "activatedAt": "2026-12-26T11:19:21.809Z"
+    },
+    {
+      "id": "mt_user_1798309147955_9b5fc85ec39f",
+      "firstName": "Annabel",
+      "lastName": "Dera",
+      "fullName": "Annabel Dera",
+      "name": "Annabel Dera",
+      "email": "xioachen729@gmail.com",
+      "phone": "+23408141626757",
+      "username": "Annabel35",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a614098ea6faba21fd06e3c804748cec$bd39dce516942ee1ce48e76f34a2f91ce2f57b58a288812357f094715f004437e46b4eadadc7a42e8d5a0fc854087b63eb5e7505979f38360060fb02fe7afee4",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798308999766_82ed8458b069088b",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-26T18:16:28.867Z",
+      "activatedAt": "2026-12-26T18:19:07.955Z"
     }
   ]
 }
