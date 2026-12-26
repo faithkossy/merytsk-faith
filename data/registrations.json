@@ -13325,6 +13325,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T06:46:51.534Z",
       "expiresAt": 1798354011534
+    },
+    {
+      "id": "613cc5a0-959e-4e9f-a4bb-c92af216eabd",
+      "firstName": "Iwuchukwu",
+      "lastName": "Joy",
+      "fullName": "Iwuchukwu Joy",
+      "email": "iwuchukwujoy77@gmail.com",
+      "phone": "+23408038654039",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Emmancos",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$76e2db28a127e47648b020d5ddb01102$11dce3cb5958a86954f75ddd0ef007a6eb7b0e554f759745e304e85ad4582963fd768a59e1b224ddf7d0d89fe6b6f729060ce4cf42a8267eb1efac8463a27b5b",
+      "registrationTokenHash": "bf946634ccdffb6359ded5e4c579991896b6345d7291fff2e931cf299ee04670",
+      "status": "pending",
+      "createdAt": "2026-12-26T07:58:27.544Z",
+      "expiresAt": 1798358307544
     }
   ]
 }
