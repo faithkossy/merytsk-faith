@@ -13792,6 +13792,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T18:17:49.460Z",
       "expiresAt": 1798395469460
+    },
+    {
+      "id": "a1ffb132-8d6a-4aea-bf81-e0909f6ff966",
+      "firstName": "Uche",
+      "lastName": "Blossom",
+      "fullName": "Uche Blossom",
+      "email": "ucheblossom5@gmail.com",
+      "phone": "+23409037520067",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "blozzy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7e09f2e5ff058f8111e89afe7de28a5d$479c467d086a979d66dcb564b838cc4a9feb7a5458b7d94e9a86d8aa175e4396b78f91548c28b703b8ffd8cf594ddfd211845297d8fa475bc21ccbb3e6bc7ded",
+      "registrationTokenHash": "6a569208fa8464234d13ce670fd75e54c77bbcb69fbc8c469a1462e4c4159ad6",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:18:45.385Z",
+      "expiresAt": 1798395525385
     }
   ]
 }
