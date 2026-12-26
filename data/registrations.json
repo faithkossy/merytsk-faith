@@ -13661,6 +13661,23 @@
       "paymentId": "mt_1798307677901_c1f27eb4d5b9ea1f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T17:54:39.417Z"
+    },
+    {
+      "id": "a10c5887-c768-4519-8f48-3a8a4afc1cab",
+      "firstName": "Ayomide",
+      "lastName": "Maria",
+      "fullName": "Ayomide Maria",
+      "email": "mathiasmaria355@gmail.com",
+      "phone": "+23407049390571",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Deedee",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3a61ce142620c6652c9866cbf0e1d086$8d35b9f39ca802cd52d9e9ba5bd40c60a73daa3727056e72ed1d1f0f73f439bd7b630d4990bd8ecb4103fc6c55cab5468de3860ef546b77a1a67c169cf2f2d4c",
+      "registrationTokenHash": "323c049633e26213e2777a53ba5368ab61827be2a98497bdaa9e9ec34fe52474",
+      "status": "pending",
+      "createdAt": "2026-12-26T17:55:07.818Z",
+      "expiresAt": 1798394107818
     }
   ]
 }
