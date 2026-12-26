@@ -14060,6 +14060,23 @@
       "paymentId": "mt_1798310788994_07b74b92e218a237",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T18:46:30.589Z"
+    },
+    {
+      "id": "06e38ab1-0e93-4805-ac4b-faea12956072",
+      "firstName": "David",
+      "lastName": "Haruna",
+      "fullName": "David Haruna",
+      "email": "davidharuna6011@gmail.com",
+      "phone": "+23409066978882",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Davvy",
+      "referredBy": "smiley",
+      "passwordHash": "scrypt$74c8548a72d61383a5dad6db2c2fd6c9$b7b4e56270c50ff5fed190da179ce905a9655fcfdbb12f7847aff54b307b8a4b794d00e42606c32e1529b0b210197da408943f61d8e74b432f833410a9a4ddf8",
+      "registrationTokenHash": "b9c8993c14dff7277e007c3582a158420b026dea56e3ebd75a43efbf4e7f11be",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:48:15.253Z",
+      "expiresAt": 1798397295253
     }
   ]
 }
