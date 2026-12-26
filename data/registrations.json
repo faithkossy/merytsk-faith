@@ -13716,6 +13716,23 @@
       "paymentId": "mt_1798308454769_d3f4e2bd0f9d7929",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T18:07:35.929Z"
+    },
+    {
+      "id": "1aafb19a-c42b-46ad-b94e-d17a413d541d",
+      "firstName": "Nwachukwu",
+      "lastName": "Goodness",
+      "fullName": "Nwachukwu Goodness",
+      "email": "goodnessbaby854@gmail.com",
+      "phone": "+23407057496252",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "nmesoma",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e12669ef3237c28082fec1eaa1ba3cfe$9f0ff5f2314580adcf780dc822d62d15dd56ab9a4549c8a77261e879e71e017cf0040da6d98c3b0373c1721f6b1bcbffed52847d804a884c494083b741780ed1",
+      "registrationTokenHash": "57f6ff0c4ada31ff43b06bbf05b1dae68bf35c370fd036be462ef6538e02794a",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:10:55.400Z",
+      "expiresAt": 1798395055400
     }
   ]
 }
