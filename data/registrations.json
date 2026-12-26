@@ -13619,6 +13619,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T17:50:24.435Z",
       "expiresAt": 1798393824435
+    },
+    {
+      "id": "14265c7f-b39b-47f9-adc0-76b8520e4d66",
+      "firstName": "Precious",
+      "lastName": "Benkalio",
+      "fullName": "Precious Benkalio",
+      "email": "preciousbenkalio15@gmail.com",
+      "phone": "+23408143553402",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sharpzzj",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ddd3bc9dad6fb3e9a7ee8f63d3cc5815$1f5f8f2a0998cdfc8eaa40a0516c12c0a77ca294c80ae729f62f41a5b842578417adbf679bafe5e398d1318b6d36e456ae31508aaa7ea0e02100aa9be0425871",
+      "registrationTokenHash": "81360194fe66004fdf02716f0b1af4a563c161fcea8cd949ceac85e904fd98c6",
+      "status": "pending",
+      "createdAt": "2026-12-26T17:54:03.618Z",
+      "expiresAt": 1798394043618
     }
   ]
 }
