@@ -14274,13 +14274,14 @@
       "referredBy": "ggve33",
       "passwordHash": "scrypt$111d9eca708d42228d18ff57301ce284$314e05dfc2d31113f8091a5f946615312c715d8f3e1db951fbff45c7321688cff15e08d4a977538c9bdbde32ca20ea9e7031164da4fca7d7caa13ef032eb785e",
       "registrationTokenHash": "142c391ce12d4307f7d7b4fc040d018e08d1427ca8bfaa620f508f6ef5c796c4",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-26T19:08:28.382Z",
       "expiresAt": 1798398508382,
       "selectedPackage": "creator",
       "paymentId": "mt_1798313684532_f7054f2b70fb985e",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-26T19:34:45.638Z"
+      "updatedAt": "2026-12-26T19:34:45.638Z",
+      "activatedAt": "2026-12-26T19:35:18.719Z"
     },
     {
       "id": "180ba2d1-aa3d-4b3f-ab8c-05857fd0eefe",
