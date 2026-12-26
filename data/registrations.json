@@ -14356,6 +14356,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T19:22:15.584Z",
       "expiresAt": 1798399335584
+    },
+    {
+      "id": "8d125324-3dc5-4e99-8646-cc20be3cb2dd",
+      "firstName": "Melody",
+      "lastName": "Parry",
+      "fullName": "Melody Parry",
+      "email": "melodyparry112@gmail.com",
+      "phone": "+23409078055088",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "map",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$fc9efa28e5bedad0882517cd53441212$52e7a29376bf09b0b22bf00be66361657f597fa5bcdccd91c53e80f701a100a71e192aad1b1d976d6f3a59715fa56edad38f74d4ef45cc8b7f2add1c6c63be82",
+      "registrationTokenHash": "91eaff56d8b7410f3e3de52ecb6c887512d41a1575fb7ad2585bd2287ec19610",
+      "status": "pending",
+      "createdAt": "2026-12-26T19:27:40.081Z",
+      "expiresAt": 1798399660081
     }
   ]
 }
