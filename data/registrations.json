@@ -14594,6 +14594,23 @@
       "paymentId": "mt_1798315611779_eff534aa39d1812a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T20:06:54.191Z"
+    },
+    {
+      "id": "0c0a4210-e355-4f6e-b419-9c2220a0603e",
+      "firstName": "P.s.t",
+      "lastName": "Michael",
+      "fullName": "P.s.t Michael",
+      "email": "paysamsonchrismichael@gmail.com",
+      "phone": "+23407026638113",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sammy34",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6ae315d0e8aa400b5ebfa2ae2a814d6f$82044b47e1252691303ba5993aeca23c286ba405798075b5951f61822c84a79b0ef7c3782f6a64ee55638702a74572ca822f9fdf37cd811d8273617ff5f31ed3",
+      "registrationTokenHash": "2905e8cfee450159ca73366754b6fbe86a15fba8771a9b75db556b21cee87bef",
+      "status": "pending",
+      "createdAt": "2026-12-26T20:07:27.183Z",
+      "expiresAt": 1798402047183
     }
   ]
 }
