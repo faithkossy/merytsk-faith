@@ -13403,6 +13403,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T10:44:47.610Z",
       "activatedAt": "2026-12-26T10:49:05.286Z"
+    },
+    {
+      "id": "a5cbb282-bb5d-40de-941e-5c48b8d21ed1",
+      "firstName": "jude",
+      "lastName": "sam",
+      "fullName": "jude sam",
+      "email": "judesofuru@gmail.com",
+      "phone": "+23408074399966",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "judesofuru",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e3d40b1747dfc0e3e6315ba25acd5735$ab928fe1c9b5422d628138f89877dfc4ded30031ed489a426090059aa4ce8148bc0aa00b020127d62fc7e848afb4e661436b975a5ffd8ecc18edd24be5b9bcb0",
+      "registrationTokenHash": "a08cf4d77aab36801a9909e749dc014024763894d4a6670ebb089e6339e02138",
+      "status": "pending",
+      "createdAt": "2026-12-26T11:12:55.730Z",
+      "expiresAt": 1798369975730
     }
   ]
 }
