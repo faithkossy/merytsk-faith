@@ -13831,6 +13831,23 @@
       "paymentId": "mt_1798309294352_7bb4a02a4d198258",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T18:21:35.713Z"
+    },
+    {
+      "id": "16901e84-7128-4786-9186-36d02365d2fe",
+      "firstName": "Chrysantus",
+      "lastName": "Uche",
+      "fullName": "Chrysantus Uche",
+      "email": "uchechrysanctus449@gmail.com",
+      "phone": "+23409014016108",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Santus",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ca9a6804a354bd497dc99b5b2e66797c$849a4d56f4a6459856704fe24339a29fdd1e95c0e2a2cbafe0730f5968c54759d0ef801ccc0d16bb7558f21c1bc79d31a75b73d1a60e18754579b1846cb4e9b1",
+      "registrationTokenHash": "03c379147627dceb12b81661381e41dd107b0be301e698539f9fe2e1c9529c9c",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:21:58.837Z",
+      "expiresAt": 1798395718837
     }
   ]
 }
