@@ -2559,6 +2559,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-26T10:10:48.523Z",
       "activatedAt": "2026-12-26T10:15:03.034Z"
+    },
+    {
+      "id": "mt_user_1798282145286_34ad02c17be0",
+      "firstName": "Pablo",
+      "lastName": "Deezed",
+      "fullName": "Pablo Deezed",
+      "name": "Pablo Deezed",
+      "email": "pablodeezed@gmail.com",
+      "phone": "+23408055552222",
+      "username": "pablo123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$808aad86df15ff4d3c98579fecbce24f$ee00518f381a140818e921362d91b3a5ee6de87b3244680f5a21461e2db8e0ef7c44a84b18e67d2b396d71c4f33ea12f0e5c415cfd75bfcd0b13020fc4e1e14c",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798281886225_1eaeccd749b53ff2",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-26T10:44:39.215Z",
+      "activatedAt": "2026-12-26T10:49:05.286Z"
     }
   ]
 }
