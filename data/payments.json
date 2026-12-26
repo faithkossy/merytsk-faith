@@ -18876,6 +18876,36 @@
       "createdAt": "2026-12-26T18:31:52.539Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T19:01:52.000Z"
+    },
+    {
+      "id": "mt_1798310037015_77e76fd9c70d5e25",
+      "registrationId": "5593aa68-7ad5-48a6-93b0-8d6de9d623e0",
+      "reference": "mt_1798310037016_6283e61231",
+      "customerName": "Nosakhare Japhet",
+      "firstName": "Nosakhare",
+      "lastName": "Japhet",
+      "email": "ezomonosakhare@gmail.com",
+      "phone": "+23408157735015",
+      "username": "Nosakhare",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cbdd32a3472e3cf0a9d1a1a21922d64f$2af13edaab85d4e65d564ef6413888ba1ecc96a7122e4f6a4feb31ee22bd63bfd1496122f36013ac1668a8828c9871c91741481d38a673f7f8c4aaf78e1e25e7",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2980050259",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "bcd5e6183484dcf4d0ce6af64244c0961bf1b88b143909af95006ad4c247c727",
+      "activation": true,
+      "createdAt": "2026-12-26T18:33:58.276Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T19:03:58.000Z"
     }
   ]
 }
