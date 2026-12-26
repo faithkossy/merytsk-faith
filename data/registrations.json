@@ -13598,6 +13598,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T17:49:49.424Z",
       "expiresAt": 1798393789424
+    },
+    {
+      "id": "6986b7d2-96ef-494f-a173-e7696b611c7d",
+      "firstName": "Wisdom",
+      "lastName": "Okwuchukwu",
+      "fullName": "Wisdom Okwuchukwu",
+      "email": "wizda2009@gmail.com",
+      "phone": "+23408061311387",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "wizy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8f8d42e301478a068d0bc0cf493f961b$5ecd0517ed53470a1325d7f1ff2d14818807ec0ce029b2a72cfc93bbfc5bd6a31e699ad555b0f99c0fe498f0eec90355f39ff13edca037bbfeed3365c97d64fb",
+      "registrationTokenHash": "5df9bd2579aca4bc6657154f7e68fa9ed015ad3572eed682932a61219fbcab2a",
+      "status": "pending",
+      "createdAt": "2026-12-26T17:50:24.435Z",
+      "expiresAt": 1798393824435
     }
   ]
 }
