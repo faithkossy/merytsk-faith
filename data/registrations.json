@@ -14208,10 +14208,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-26T19:01:03.865Z",
       "expiresAt": 1798398063865,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1798311688332_1004436750597c0c",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1798311719703_9b92aeca5c0f1328",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-26T19:01:29.709Z"
+      "updatedAt": "2026-12-26T19:02:00.936Z"
     }
   ]
 }
