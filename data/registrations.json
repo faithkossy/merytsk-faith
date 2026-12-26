@@ -14377,6 +14377,23 @@
       "paymentId": "mt_1798313308080_9c5e46b20be56315",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T19:28:29.507Z"
+    },
+    {
+      "id": "053dd81d-0e75-47ad-be0b-44cb4d44b752",
+      "firstName": "Chinaemerem",
+      "lastName": "Perpetual",
+      "fullName": "Chinaemerem Perpetual",
+      "email": "boyife920@gmail.com",
+      "phone": "+23407075633132",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nemerem",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$98b9343e318ce6d6e0e48e6e143412c1$fc67f19af8bd86e08ecabb069e4449f661ead424e598a7d00dc43d526405673f903552466f05bb2feea6469b387b43f365c0ab81b1e35f9f987a4c592239fa40",
+      "registrationTokenHash": "5d1d9da11801b77962badd04a5e2c99c70a1c846e80771c25911425484c3c559",
+      "status": "pending",
+      "createdAt": "2026-12-26T19:30:03.044Z",
+      "expiresAt": 1798399803044
     }
   ]
 }
