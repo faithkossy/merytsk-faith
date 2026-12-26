@@ -13883,6 +13883,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T18:24:17.872Z",
       "expiresAt": 1798395857872
+    },
+    {
+      "id": "218b0029-33dd-4962-906c-eb5ca2410add",
+      "firstName": "Victoria",
+      "lastName": "Julius",
+      "fullName": "Victoria Julius",
+      "email": "juliusvictor485@gmail.com",
+      "phone": "+23408071355272",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "victoria",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$592d044deac68f4d6edfc30f13d76233$17ed12225073c7426656ae0422dc91308528304c039852fbcf1ddbc0e6bd909e94bcdacf60311f3c9e7c5bb0f9f6d1228db3f64c1a192cebaa0a29908026fb09",
+      "registrationTokenHash": "bdce96d5c83a54df97deba240c5551fa71a8e306f52b990913d8d113f120ee27",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:31:45.227Z",
+      "expiresAt": 1798396305227
     }
   ]
 }
