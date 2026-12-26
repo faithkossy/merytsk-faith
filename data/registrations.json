@@ -13381,6 +13381,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T10:10:59.429Z",
       "activatedAt": "2026-12-26T10:15:03.034Z"
+    },
+    {
+      "id": "bd442ecd-f73a-46f2-a983-c0ea67533647",
+      "firstName": "Pablo",
+      "lastName": "Deezed",
+      "fullName": "Pablo Deezed",
+      "email": "pablodeezed@gmail.com",
+      "phone": "+23408055552222",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "pablo123",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$808aad86df15ff4d3c98579fecbce24f$ee00518f381a140818e921362d91b3a5ee6de87b3244680f5a21461e2db8e0ef7c44a84b18e67d2b396d71c4f33ea12f0e5c415cfd75bfcd0b13020fc4e1e14c",
+      "registrationTokenHash": "85e4cc694e1d8794b9c6660e1fb129951b5d03e33018c123acc747918f48b1ff",
+      "status": "pending",
+      "createdAt": "2026-12-26T10:44:39.215Z",
+      "expiresAt": 1798368279215
     }
   ]
 }
