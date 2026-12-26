@@ -13308,6 +13308,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T02:40:16.954Z",
       "expiresAt": 1798339216954
+    },
+    {
+      "id": "c47864d7-ad1b-481b-baac-3feb7934a1bc",
+      "firstName": "Easy",
+      "lastName": "Boy",
+      "fullName": "Easy Boy",
+      "email": "090224650muhammex@gmail.com",
+      "phone": "+23407049390058",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "090224650m",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$150ef75b278209144c06b3f6446c3f95$533a5f56b9c0ac463b172ef1010748453eb27fc0679108ff265fd047693f72b25f30ee42e4ec5e8417803be75690fe33b45a923a418d0464b971b3028531b84f",
+      "registrationTokenHash": "4104c371e4d2b72b6301cec69e3ebcfae6128303711fc02f14a3a1ae5ac32227",
+      "status": "pending",
+      "createdAt": "2026-12-26T06:46:51.534Z",
+      "expiresAt": 1798354011534
     }
   ]
 }
