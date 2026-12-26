@@ -14251,6 +14251,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T19:07:58.367Z",
       "expiresAt": 1798398478367
+    },
+    {
+      "id": "23003b7e-ac51-4373-b474-3f6141765c8a",
+      "firstName": "Samuel",
+      "lastName": "Yahovi",
+      "fullName": "Samuel Yahovi",
+      "email": "wdragon083@gmail.com",
+      "phone": "+23408083867095",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sammiiee",
+      "referredBy": "ggve33",
+      "passwordHash": "scrypt$111d9eca708d42228d18ff57301ce284$314e05dfc2d31113f8091a5f946615312c715d8f3e1db951fbff45c7321688cff15e08d4a977538c9bdbde32ca20ea9e7031164da4fca7d7caa13ef032eb785e",
+      "registrationTokenHash": "142c391ce12d4307f7d7b4fc040d018e08d1427ca8bfaa620f508f6ef5c796c4",
+      "status": "pending",
+      "createdAt": "2026-12-26T19:08:28.382Z",
+      "expiresAt": 1798398508382
     }
   ]
 }
