@@ -13946,6 +13946,23 @@
       "paymentId": "mt_1798310200552_0a6b69981f23bc96",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T18:36:41.475Z"
+    },
+    {
+      "id": "366bcf6d-4cd4-43d3-968b-cd38e03768cf",
+      "firstName": "Suleiman",
+      "lastName": "Abdulahi",
+      "fullName": "Suleiman Abdulahi",
+      "email": "abdullahisuleimanbugande@gmail.com",
+      "phone": "+23409119505383",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ace",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ffd9ea8342c97b29be5633c06cf78e0e$3261522d3aca7fdc342176422244805c320f845968229f4c9df07aa1ad835781bc46196f7146d13260eb46fef739c08baec0c965543e9d2633f0848f3e078b85",
+      "registrationTokenHash": "ab5847417e37fec0795859b28f41c04c70f4068d6c72854105bf936d410f02a3",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:37:24.028Z",
+      "expiresAt": 1798396644028
     }
   ]
 }
