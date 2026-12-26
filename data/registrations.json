@@ -13497,6 +13497,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T16:23:33.112Z",
       "expiresAt": 1798388613112
+    },
+    {
+      "id": "f521b3cc-0549-465b-9ac2-8956b2acc1ad",
+      "firstName": "OisamaYe",
+      "lastName": "Victor",
+      "fullName": "OisamaYe Victor",
+      "email": "oisamayevictor727@gmail.com",
+      "phone": "+23409035794146",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "oisamaye",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$13bfb5a4a8333a3df0a197da4b9dd6a8$44f2bbead29e3e79713b5275a945514d68dd754013871d1d6283d4351f3fe00eeac55970c2624ee61aaa72f4ba599e3ebfd81bec8bb5b439b30499a3edb2a1b8",
+      "registrationTokenHash": "82144dcf3eacd430487df02f8f57eb592d6f6a4fb4d53a980fd631d96fadb512",
+      "status": "pending",
+      "createdAt": "2026-12-26T17:43:06.891Z",
+      "expiresAt": 1798393386891
     }
   ]
 }
