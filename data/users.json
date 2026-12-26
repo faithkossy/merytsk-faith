@@ -2719,6 +2719,26 @@
       "referredBy": "ggve33",
       "createdAt": "2026-12-26T19:08:28.382Z",
       "activatedAt": "2026-12-26T19:35:18.719Z"
+    },
+    {
+      "id": "mt_user_1798318818354_5ed28e97987f",
+      "firstName": "CHRISTINA",
+      "lastName": "Adenike",
+      "fullName": "CHRISTINA Adenike",
+      "name": "CHRISTINA Adenike",
+      "email": "temesekoa@gmail.com",
+      "phone": "+23408078570458",
+      "username": "Funmilayo",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a0550812a4e59ca27c15d343fc4a65ea$42334931b6d9b921717699a8f48310270c3b4f5db605c5a4dfd278b66dc2e56887320c0131649e0ca43bca9b4c4c0db2229d087ca8b303e9e5e650f453cfbb6c",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798318642422_e66719404389eff8",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-26T20:57:05.763Z",
+      "activatedAt": "2026-12-26T21:00:18.354Z"
     }
   ]
 }
