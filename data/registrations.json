@@ -13274,6 +13274,23 @@
       "paymentId": "mt_1798242611777_b9182fbe28d73c1e",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-25T23:50:13.123Z"
+    },
+    {
+      "id": "5c44574d-5402-43c5-8fc9-25015d07aed4",
+      "firstName": "Musa",
+      "lastName": "DL",
+      "fullName": "Musa DL",
+      "email": "davyeyo64@gmail.com",
+      "phone": "+23409131889180",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "LEON",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$74033e1bf5ab98030344f27c6f42b796$af1377fb3c52c44b1865bbfaade9a5e7af6d633c08e4e196940bd0b98528a80c0cf0fe7a59db2724ea2afae6fd86be7d7c212547d21357ec7ee7f84af2264ccc",
+      "registrationTokenHash": "f0a49b1699d83be78a976d5ac142bc36a5bd7e67e49579c8d506493fdb5be022",
+      "status": "pending",
+      "createdAt": "2026-12-26T01:33:02.746Z",
+      "expiresAt": 1798335182746
     }
   ]
 }
