@@ -13997,6 +13997,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T18:42:47.371Z",
       "expiresAt": 1798396967371
+    },
+    {
+      "id": "b55442a6-68a0-4fbd-8979-b664c133ef59",
+      "firstName": "Adewuni",
+      "lastName": "Adeyera",
+      "fullName": "Adewuni Adeyera",
+      "email": "omoade935@gmail.com",
+      "phone": "+23407064256321",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Larrybabe",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$52add3c64d2df36b78f8d4f70903cb62$e1b8464cdc9b8411ac3fd38dd8cdc26e5920c8ef3020e1639f972595e96dadc10103c36fd0348ee7895c24a3cc798d0b821d7776d981556b7eff231d52674916",
+      "registrationTokenHash": "afae0ceeb8fe90d5a0d250f2b26d7efabe26826e66650922298671d339f836af",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:42:54.887Z",
+      "expiresAt": 1798396974887
     }
   ]
 }
