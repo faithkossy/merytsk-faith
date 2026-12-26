@@ -18936,6 +18936,36 @@
       "createdAt": "2026-12-26T18:36:41.475Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T19:06:41.000Z"
+    },
+    {
+      "id": "mt_1798310613127_82192c96b9b8fb70",
+      "registrationId": "7a2c8192-f08c-41d0-a40d-19884ba5523a",
+      "reference": "mt_1798310613127_54f21277df",
+      "customerName": "Emmanuel Joseph",
+      "firstName": "Emmanuel",
+      "lastName": "Joseph",
+      "email": "goodnews.com138@gmail.com",
+      "phone": "+23409137791419",
+      "username": "Emmaco",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$1ded0b190e01cff1cfc121acccb93a98$afc3b70bd2729e8b484b2e72c54dd1f830151c4da2897ec36caa5eb4a24b5f4dbe1ae3d43bc89f449730c3875f6fe6cf8258673d69c19cef9903426a7d35e975",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1621981002",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "a673b468999af5a3ba72e1bbf717577eadc2fbd8be0a5fb60e62db845d84be94",
+      "activation": true,
+      "createdAt": "2026-12-26T18:43:34.499Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T19:13:34.000Z"
     }
   ]
 }
