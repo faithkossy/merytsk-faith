@@ -2539,6 +2539,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-25T22:12:15.481Z",
       "activatedAt": "2026-12-25T22:23:48.819Z"
+    },
+    {
+      "id": "mt_user_1798280103034_81579fbde6ee",
+      "firstName": "good",
+      "lastName": "luck",
+      "fullName": "good luck",
+      "name": "good luck",
+      "email": "seniormangresidentgoodluck@gmail.com",
+      "phone": "+23409167881369",
+      "username": "Goodluck",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$99b660caa6094caf0b0822940d1e490d$bf47140e53b76cbe346713a3f38ee53fd4b2be811875fd87fee1fdbe424511db9f4b646a729eff34f49aa6bb809b75510e03d795ed955e779933c3196f9010f7",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798279858329_30ca12dafa5c2b36",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-26T10:10:48.523Z",
+      "activatedAt": "2026-12-26T10:15:03.034Z"
     }
   ]
 }
