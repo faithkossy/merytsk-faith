@@ -13848,6 +13848,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T18:21:58.837Z",
       "expiresAt": 1798395718837
+    },
+    {
+      "id": "4ac82161-efde-4775-8dc6-47be3875cda8",
+      "firstName": "Uyinmwen",
+      "lastName": "Success",
+      "fullName": "Uyinmwen Success",
+      "email": "uyinmwen57@gmail.com",
+      "phone": "+23409070699428",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "successful",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$953e783be0c2f0fc3f6b9de549671aa3$a9169920ad87fbb7ed923479fe6c15e07238c259529d3a39457114059d0b18bf3f50005edec4123dbb20a44386dd77c034a94c0c921fd361c9ceb45a174eaf11",
+      "registrationTokenHash": "b37616052a8dc83e7eb5582c6174f055fcc449a3d968c951336215137bce572a",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:22:43.343Z",
+      "expiresAt": 1798395763343
     }
   ]
 }
