@@ -14921,6 +14921,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T21:40:28.367Z",
       "expiresAt": 1798407628367
+    },
+    {
+      "id": "52f00a75-b883-41cf-ac3d-5137d5e00da2",
+      "firstName": "Haruna",
+      "lastName": "Muhammad",
+      "fullName": "Haruna Muhammad",
+      "email": "muhammadharuna@gmail.com",
+      "phone": "+23407038819413",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Smartharoo",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$30abf31f6f702ebdaff4a5b4c8d36b83$1bb203d678a498b0a3ce4c854ae4c16f0ad8490e9889493b098f2d4311280b00e96e08a7c5479822443597c0729cad8dbce17e6458902036227927b97f6d727d",
+      "registrationTokenHash": "e9951d64849cb7b60b8f306e871843f878508589d8273e69bc284f4d92ad94d6",
+      "status": "pending",
+      "createdAt": "2026-12-26T21:56:28.466Z",
+      "expiresAt": 1798408588466
     }
   ]
 }
