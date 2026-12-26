@@ -2659,6 +2659,26 @@
       "referredBy": "smiley",
       "createdAt": "2026-12-26T13:36:17.224Z",
       "activatedAt": "2026-12-26T18:53:59.268Z"
+    },
+    {
+      "id": "mt_user_1798311797163_9ab26fc013fc",
+      "firstName": "Ogri",
+      "lastName": "Ruby",
+      "fullName": "Ogri Ruby",
+      "name": "Ogri Ruby",
+      "email": "ogriruby@gmail.com",
+      "phone": "+23407032287207",
+      "username": "ruby56",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$91db0fc9b77dc2bcc382b8c34e1f8230$634da07071fc8cbe3c8c5399306f3c2d85fc578856c383407b8955748bc899010a372c2dffe8542d8a9e58178841c8f529798fa9b4315edd7abd1772e9af38b8",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798311509835_c544b0c24e6faddc",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-26T16:23:33.112Z",
+      "activatedAt": "2026-12-26T19:03:17.163Z"
     }
   ]
 }
