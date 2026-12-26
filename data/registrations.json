@@ -14436,6 +14436,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T19:32:16.090Z",
       "expiresAt": 1798399936090
+    },
+    {
+      "id": "cfe69198-2fa4-47e2-b9dd-73a73a8394a9",
+      "firstName": "Oti",
+      "lastName": "Peter",
+      "fullName": "Oti Peter",
+      "email": "mrpeter3699@gmail.com",
+      "phone": "+23408148201494",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Peterson",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f93a762a8beda62434641924b47311a0$8db6784e59685b419a8b36377c5a0d85a87fb6646dfff553b0ba664e0b27845c18d86f7a894fc3e9beb8d5b06bbedce9b04b51c150de60435944d1ff8adf515b",
+      "registrationTokenHash": "2d5e2140e97949757d7ab0fe5eaa23da55f3332d2564d1ddab78f54c47f174e3",
+      "status": "pending",
+      "createdAt": "2026-12-26T19:33:37.571Z",
+      "expiresAt": 1798400017571
     }
   ]
 }
