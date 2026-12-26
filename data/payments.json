@@ -19608,12 +19608,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "616452730988a062ff584a8b6420663ca8aa35e40c0e0d583425b6427164e5fb",
       "activation": true,
       "createdAt": "2026-12-26T19:14:07.815Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-26T19:44:07.000Z"
+      "activationExpiresAt": "2026-12-26T19:44:07.000Z",
+      "supersededAt": "2026-12-26T19:33:18.859Z"
     },
     {
       "id": "mt_1798312689171_2ef06f8483032bc0",
@@ -19918,6 +19919,36 @@
       "createdAt": "2026-12-26T19:31:32.597Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T20:01:32.000Z"
+    },
+    {
+      "id": "mt_1798313597714_baacd3b29bb5510f",
+      "registrationId": "ff5222a9-9234-4351-b194-535b11e36339",
+      "reference": "mt_1798313597714_059a6b1aae",
+      "customerName": "Sopuruchi Onyekwere",
+      "firstName": "Sopuruchi",
+      "lastName": "Onyekwere",
+      "email": "aliciahansen286@gmail.com",
+      "phone": "+23409054160243",
+      "username": "Auxxi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f2b04f5599aeecff24ed59f0a8d8c289$c8a81c1cf322bad8ec2cc444fb0faf2eb41ed770b7dea39548422299ca77165f05e01b9b7d5760ee0efedb9aa629dfb2eb9885fd4fa2f70fc45a8b71963bdbe3",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2128529490",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "9b145b37c64a299d360b984b20eca669d72c4fd1523d7ce1c3cd0d62651ec2cc",
+      "activation": true,
+      "createdAt": "2026-12-26T19:33:18.859Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T20:03:18.000Z"
     }
   ]
 }
