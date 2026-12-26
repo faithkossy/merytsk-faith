@@ -2639,6 +2639,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-26T18:12:43.596Z",
       "activatedAt": "2026-12-26T18:24:13.253Z"
+    },
+    {
+      "id": "mt_user_1798311239268_344972eb35eb",
+      "firstName": "David",
+      "lastName": "Solomon",
+      "fullName": "David Solomon",
+      "name": "David Solomon",
+      "email": "samuelbrunomax3@gmail.com",
+      "phone": "+23409137380006",
+      "username": "ggve33",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d5783f385f594b9dbee332285d57382b$f19f26d9e7f636145bda1f43f5817ca099ee0f72b2a05cf9fc88e0152cd48c5dc68cabec2004a715255af3d0e1651631bdcfce1641ad76b2cb2d05afe85c9f9f",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798311156504_f5880576290c4003",
+      "referredBy": "smiley",
+      "createdAt": "2026-12-26T13:36:17.224Z",
+      "activatedAt": "2026-12-26T18:53:59.268Z"
     }
   ]
 }
