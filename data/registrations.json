@@ -14828,6 +14828,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T21:29:21.283Z",
       "expiresAt": 1798406961283
+    },
+    {
+      "id": "638413bc-b358-4265-8d9c-1409bb9ddab7",
+      "firstName": "Chinedu",
+      "lastName": "Igwe",
+      "fullName": "Chinedu Igwe",
+      "email": "igwechinedu479@gmail.com",
+      "phone": "+23408162048866",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "vivi3",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$330149df29c6c714589f3b68f4747250$30095f7cb7bc98e54d6f29005de1918bcad862de0dc1d3ea214e5b9b0753d90d410b0b60d45e1f0a3fd5ef547c0f36da19d98b32caa856939b2eadf5410f9d34",
+      "registrationTokenHash": "1fa2e13d9fb131b1e73423e3be0a9c5ee30d01e9d82e049664fc61e83b2edd35",
+      "status": "pending",
+      "createdAt": "2026-12-26T21:30:09.779Z",
+      "expiresAt": 1798407009779
     }
   ]
 }
