@@ -13425,6 +13425,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T11:13:05.039Z",
       "activatedAt": "2026-12-26T11:19:21.809Z"
+    },
+    {
+      "id": "a6ada3be-407a-4f04-919e-060e088decee",
+      "firstName": "Adesewa",
+      "lastName": "kofoworola",
+      "fullName": "Adesewa kofoworola",
+      "email": "adesewaokelana@gmail.com",
+      "phone": "+23409162544202",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ewatomi",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c93c52646c2a145d2301a58ebdd2b748$4ceb58702e29db0e5b27d0aa3ec9b0903a521fb54bdedafb0715bea36ad1b554ea15cf694f40f9b1e501619557734aecb94d08bfb593287564759de8ef8fd19f",
+      "registrationTokenHash": "2f9e0b277c681b5546e4e33ba964f33781558879b43a4789b5ea5238dac08ab8",
+      "status": "pending",
+      "createdAt": "2026-12-26T12:04:15.151Z",
+      "expiresAt": 1798373055151
     }
   ]
 }
