@@ -13291,6 +13291,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T01:33:02.746Z",
       "expiresAt": 1798335182746
+    },
+    {
+      "id": "739a37d9-3a3b-4dbb-b4e5-9d473e40d750",
+      "firstName": "John",
+      "lastName": "Affiku",
+      "fullName": "John Affiku",
+      "email": "johnaffiku@gmail.com",
+      "phone": "+23408065985180",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "usnanx",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b42932cfbd34244306ac79342bd9d4a9$1d872f2c3edc649f2b8531664047b11bc0e0798fb900a6c4ada7cc9dd90ab4e4f06bd36a8788b7968a002cd77cb6d7f12c1fc07d8bfcb94f5401c5a7e827bb13",
+      "registrationTokenHash": "5dcdb37718878bf30ccd0151890945bdc8c4f7ed534501efbf3515aa324d2559",
+      "status": "pending",
+      "createdAt": "2026-12-26T02:40:16.954Z",
+      "expiresAt": 1798339216954
     }
   ]
 }
