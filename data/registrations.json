@@ -14811,6 +14811,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T21:26:57.201Z",
       "expiresAt": 1798406817201
+    },
+    {
+      "id": "36eaefff-c29e-43c3-8591-771f34095862",
+      "firstName": "Owoidoho",
+      "lastName": "Abraham",
+      "fullName": "Owoidoho Abraham",
+      "email": "owoidohoabraham260@gmail.com",
+      "phone": "+23409050304835",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "endurance",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ee6b419f41be1e6c3bc02d9d51c0b216$92ef87d11586c39307eec115dfecda7144a35c526a86c72dfff8e723ef542dbbc1383f92a9f61804a3b910502676a491cf77b12837edad1f5db4026124b970ac",
+      "registrationTokenHash": "8443604dacac99fea0a80171779b76eb724c2e1b719759369f338476b0495949",
+      "status": "pending",
+      "createdAt": "2026-12-26T21:29:21.283Z",
+      "expiresAt": 1798406961283
     }
   ]
 }
