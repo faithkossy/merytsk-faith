@@ -13925,6 +13925,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T18:35:26.990Z",
       "expiresAt": 1798396526990
+    },
+    {
+      "id": "27977f7d-e706-44f8-98b8-ecce049438e1",
+      "firstName": "Afuye",
+      "lastName": "Abolade",
+      "fullName": "Afuye Abolade",
+      "email": "aboladearikeafuye@gmail.com",
+      "phone": "+23409021621050",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Arikeade",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a8b691d62bfd7858b61e6d2d3ccc94bb$9240e9b0ac5b7739b8d804c5afa458ec7c75af9abeb83b1da995cd1c59e4ae69ff55373b843b4f835a72e13a484d07027deb813998e92006046d7fb7df27a935",
+      "registrationTokenHash": "329db7a090b6ee224880407a37e9e34e78bce8879e92c0248d2ef3f7aa82e165",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:36:19.091Z",
+      "expiresAt": 1798396579091
     }
   ]
 }
