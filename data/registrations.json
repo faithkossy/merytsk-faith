@@ -14883,6 +14883,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T21:38:15.406Z",
       "expiresAt": 1798407495406
+    },
+    {
+      "id": "90b49ecd-fdc6-47db-920b-ee131ebd9470",
+      "firstName": "Jay",
+      "lastName": "Royal",
+      "fullName": "Jay Royal",
+      "email": "royaljay653@gmail.com",
+      "phone": "+23409050304835",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "endurance",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$77bb7f377164a320dd78d99af6f90faf$c7eb10d63bfcefe6c1fd142f65c723d7475ec1f3fc7e80a0883bb7ab2d150ee9c98572e3ac8aabd2fcbfe2ec9e44183110e06e12247ebd54fa160309e7df35e9",
+      "registrationTokenHash": "79f425cc7bc1a4f3e071e56af1f4a0b3f7b21e25a18b6dbc78d4c23466f79af9",
+      "status": "pending",
+      "createdAt": "2026-12-26T21:38:48.665Z",
+      "expiresAt": 1798407528665
     }
   ]
 }
