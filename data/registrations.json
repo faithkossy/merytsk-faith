@@ -13775,6 +13775,23 @@
       "paymentId": "mt_1798308999766_82ed8458b069088b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T18:16:41.045Z"
+    },
+    {
+      "id": "c20c11d3-f606-42b8-85de-6e61a6b2b2f7",
+      "firstName": "Miriki",
+      "lastName": "Mary",
+      "fullName": "Miriki Mary",
+      "email": "mirikimary7@gmail.com",
+      "phone": "+23409025770259",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "marykay",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1591fbc918b0d6f830f132403ac69203$7d9b9f945f85dff9b5169a6c712dcde8561356ec93962626f97c199d84802cb4994e021ed312c2171f09f5d312e39297f47193e2e57144061e57d0598fa8f552",
+      "registrationTokenHash": "6fa82599f193030086c0165721d8ad21dff211057c53850fb20841788c38e81b",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:17:49.460Z",
+      "expiresAt": 1798395469460
     }
   ]
 }
