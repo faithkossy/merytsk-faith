@@ -20573,6 +20573,36 @@
       "createdAt": "2026-12-26T22:05:10.501Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T22:35:10.000Z"
+    },
+    {
+      "id": "mt_1798323174663_483ed58af89ea30e",
+      "registrationId": "d6925ba1-e647-4dd4-8546-0d3f59a104fa",
+      "reference": "mt_1798323174664_7568018feb",
+      "customerName": "Obioma Ohis",
+      "firstName": "Obioma",
+      "lastName": "Ohis",
+      "email": "erojeohis29@gmail.com",
+      "phone": "+23408053883657",
+      "username": "ohiswealth",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0a5c212b9e96727d470f16aaec76eaa1$c2b85ffc3dae4716f2c6f78f489f9adb9479dd9732de7ea0b1998da38be38925f30457ac9e3e41ab513f4eed181a374ab57e3761b699dffa182baa3dfcb33ebf",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0530740104",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "d5592629df57432557be89ab01248c4ffe245e8c4bd7fbb6ae8bd453ba9cf710",
+      "activation": true,
+      "createdAt": "2026-12-26T22:12:56.349Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T22:42:55.000Z"
     }
   ]
 }
