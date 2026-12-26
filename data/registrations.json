@@ -15002,6 +15002,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T22:29:11.244Z",
       "expiresAt": 1798410551244
+    },
+    {
+      "id": "e5364ebb-30ff-41ed-b513-b0cc16584854",
+      "firstName": "Temmy",
+      "lastName": "Lade",
+      "fullName": "Temmy Lade",
+      "email": "ladetemmy571@gmail.com",
+      "phone": "+23409045824873",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Temmylade1",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$772e84b8fbffaa748b27f76c4f7dea33$89f926f02347b1ff33aaf2ee334b9b46fd475d52bc4731300ec7cd9a549208a91982e165286676ee2ae45a50842e8e2a90146437b4d3b1c2c5a02229877ece46",
+      "registrationTokenHash": "637a5e6546e8ff9d7b0b06cac0cf2872898b2d7ab30177e066a0af44dd1ac9fe",
+      "status": "pending",
+      "createdAt": "2026-12-26T22:55:16.721Z",
+      "expiresAt": 1798412116721
     }
   ]
 }
