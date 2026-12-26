@@ -2619,6 +2619,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-26T18:16:28.867Z",
       "activatedAt": "2026-12-26T18:19:07.955Z"
+    },
+    {
+      "id": "mt_user_1798309453253_1208869f93dd",
+      "firstName": "Favorite",
+      "lastName": "Girl",
+      "fullName": "Favorite Girl",
+      "name": "Favorite Girl",
+      "email": "okode@gmail.com",
+      "phone": "+23409122989790",
+      "username": "pretty",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$de6db868c38df737cc8ca5e2b5d0991a$2dff654a039a1437779c3c527bc0df86c16d86a8c4963d2d0eb152df3b2f3d5031d06569f586c1247aa9eec158ba09bcd40213807f5f998fda23a1420b8aa8f7",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798308777107_78f4d4a9e861feb6",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-26T18:12:43.596Z",
+      "activatedAt": "2026-12-26T18:24:13.253Z"
     }
   ]
 }
