@@ -14904,6 +14904,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T21:38:48.665Z",
       "expiresAt": 1798407528665
+    },
+    {
+      "id": "0d7ca044-da45-423d-800e-8f220d9e6a04",
+      "firstName": "CHRISTINA",
+      "lastName": "Adenike",
+      "fullName": "CHRISTINA Adenike",
+      "email": "temeseko@gmail.com",
+      "phone": "+23408078570458",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Funmilayo",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c128025467159f92545d1ec609c7041f$85a125c2c6aaded8aca69c8e9579594e3739f7c72fd994730a87d763bbbbc11ea5d5e1cbe97dfff23fbca0703b4f1fa466972cc0f4bff60e23f460124ca68845",
+      "registrationTokenHash": "8c63f066aa192248cd918c2d927706048925fa72296ff35a078cedea25fba517",
+      "status": "pending",
+      "createdAt": "2026-12-26T21:40:28.367Z",
+      "expiresAt": 1798407628367
     }
   ]
 }
