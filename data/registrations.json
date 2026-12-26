@@ -13754,6 +13754,23 @@
       "paymentId": "mt_1798308777107_78f4d4a9e861feb6",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T18:12:58.326Z"
+    },
+    {
+      "id": "8ac4f7db-b617-406d-bf30-595cd132606f",
+      "firstName": "Annabel",
+      "lastName": "Dera",
+      "fullName": "Annabel Dera",
+      "email": "xioachen729@gmail.com",
+      "phone": "+23408141626757",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Annabel35",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a614098ea6faba21fd06e3c804748cec$bd39dce516942ee1ce48e76f34a2f91ce2f57b58a288812357f094715f004437e46b4eadadc7a42e8d5a0fc854087b63eb5e7505979f38360060fb02fe7afee4",
+      "registrationTokenHash": "a91b3a900c8d51762379f489410a71e692a63827dbeead4e4dabfa5a767a10be",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:16:28.867Z",
+      "expiresAt": 1798395388867
     }
   ]
 }
