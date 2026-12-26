@@ -14074,9 +14074,13 @@
       "referredBy": "smiley",
       "passwordHash": "scrypt$74c8548a72d61383a5dad6db2c2fd6c9$b7b4e56270c50ff5fed190da179ce905a9655fcfdbb12f7847aff54b307b8a4b794d00e42606c32e1529b0b210197da408943f61d8e74b432f833410a9a4ddf8",
       "registrationTokenHash": "b9c8993c14dff7277e007c3582a158420b026dea56e3ebd75a43efbf4e7f11be",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-26T18:48:15.253Z",
-      "expiresAt": 1798397295253
+      "expiresAt": 1798397295253,
+      "selectedPackage": "creator",
+      "paymentId": "mt_1798310904805_7e42cd3853e9aacf",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-26T18:48:26.656Z"
     }
   ]
 }
