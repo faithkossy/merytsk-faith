@@ -14539,6 +14539,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T19:51:23.647Z",
       "expiresAt": 1798401083647
+    },
+    {
+      "id": "050b63df-1a08-47a2-861c-335b1f53bcce",
+      "firstName": "Ifeanyi",
+      "lastName": "John",
+      "fullName": "Ifeanyi John",
+      "email": "facodoors@gmail.com",
+      "phone": "+23409037018511",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "facodoors",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b742cd50c9401937f20affc943efe332$630dff598649d9244215eb0931ef6c2bb7f6dcb20320238d4efa535ba575aa42b6ec0e850251e58a52001f3d4951a8f91b2813ea8ac333891d7e9c142bf5b932",
+      "registrationTokenHash": "3ffbfda5accf3374cc7e57d4bdb68f83bd610dc0c034ebb49af643588a1c80ea",
+      "status": "pending",
+      "createdAt": "2026-12-26T19:51:34.672Z",
+      "expiresAt": 1798401094672
     }
   ]
 }
