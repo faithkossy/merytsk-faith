@@ -14777,6 +14777,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T21:18:05.334Z",
       "expiresAt": 1798406285334
+    },
+    {
+      "id": "979c349d-f7a0-43ee-8aa4-1524bf194a8b",
+      "firstName": "Olaiya",
+      "lastName": "Destiny",
+      "fullName": "Olaiya Destiny",
+      "email": "nationtobi840@gmail.com",
+      "phone": "+23407075853877",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Oluwtobi",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6ea3c0793fa298215c949ebc2662ca8f$c2f0484bb7b6080b399d2e2a79e1b93ce11c4d33ace2bc55bdf88681697232c8f5d294e69f1121743e8961cfa37315eb29c1f667a2673c69d5122f0698ed0176",
+      "registrationTokenHash": "e66e66989c10b5b3db271876b854ca05f871eaf7e504574b952c87baff6cc581",
+      "status": "pending",
+      "createdAt": "2026-12-26T21:22:40.685Z",
+      "expiresAt": 1798406560685
     }
   ]
 }
