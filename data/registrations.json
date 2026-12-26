@@ -14687,6 +14687,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T20:38:47.322Z",
       "expiresAt": 1798403927322
+    },
+    {
+      "id": "b4e5dfde-02d9-4c9c-b209-3ebf74d0ab10",
+      "firstName": "Popoola",
+      "lastName": "Gideon",
+      "fullName": "Popoola Gideon",
+      "email": "olajidepopoola85@gmail.com",
+      "phone": "+23407037687783",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Daex",
+      "referredBy": "Sammiiee",
+      "passwordHash": "scrypt$5b87ceaeb99e0efc8d8e8ea310da06c8$7a42bcb1de14adfe51e81aea825ee4020fb375f05172da45eb534f037e71f37907d010afbbb41061ebda68277159cbb2d91a3b3b3578a4b377ade995cd0ac3d2",
+      "registrationTokenHash": "d354455c44ab9aa4987c78ba9c18f15246043b5245168885b121302d4b9c0af8",
+      "status": "pending",
+      "createdAt": "2026-12-26T20:39:22.200Z",
+      "expiresAt": 1798403962200
     }
   ]
 }
