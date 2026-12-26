@@ -14039,6 +14039,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T18:43:04.590Z",
       "expiresAt": 1798396984590
+    },
+    {
+      "id": "6b007cc1-9c6d-4bf3-b332-5ac9b7172726",
+      "firstName": "Yunusa",
+      "lastName": "Musa",
+      "fullName": "Yunusa Musa",
+      "email": "yunusam604@gmail.com",
+      "phone": "+23408108485563",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "yunusam604",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7cd229afa7fa53ba74730d90cff201ad$019c7bc5f58d6c7a943e4f861102f3d4a7fd93aaa257689f9a2016374fc287cd05773f0da8134dfe585a0f8c2cfdbc21f6c239ab005a0cc77af5360819c79e89",
+      "registrationTokenHash": "ab8874284fb8e6457de9b86e22a4b84c9f7e12957b10e3fa5147418467682f6a",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:45:45.997Z",
+      "expiresAt": 1798397145997
     }
   ]
 }
