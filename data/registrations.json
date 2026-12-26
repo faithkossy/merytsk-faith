@@ -15040,6 +15040,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T22:55:28.629Z",
       "expiresAt": 1798412128629
+    },
+    {
+      "id": "64aafd26-cb3e-470c-a3e3-dbf1a8e10569",
+      "firstName": "Blessing",
+      "lastName": "Ndukwe",
+      "fullName": "Blessing Ndukwe",
+      "email": "ndukweblessng234@gmail.com",
+      "phone": "+23409130242713",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Blessed",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$884fb7740ff54a55502107b1b6fea33f$a30b40df5fd1c4e5cdf405b63e693333a5df228479ac3a780ac2a71af6ff23aaa01a25521fe405d77b98cc980702e2d1167c8b479ce1b6999689a9786698db61",
+      "registrationTokenHash": "600918cbc40eb149c685c295bfcc568db096e708ba6b63ee903b21385d68ae27",
+      "status": "pending",
+      "createdAt": "2026-12-26T23:18:34.836Z",
+      "expiresAt": 1798413514836
     }
   ]
 }
