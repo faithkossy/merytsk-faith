@@ -13535,10 +13535,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-26T17:44:53.365Z",
       "expiresAt": 1798393493365,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1798307098979_1ce62a47413f6e09",
+      "selectedPackage": "master",
+      "paymentId": "mt_1798307146153_ccb1f8586132bcec",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-26T17:45:00.094Z"
+      "updatedAt": "2026-12-26T17:45:47.178Z"
     }
   ]
 }
