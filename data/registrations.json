@@ -13695,6 +13695,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T17:57:39.671Z",
       "expiresAt": 1798394259671
+    },
+    {
+      "id": "d96f3ea0-22d2-4dc4-af0a-e228895777cd",
+      "firstName": "Emmanuel",
+      "lastName": "Precious",
+      "fullName": "Emmanuel Precious",
+      "email": "gusarprecious56@gmail.com",
+      "phone": "+23408136217186",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Pretty",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$43689330fc2fcfda9dbddbca2ec0a37a$0fc32b9027b389d4f360990bab71dd2d28239a94734fc134a9f4411244b8ceb87c44f995ead25d71655accc11dc05f93fe6cbb887e76a6f56febc4bb2d9003b6",
+      "registrationTokenHash": "6e536eaee402a6548e8ce24d03557a908a622c28725e5605dcfad86b21f04bc3",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:07:00.607Z",
+      "expiresAt": 1798394820607
     }
   ]
 }
