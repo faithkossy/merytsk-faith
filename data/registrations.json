@@ -13342,6 +13342,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T07:58:27.544Z",
       "expiresAt": 1798358307544
+    },
+    {
+      "id": "7783d714-bf57-49cf-b4c6-89b042df69c4",
+      "firstName": "Elizabeth",
+      "lastName": "David",
+      "fullName": "Elizabeth David",
+      "email": "elizedave180@gmail.com",
+      "phone": "+23408064101800",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "elized",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e525c098dd71858ac071b1dc62160976$89e8f54a4a64fe2781dcc1ae9e09ca98270424e31b3d53259e7ef9708ea7d063fd21c37510723a6793df88d6520c1727d087a196688ed87c30a8300ea8941999",
+      "registrationTokenHash": "5cf4e71d45df46e970878050dade1b35ce763a7d0be4d8ecb962405cd93431b5",
+      "status": "pending",
+      "createdAt": "2026-12-26T10:04:42.390Z",
+      "expiresAt": 1798365882390
     }
   ]
 }
