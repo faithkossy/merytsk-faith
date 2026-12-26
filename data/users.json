@@ -2699,6 +2699,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-26T18:35:26.990Z",
       "activatedAt": "2026-12-26T19:34:28.791Z"
+    },
+    {
+      "id": "mt_user_1798313718719_d675af155ff1",
+      "firstName": "Samuel",
+      "lastName": "Yahovi",
+      "fullName": "Samuel Yahovi",
+      "name": "Samuel Yahovi",
+      "email": "wdragon083@gmail.com",
+      "phone": "+23408083867095",
+      "username": "Sammiiee",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$111d9eca708d42228d18ff57301ce284$314e05dfc2d31113f8091a5f946615312c715d8f3e1db951fbff45c7321688cff15e08d4a977538c9bdbde32ca20ea9e7031164da4fca7d7caa13ef032eb785e",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1798313684532_f7054f2b70fb985e",
+      "referredBy": "ggve33",
+      "createdAt": "2026-12-26T19:08:28.382Z",
+      "activatedAt": "2026-12-26T19:35:18.719Z"
     }
   ]
 }
