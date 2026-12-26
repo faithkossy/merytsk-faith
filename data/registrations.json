@@ -13678,6 +13678,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T17:55:07.818Z",
       "expiresAt": 1798394107818
+    },
+    {
+      "id": "b26c915c-e419-4aa5-8869-00c119006171",
+      "firstName": "Ogbodo Chibuike",
+      "lastName": "Peter",
+      "fullName": "Ogbodo Chibuike Peter",
+      "email": "ogbodochibuike001@gmail.com",
+      "phone": "+23409034314308",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "OgbodoChib",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$14da93c4c479e22e59a181ed9d0a0361$9534d943b8b95bd429d3f3a73c9d6f7a4e71162a70ece52090e460a0e7dc25d02e6fd14cb2f844b5568196f3b760f5cf3b6c441c43973a54975e195473e5ea92",
+      "registrationTokenHash": "0b3aaedd990413ed9e53fd67bc78daf0df45a7927d63ff13e62d6139fee85b65",
+      "status": "pending",
+      "createdAt": "2026-12-26T17:57:39.671Z",
+      "expiresAt": 1798394259671
     }
   ]
 }
