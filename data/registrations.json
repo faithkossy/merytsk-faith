@@ -14085,6 +14085,23 @@
       "paymentId": "mt_1798310904805_7e42cd3853e9aacf",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T18:48:26.656Z"
+    },
+    {
+      "id": "33950d9c-01b5-4d2e-a073-20bed42fc5ac",
+      "firstName": "Anadozie",
+      "lastName": "Miradon",
+      "fullName": "Anadozie Miradon",
+      "email": "anadoziemiracle@gmail.com",
+      "phone": "+23409128277554",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Miradon",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6d863d669b323d96e69717ca351a9787$942e21f1efc7ed6c9268c08c249138877801e4454ae1bd336559cd3c4ac9c745135979f2aebb94b6b6b33d652272bd5fb5f5ea7bd8627e5e77a280cb9b77ad15",
+      "registrationTokenHash": "dea58716c44e5ff5c5573e1a484ba79b71e8cd8ef2ce524933da53cb84587406",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:50:15.063Z",
+      "expiresAt": 1798397415063
     }
   ]
 }
