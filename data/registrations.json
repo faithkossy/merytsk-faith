@@ -14964,6 +14964,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T22:12:56.349Z",
       "activatedAt": "2026-12-26T22:14:08.701Z"
+    },
+    {
+      "id": "0643fdca-4af9-4cae-aa7b-c0f69ec846d8",
+      "firstName": "Vicky",
+      "lastName": "Para",
+      "fullName": "Vicky Para",
+      "email": "vickypara973@gmail.com",
+      "phone": "+23409139060583",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Vicky",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e179f241b3b0b6b7a59baa0f53547a74$012eadb72e48043aaad839798db4511e22ccaae4c229ce743a5d2857a259f346c6bc7b2666410fb136356585d9a0771dd17f99ec5cb9bb659f322c368284e298",
+      "registrationTokenHash": "dd6f961ab0fe68a602c79b1eff833b2f0c80149005f8825c7c8d4db2d5d383f6",
+      "status": "pending",
+      "createdAt": "2026-12-26T22:22:21.100Z",
+      "expiresAt": 1798410141100
     }
   ]
 }
