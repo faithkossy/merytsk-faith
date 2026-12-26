@@ -14522,6 +14522,23 @@
       "paymentId": "mt_1798314642362_4cec6973772f6165",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T19:50:43.656Z"
+    },
+    {
+      "id": "6ed35af0-602f-4e57-a5b0-92b8cc4e6b18",
+      "firstName": "Uche",
+      "lastName": "Chidozie",
+      "fullName": "Uche Chidozie",
+      "email": "chidozieuche451@gmail.com",
+      "phone": "+23408114544174",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "uchechidoz",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1b1e5af0e913d9789099da27d03b8f92$947451842390ddd6a8c7b16412f91342cfb424f7f5b3207598e2a027162c499fa6a7199f72f8b8688d35d109e887c2ab48466524d66f65078c573d316b8228bc",
+      "registrationTokenHash": "0b4a11ae0577b29964486e641ea8f8a13286d136d6c8620605a4d1d73d4023b9",
+      "status": "pending",
+      "createdAt": "2026-12-26T19:51:23.647Z",
+      "expiresAt": 1798401083647
     }
   ]
 }
