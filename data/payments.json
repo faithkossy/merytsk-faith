@@ -20699,6 +20699,36 @@
       "createdAt": "2026-12-26T22:56:24.275Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T23:26:24.000Z"
+    },
+    {
+      "id": "mt_1798327243909_e3e4025e416c9010",
+      "registrationId": "64aafd26-cb3e-470c-a3e3-dbf1a8e10569",
+      "reference": "mt_1798327243910_9076e0ee03",
+      "customerName": "Blessing Ndukwe",
+      "firstName": "Blessing",
+      "lastName": "Ndukwe",
+      "email": "ndukweblessng234@gmail.com",
+      "phone": "+23409130242713",
+      "username": "Blessed",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$884fb7740ff54a55502107b1b6fea33f$a30b40df5fd1c4e5cdf405b63e693333a5df228479ac3a780ac2a71af6ff23aaa01a25521fe405d77b98cc980702e2d1167c8b479ce1b6999689a9786698db61",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0974013871",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "4d9d04f7df8193e13d65bbb8785a0c0420d634ec9cc5e56775a3299b9350a1e5",
+      "activation": true,
+      "createdAt": "2026-12-26T23:20:45.202Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T23:50:44.000Z"
     }
   ]
 }
