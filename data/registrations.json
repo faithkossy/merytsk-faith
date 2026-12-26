@@ -14862,10 +14862,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-26T21:32:45.698Z",
       "expiresAt": 1798407165698,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1798320821773_613b0411fcea906a",
+      "selectedPackage": "master",
+      "paymentId": "mt_1798320843711_fc0b35c31cac2315",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-26T21:33:42.832Z"
+      "updatedAt": "2026-12-26T21:34:05.232Z"
     }
   ]
 }
