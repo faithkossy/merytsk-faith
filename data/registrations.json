@@ -13560,6 +13560,23 @@
       "paymentId": "mt_1798307227272_0c5ea8354a03c343",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T17:47:08.299Z"
+    },
+    {
+      "id": "3e960f45-eb0b-4480-90fa-74136a1b5c8b",
+      "firstName": "Ewansiha",
+      "lastName": "Anna",
+      "fullName": "Ewansiha Anna",
+      "email": "ewansihaanna79@gmail.com",
+      "phone": "+23409026965719",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ewansiha",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$46e312f3fcfea1ca29a84bfb6bbe4e48$85983e3f950f4f14da5caaf90368698f95d402fe4383a9c9324981d38fcd5a994424aa391246e01e6f848f6a9ceecfcc24a707de6010c19e6aaee7681df251bc",
+      "registrationTokenHash": "514fdca4c914fe0c3f87b6ae371ada70e05b04963965fde11009bec977db38dc",
+      "status": "pending",
+      "createdAt": "2026-12-26T17:47:21.563Z",
+      "expiresAt": 1798393641563
     }
   ]
 }
