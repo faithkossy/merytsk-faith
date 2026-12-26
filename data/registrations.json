@@ -14102,6 +14102,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T18:50:15.063Z",
       "expiresAt": 1798397415063
+    },
+    {
+      "id": "4c9b6645-0344-42f0-a992-16a2a5483cc5",
+      "firstName": "Godwin",
+      "lastName": "Nd",
+      "fullName": "Godwin Nd",
+      "email": "alexalbert20070@gmail.com",
+      "phone": "+23409116936287",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Godwin",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$2b864e2ef427ea2ba28294acca71f4e6$eb4ccc22c0d5b7ea401dbd15a4e18f951627c2b5d4e8d818b5c44bd75c9f5d708e33e99ba743e5bb16b00f1d777d7f0ecbe6a6da8ed9c841088d4f576a49b63b",
+      "registrationTokenHash": "3961d24a21179f9971c1c05d158bb3c060952243081085225c2cc76f4b329a31",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:50:41.310Z",
+      "expiresAt": 1798397441310
     }
   ]
 }
