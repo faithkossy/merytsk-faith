@@ -14653,6 +14653,23 @@
       "paymentId": "mt_1798317009052_041f230b2ebaa154",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T20:30:10.395Z"
+    },
+    {
+      "id": "a904da0e-4db8-467c-a87e-8e47e73b360b",
+      "firstName": "Joshua",
+      "lastName": "Okon",
+      "fullName": "Joshua Okon",
+      "email": "joshuaeffiongokon660@gmail.com",
+      "phone": "+23407042691780",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "joshua",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$979421bfb55a7514c752acca64eee96a$bb889c48ea3f83035dbb92844c213cc86c094aca0600ad3f02595bbf8acad31665cd08e4117da0290a7bff8c6e52faf259e37fc25b6ac21dc0faa849a8753c66",
+      "registrationTokenHash": "5f391bab9901307a1deb9e33f14efff70b52f5125b77f72615c807be5a88a037",
+      "status": "pending",
+      "createdAt": "2026-12-26T20:35:15.179Z",
+      "expiresAt": 1798403715179
     }
   ]
 }
