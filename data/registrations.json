@@ -14234,6 +14234,23 @@
       "paymentId": "mt_1798311944917_713a365b897e80dd",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T19:05:46.092Z"
+    },
+    {
+      "id": "f8f966ef-27a4-497c-8439-b013724e7eef",
+      "firstName": "Hossana",
+      "lastName": "Samuel",
+      "fullName": "Hossana Samuel",
+      "email": "shossana7@gmail.com",
+      "phone": "+23409068449551",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "SAMUE123",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$83ca9af34cf5c5e425c350ed7e6c0ce6$9ac9a2721949cf4c5fce4f2825d3119db94d34c1b2d5c4f23cdf455132507cc69c673bb0a64e6c2e923341e1c39d280bd64fe828e141b1666d5feb9dfa4bdfa0",
+      "registrationTokenHash": "07fd11debf8735d1c5e203c03a320c61b6cc39f6ed970205a6654a6340a32156",
+      "status": "pending",
+      "createdAt": "2026-12-26T19:07:58.367Z",
+      "expiresAt": 1798398478367
     }
   ]
 }
