@@ -14383,10 +14383,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-26T19:44:32.479Z"
+        },
+        {
+          "id": "earn_upload_1798314283248_ialtdrm5wm",
+          "reference": "upload_2026-12-26_5",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-26T19:44:44.541Z"
         }
       ],
-      "total": 4360,
-      "updatedAt": "2026-12-26T19:44:32.479Z"
+      "total": 5450,
+      "updatedAt": "2026-12-26T19:44:44.541Z"
     }
   }
 }
