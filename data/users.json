@@ -2739,6 +2739,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-26T20:57:05.763Z",
       "activatedAt": "2026-12-26T21:00:18.354Z"
+    },
+    {
+      "id": "mt_user_1798323248701_0a189139923f",
+      "firstName": "Obioma",
+      "lastName": "Ohis",
+      "fullName": "Obioma Ohis",
+      "name": "Obioma Ohis",
+      "email": "erojeohis29@gmail.com",
+      "phone": "+23408053883657",
+      "username": "ohiswealth",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0a5c212b9e96727d470f16aaec76eaa1$c2b85ffc3dae4716f2c6f78f489f9adb9479dd9732de7ea0b1998da38be38925f30457ac9e3e41ab513f4eed181a374ab57e3761b699dffa182baa3dfcb33ebf",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798323174663_483ed58af89ea30e",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-26T22:12:41.025Z",
+      "activatedAt": "2026-12-26T22:14:08.701Z"
     }
   ]
 }
