@@ -20263,6 +20263,36 @@
       "createdAt": "2026-12-26T20:27:38.063Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T20:57:37.000Z"
+    },
+    {
+      "id": "mt_1798317009052_041f230b2ebaa154",
+      "registrationId": "5b0a3835-b15b-427e-9ab2-4ac5063fe048",
+      "reference": "mt_1798317009052_5243e71f67",
+      "customerName": "Ogoh Gift",
+      "firstName": "Ogoh",
+      "lastName": "Gift",
+      "email": "ogohgift830@gmail.com",
+      "phone": "+23409027855707",
+      "username": "Giftedbell",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$93601414415837db52ef45ee14855b83$c346a911fb2fe9b907fcb5f415a3c4f9f3dcdfdd977e6490c99206d9acd1bb32ce859fa93a265454eb4485ccef306f71e01eda61d109da28970168f1ead74070",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3181749122",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "d2e6a7cf81869fe6846428c5310a3513baa9186c43b850eda5c058b93e254a7e",
+      "activation": true,
+      "createdAt": "2026-12-26T20:30:10.395Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T21:00:10.000Z"
     }
   ]
 }
