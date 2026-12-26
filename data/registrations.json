@@ -14556,6 +14556,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T19:51:34.672Z",
       "expiresAt": 1798401094672
+    },
+    {
+      "id": "5fe181df-1c45-4ab7-a8b3-39e3aee985e5",
+      "firstName": "Gospel",
+      "lastName": "Umana",
+      "fullName": "Gospel Umana",
+      "email": "umanagospel03@gmail.com",
+      "phone": "+23408037770149",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Umana",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$22c15c7659c430b52524090c29f081d7$968d3e6ae7dc5ee671a36212fb1d528c106f306f396b2d723155b1c33b36cb636e1fbcddb0d5bc90d5bff9d117dbce120a30c91ed9a04f620436e6cd85b993f4",
+      "registrationTokenHash": "b2e9f5475e24775fb5f29919693c8ca8dcd7e930c636d384a86120e0b53bb459",
+      "status": "pending",
+      "createdAt": "2026-12-26T20:03:46.368Z",
+      "expiresAt": 1798401826368
     }
   ]
 }
