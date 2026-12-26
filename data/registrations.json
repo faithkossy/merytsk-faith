@@ -14014,6 +14014,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T18:42:54.887Z",
       "expiresAt": 1798396974887
+    },
+    {
+      "id": "138f129e-040a-4a5f-af01-3130b210e051",
+      "firstName": "Happiness",
+      "lastName": "ochanya",
+      "fullName": "Happiness ochanya",
+      "email": "happinessochanya@289gemail.com",
+      "phone": "+23408114435321",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ochanya",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$9f2cba3ecdf460ee68e7e6bbf5d11806$fb1f4d3e113737f4c1f14f8dfc1beec45eaeb7e204bce019f29b6d934071ad2f647a86bdcec24a21b60f01677444d5612db89ffc390b61e3611cc14b0110fe78",
+      "registrationTokenHash": "775f0b6859696388ebce0541a7516cc6cd0801c8a1313ce88877d44aab275647",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:43:04.590Z",
+      "expiresAt": 1798396984590
     }
   ]
 }
