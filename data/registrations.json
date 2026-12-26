@@ -14213,6 +14213,23 @@
       "paymentId": "mt_1798311719703_9b92aeca5c0f1328",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T19:02:00.936Z"
+    },
+    {
+      "id": "510ed79d-b4f4-4e97-a053-24eb68328f0e",
+      "firstName": "Onyebuchi",
+      "lastName": "Alex",
+      "fullName": "Onyebuchi Alex",
+      "email": "buchiogbee@gmail.comb",
+      "phone": "+23409134520667",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Buchi",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b841c6177b3ae1f2530f9c911e243af3$d810653187692f7bbf1d0ea171c925dbd738b8e06b407c21ce5b3c68d076cb5e6b90dbabbc56e8bfe91d27ed147c28b5f920669ec06e3e278fb4e89c8637e4d1",
+      "registrationTokenHash": "1aade37fac2307562e9839bde46a520e40fddb738989ad9a67fe23142fe6e357",
+      "status": "pending",
+      "createdAt": "2026-12-26T19:04:25.430Z",
+      "expiresAt": 1798398265430
     }
   ]
 }
