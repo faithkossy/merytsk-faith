@@ -19175,12 +19175,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "628745cc3b3a0b1c442727a373ad0af9f87ed0eff5e2522b2aa5eb590aa06bb7",
       "activation": true,
       "createdAt": "2026-12-26T18:50:18.330Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-26T19:20:17.000Z"
+      "activationExpiresAt": "2026-12-26T19:20:17.000Z",
+      "supersededAt": "2026-12-26T20:27:38.063Z"
     },
     {
       "id": "mt_1798311083520_4f23275153e5a0d9",
@@ -20232,6 +20233,36 @@
       "createdAt": "2026-12-26T20:22:57.171Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T20:52:56.000Z"
+    },
+    {
+      "id": "mt_1798316854933_fca76972f04da87e",
+      "registrationId": "138f129e-040a-4a5f-af01-3130b210e051",
+      "reference": "mt_1798316854933_ed75031498",
+      "customerName": "Happiness ochanya",
+      "firstName": "Happiness",
+      "lastName": "ochanya",
+      "email": "happinessochanya@289gemail.com",
+      "phone": "+23408114435321",
+      "username": "Ochanya",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9f2cba3ecdf460ee68e7e6bbf5d11806$fb1f4d3e113737f4c1f14f8dfc1beec45eaeb7e204bce019f29b6d934071ad2f647a86bdcec24a21b60f01677444d5612db89ffc390b61e3611cc14b0110fe78",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1127835645",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "c801d889e081dd46d278e570fc921ae4c8dedef7476a670676ad7477b6c64865",
+      "activation": true,
+      "createdAt": "2026-12-26T20:27:38.063Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T20:57:37.000Z"
     }
   ]
 }
