@@ -18653,6 +18653,36 @@
       "createdAt": "2026-12-26T17:55:00.018Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T18:24:59.000Z"
+    },
+    {
+      "id": "mt_1798308454769_d3f4e2bd0f9d7929",
+      "registrationId": "d96f3ea0-22d2-4dc4-af0a-e228895777cd",
+      "reference": "mt_1798308454770_e10b66cdf1",
+      "customerName": "Emmanuel Precious",
+      "firstName": "Emmanuel",
+      "lastName": "Precious",
+      "email": "gusarprecious56@gmail.com",
+      "phone": "+23408136217186",
+      "username": "Pretty",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$43689330fc2fcfda9dbddbca2ec0a37a$0fc32b9027b389d4f360990bab71dd2d28239a94734fc134a9f4411244b8ceb87c44f995ead25d71655accc11dc05f93fe6cbb887e76a6f56febc4bb2d9003b6",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0636580118",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "8a124ecd0532d3ec819653c4761d2d866d8268f64642d1f0ad97ff6504311527",
+      "activation": true,
+      "createdAt": "2026-12-26T18:07:35.929Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T18:37:35.000Z"
     }
   ]
 }
