@@ -14145,6 +14145,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T18:52:15.540Z",
       "expiresAt": 1798397535540
+    },
+    {
+      "id": "99bac078-9fca-4489-a781-ec2510039723",
+      "firstName": "Saint",
+      "lastName": "White",
+      "fullName": "Saint White",
+      "email": "ifechukwujoel33@gmail.com",
+      "phone": "+23408145840948",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Saintwhite",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c76011c867cbe63a984edb71774421b6$8f24e75d30eff437a1efddeee022123091e9c1ffca9bd16064e70f297b3fd7d0ca563b49fadfad0b612af95c8cad29fd86682ad7fd013c3373d691d5f6c53289",
+      "registrationTokenHash": "f840ae8a9c8ff7dedaf8987f1055a098afb373e41e5dbcdb959de33afe17941b",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:55:42.438Z",
+      "expiresAt": 1798397742438
     }
   ]
 }
