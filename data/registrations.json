@@ -15019,6 +15019,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T22:55:16.721Z",
       "expiresAt": 1798412116721
+    },
+    {
+      "id": "fe77da49-8f4f-497a-ac03-1f505279a39c",
+      "firstName": "Samuel",
+      "lastName": "Oroke",
+      "fullName": "Samuel Oroke",
+      "email": "bigdase5@gmail.com",
+      "phone": "+23409124409837",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Danuufgf",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f8e933dc4cf89b5063ba3b8a3b6a5271$b270e13407082ad2101d8fbb3ca3c29a664d8b8121df32451d80eea80586fc1f460d1e5650575999927a94ce2289ab883ae0d9a99a33d59ed8b85a4bbb9e6376",
+      "registrationTokenHash": "0556d61fc552ec730f47ba8a9579d9dbacf5249d851b0dfbd7a19c867986bdd2",
+      "status": "pending",
+      "createdAt": "2026-12-26T22:55:28.629Z",
+      "expiresAt": 1798412128629
     }
   ]
 }
