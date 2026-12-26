@@ -15061,6 +15061,23 @@
       "paymentId": "mt_1798327243909_e3e4025e416c9010",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T23:20:45.202Z"
+    },
+    {
+      "id": "01ad1923-6df4-438b-a17c-6c10bf05968f",
+      "firstName": "DERRICK",
+      "lastName": "LOVEDAY",
+      "fullName": "DERRICK LOVEDAY",
+      "email": "chisomdrake84@gmail.com",
+      "phone": "+23408071761163",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "dede",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$87239f17c544b7925cfb06508b26553c$3ba6bc67d4d4e512bd5e6e472cf2181f6f9884cd1f91ed2f38c4c019ebea3bee5658e71a1f3942f06e98afb72643975fa2c1c91ea664d180b40c9c3080e131fe",
+      "registrationTokenHash": "3eca2941504c106d43effb24a4f4552ed48f562878876127ffcca73bf8ef0546",
+      "status": "pending",
+      "createdAt": "2026-12-26T23:30:43.254Z",
+      "expiresAt": 1798414243254
     }
   ]
 }
