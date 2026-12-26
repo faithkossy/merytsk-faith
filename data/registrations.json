@@ -14985,6 +14985,23 @@
       "paymentId": "mt_1798323785221_947c25f8d2b5540b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T22:23:07.432Z"
+    },
+    {
+      "id": "47a0d508-351d-4711-a49a-33979fa230bb",
+      "firstName": "oluchi",
+      "lastName": "miracle",
+      "fullName": "oluchi miracle",
+      "email": "oluchimiracle2027@gmail.com",
+      "phone": "+23409011033901",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "oluchimira",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c0507fd3ff3882f010e9614cce3ebdfe$cc511ef1221f69939967776667d3baf2f936e249c6fe26b6b82e737b48ef7d5f36326504d39b3e00ff6e3823759711843177a0ef8758c1c9262ea699aee0277f",
+      "registrationTokenHash": "f72696345c225d591025eb6d4cc18c2b1d04c80ff5472041f5df79a25f15360d",
+      "status": "pending",
+      "createdAt": "2026-12-26T22:29:11.244Z",
+      "expiresAt": 1798410551244
     }
   ]
 }
