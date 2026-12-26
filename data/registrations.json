@@ -14166,6 +14166,23 @@
       "paymentId": "mt_1798311367526_3eaacccc76082997",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T18:56:08.760Z"
+    },
+    {
+      "id": "8aa5a94f-0a0a-41bd-a103-06de01b1b97c",
+      "firstName": "Melody",
+      "lastName": "Anjolaoluwa",
+      "fullName": "Melody Anjolaoluwa",
+      "email": "melodyemmanuel975@gmail.com",
+      "phone": "+23408159469284",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "melody",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$6b075061804a7bf86e16b37b197f2e4f$53223edceb53678ff55f2dd3c142edb69e14a38ca4dfedcfb4d504efab5f1920fee090b790a80d1d7c2969f3602d0b403ae4f5523aff3df9273b994cc223676e",
+      "registrationTokenHash": "0c960dec317b1f086d210a758ff1a3cceffa8f2116e31226f480039dfa8aef1f",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:57:04.931Z",
+      "expiresAt": 1798397824931
     }
   ]
 }
