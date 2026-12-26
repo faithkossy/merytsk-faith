@@ -14726,6 +14726,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T20:57:23.972Z",
       "activatedAt": "2026-12-26T21:00:18.354Z"
+    },
+    {
+      "id": "34a0706f-2554-4b4c-8dbc-f357187ba0ce",
+      "firstName": "Miminu",
+      "lastName": "Victory",
+      "fullName": "Miminu Victory",
+      "email": "vmiminu@gmail.com",
+      "phone": "+23409154958799",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "veekee",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$57cb8f731e5ad543d45a7a4b750a5013$c7dcffae6fce52661d40bc6d3a3a6b427227bb289047ff637732387b6ab922418977fd3898b2b9f235cb3cc6d417c1f54da68de0368b398d4548bbacdc715280",
+      "registrationTokenHash": "933fe045b4af1acb086a9a0e8b6f9e9b2ef4965fb2d8f901a65af9adaae63129",
+      "status": "pending",
+      "createdAt": "2026-12-26T21:09:50.496Z",
+      "expiresAt": 1798405790496
     }
   ]
 }
