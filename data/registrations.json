@@ -13838,10 +13838,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-26T18:20:21.342Z",
       "expiresAt": 1798395621342,
-      "selectedPackage": "trial",
-      "paymentId": "mt_1798309294352_7bb4a02a4d198258",
+      "selectedPackage": "novice",
+      "paymentId": "mt_1798322709283_2386cff353edf45a",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-26T18:21:35.713Z"
+      "updatedAt": "2026-12-26T22:05:10.501Z"
     },
     {
       "id": "16901e84-7128-4786-9186-36d02365d2fe",
