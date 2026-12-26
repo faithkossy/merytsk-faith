@@ -14760,6 +14760,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T21:10:45.226Z",
       "expiresAt": 1798405845226
+    },
+    {
+      "id": "c397f988-f182-4f5a-9fc3-5a631062d174",
+      "firstName": "Fatimoh",
+      "lastName": "Kareem",
+      "fullName": "Fatimoh Kareem",
+      "email": "kareemfatimat22@gmail.com",
+      "phone": "+23409075595080",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ayomide",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$20f19254e7c1c254c568668edc1b7641$fcbf977b5d6edcb85cdb749542b19c2be05fa82bc722b54d41f25b1636413f2846d67a06a8b92d5ec8940c6c7d7d0e7dafd69f98d6962f6cf44a4dd14805b503",
+      "registrationTokenHash": "d367e739ee52a5e876e75d209cd815ef85799c6bffd3c00b2af985f04d1fea2f",
+      "status": "pending",
+      "createdAt": "2026-12-26T21:18:05.334Z",
+      "expiresAt": 1798406285334
     }
   ]
 }
