@@ -13359,6 +13359,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T10:04:42.390Z",
       "expiresAt": 1798365882390
+    },
+    {
+      "id": "558c2a72-7828-4b29-bd9a-39847e007e75",
+      "firstName": "good",
+      "lastName": "luck",
+      "fullName": "good luck",
+      "email": "seniormangresidentgoodluck@gmail.com",
+      "phone": "+23409167881369",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Goodluck",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$99b660caa6094caf0b0822940d1e490d$bf47140e53b76cbe346713a3f38ee53fd4b2be811875fd87fee1fdbe424511db9f4b646a729eff34f49aa6bb809b75510e03d795ed955e779933c3196f9010f7",
+      "registrationTokenHash": "2bf7947e04ac8b0fd9095c397dd738c017d921f0b1559578e9b8912e8b5f78c3",
+      "status": "pending",
+      "createdAt": "2026-12-26T10:10:48.523Z",
+      "expiresAt": 1798366248523
     }
   ]
 }
