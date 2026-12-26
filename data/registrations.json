@@ -13581,6 +13581,23 @@
       "paymentId": "mt_1798307252488_cd489a82b4413b42",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T17:47:33.958Z"
+    },
+    {
+      "id": "7c75f89a-c35d-4d78-8e31-332766aa6545",
+      "firstName": "Chinedu",
+      "lastName": "Okechukwu",
+      "fullName": "Chinedu Okechukwu",
+      "email": "chineduokechukwu621@gmail.com",
+      "phone": "+23409131210814",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chinedu",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b7dc5def77b30823284d6ab852ae4436$55b6861df78e31094d2637938d4f9e477e2606dcc3836c312c853ad2230dc1e5d2d767c04ccffc78b93269130c71583a93f60214e6540deadfa83aa66d24a5fe",
+      "registrationTokenHash": "6cec188f641062588a0b1a3e0e4ca52c80efa59905667734ec841b9c41a732f3",
+      "status": "pending",
+      "createdAt": "2026-12-26T17:49:49.424Z",
+      "expiresAt": 1798393789424
     }
   ]
 }
