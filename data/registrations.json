@@ -13980,6 +13980,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T18:42:34.982Z",
       "expiresAt": 1798396954982
+    },
+    {
+      "id": "bd82d478-5eda-4604-9563-a48b9fafede2",
+      "firstName": "Mmaduakolam",
+      "lastName": "Loveth",
+      "fullName": "Mmaduakolam Loveth",
+      "email": "mmaduakolamloveth@gmail.com",
+      "phone": "+23409036208836",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Love4all",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$76302d5809b445d089e42b99d6e5d669$e7d2536f250edd59ff71f3024c887fa380c9be09c9ff20b42764ccee69c86feb920083985f012e0d474d8846353f2ef2d82b3c25040854d4d8d026205b04b714",
+      "registrationTokenHash": "7a6ed85da74be8c799625fa2217deb77881de4910d9db7baca8b0dcb1394259d",
+      "status": "pending",
+      "createdAt": "2026-12-26T18:42:47.371Z",
+      "expiresAt": 1798396967371
     }
   ]
 }
