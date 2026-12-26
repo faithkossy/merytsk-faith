@@ -19396,6 +19396,36 @@
       "createdAt": "2026-12-26T18:58:31.040Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-26T19:28:30.000Z"
+    },
+    {
+      "id": "mt_1798311688332_1004436750597c0c",
+      "registrationId": "99363eee-60ed-4a78-95a5-6e59e06d30cd",
+      "reference": "mt_1798311688333_7538c1aaf6",
+      "customerName": "Oshahon Miracle",
+      "firstName": "Oshahon",
+      "lastName": "Miracle",
+      "email": "oshahon3@gmail.com",
+      "phone": "+23408163534110",
+      "username": "MiracleBtc",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$34ad1e9643225ff175aee9daa7829ef2$f076524340804da04e1266b4213cb5d31c9c4862ee86744b52a91a287d8b758d0e899bf2541e0f31f573d3a5a0ec2489a9e220ac5242c3a03aad6aadd89fc28a",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3789698420",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "07f744a87f3e9ab578a9e100597b2dc613326906616eca6b4bafae22ac4f37cb",
+      "activation": true,
+      "createdAt": "2026-12-26T19:01:29.709Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T19:31:29.000Z"
     }
   ]
 }
