@@ -14497,6 +14497,23 @@
       "status": "pending",
       "createdAt": "2026-12-26T19:49:05.705Z",
       "expiresAt": 1798400945705
+    },
+    {
+      "id": "94a49d45-e0c0-4655-97a3-6066fd4066dc",
+      "firstName": "Chigozie",
+      "lastName": "Sharon",
+      "fullName": "Chigozie Sharon",
+      "email": "johnsonchigozie857@gmail.com",
+      "phone": "+23407068120879",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ijele",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$fe23c560cd8959c9d212a3e360927292$fb1c9d617ed4d4b3de6b81e702046a655ee00d235f0f8e97ed111d9e073e5e57060f6ad40a5cd316702c0c099f4aa17c740b92e9e083b8e2a42fb11f3ae533ac",
+      "registrationTokenHash": "3ea1378ae755dfccf8c05d36c237fbc1978d1700fff29912e629667e5d0dcc93",
+      "status": "pending",
+      "createdAt": "2026-12-26T19:50:07.271Z",
+      "expiresAt": 1798401007271
     }
   ]
 }
