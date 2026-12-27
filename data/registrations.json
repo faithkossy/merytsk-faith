@@ -16208,6 +16208,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T17:09:12.765Z",
       "expiresAt": 1798477752765
+    },
+    {
+      "id": "36738608-6cb9-4f51-bc2d-bac6f7534735",
+      "firstName": "Oweh",
+      "lastName": "Mabel",
+      "fullName": "Oweh Mabel",
+      "email": "mabeloweh142@gmail.com",
+      "phone": "+23409168854960",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kingso1",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8150992b49b7a69009572c5bfb8291f7$37e944a2cc173b1f170e980494939d422cdece0de02ed2eeee3084227bb69f2933f2e38d1a3976d8192a74b1ca37bedc5e6bafedbbc1acba41945346adda416c",
+      "registrationTokenHash": "50ea50977c87a3068566403a1b7230c8a9736e5dff6d9e424c5c4ca686e87b36",
+      "status": "pending",
+      "createdAt": "2026-12-27T17:16:34.635Z",
+      "expiresAt": 1798478194635
     }
   ]
 }
