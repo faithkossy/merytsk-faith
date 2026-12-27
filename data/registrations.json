@@ -15215,6 +15215,23 @@
       "paymentId": "mt_1798352741391_b192f5369383071f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T06:25:42.761Z"
+    },
+    {
+      "id": "02f90df5-46bf-4d12-8620-3f500f693501",
+      "firstName": "Akinpelu",
+      "lastName": "Alabi",
+      "fullName": "Akinpelu Alabi",
+      "email": "akinpelualabi63@gmail.com",
+      "phone": "+23409047638053",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mighty",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$60af8aff48de282e3746515aa263afaf$9397b14e65cfdb439ff2adfa77d862bce401bf0ead84be8722b72be1429e0b7e14792c4bc6ea5a30096914f91d85e42e571e575f5b6695f7fda7cfc168bec99f",
+      "registrationTokenHash": "b16e6297d5820d400a4d31fc425bb55205ae90feebdc0bd92d23a707ca1f609a",
+      "status": "pending",
+      "createdAt": "2026-12-27T06:44:59.053Z",
+      "expiresAt": 1798440299053
     }
   ]
 }
