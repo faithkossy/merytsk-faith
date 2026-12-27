@@ -15845,6 +15845,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T12:11:15.334Z",
       "activatedAt": "2026-12-27T12:13:01.287Z"
+    },
+    {
+      "id": "ac52ff19-f538-49fa-a5c6-e99fbabc7d9b",
+      "firstName": "Desire",
+      "lastName": "Desire",
+      "fullName": "Desire Desire",
+      "email": "desire23@gmail.com",
+      "phone": "+23408065855563",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Desire2123",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b4330619a07d625e571cbdf39134e4a7$bf5a095fe42e56a42cd73f13101ee6b74a80647d98ef7e2d6d617157d0a87a1372beac9834d9c752d2bbf1a679ec7ffa648f795fb6611f103b19e176fd00c885",
+      "registrationTokenHash": "db616221f68ca761a3f88fd3575bc0401a1a07915492edc3582bb9d666c9974a",
+      "status": "pending",
+      "createdAt": "2026-12-27T12:14:32.075Z",
+      "expiresAt": 1798460072075
     }
   ]
 }
