@@ -16229,6 +16229,23 @@
       "paymentId": "mt_1798391975480_7ef5eb708bf46793",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T17:19:36.621Z"
+    },
+    {
+      "id": "2699506b-808a-4bbe-a38a-348bdf2f580a",
+      "firstName": "Aisha",
+      "lastName": "Abdulfatah",
+      "fullName": "Aisha Abdulfatah",
+      "email": "aishaabdulfatah57@gmail.com",
+      "phone": "+23409139979596",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ayeesha",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$9c10c0f9678a0fdfd0501f34826d2948$05e9d1ab7200b958512201a0786fd930112413011e24499810fa41560af51ba9fe3eb30782c29a2894c64c7a8ae96db71537f80fc93cf0746373df23633aa4d1",
+      "registrationTokenHash": "5f2fe372212de4ea0d383538ed18b14e3e899c068f49a13c2292bd56da382b24",
+      "status": "pending",
+      "createdAt": "2026-12-27T17:53:27.630Z",
+      "expiresAt": 1798480407630
     }
   ]
 }
