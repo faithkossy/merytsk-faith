@@ -16170,6 +16170,23 @@
       "paymentId": "mt_1798390422321_c7043301084b8513",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T16:53:51.850Z"
+    },
+    {
+      "id": "87695720-3c05-4581-9279-80b4ba59f374",
+      "firstName": "Azeez",
+      "lastName": "Tope",
+      "fullName": "Azeez Tope",
+      "email": "azeezakinsola547@gmail.com",
+      "phone": "+23409023405537",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Zeez",
+      "referredBy": "Sammiiee",
+      "passwordHash": "scrypt$17fd5103356ea872a3326017dbffafd7$81d87bdcc8510fcfd0e5efa464993e2315d1986da8bffdf2e2b5d6b01d7d670cec758deeb70d1fbc677cd7f0b2e1775b49be59a19207559c18b9d56117e595d4",
+      "registrationTokenHash": "b5e6f5ecc55e862612b4bd4258a0df6db3ee9a75ac5b86c77b59ac822030dde8",
+      "status": "pending",
+      "createdAt": "2026-12-27T17:00:10.319Z",
+      "expiresAt": 1798477210319
     }
   ]
 }
