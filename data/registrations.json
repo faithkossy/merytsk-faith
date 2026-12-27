@@ -15253,10 +15253,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-27T06:56:47.368Z",
       "expiresAt": 1798441007368,
-      "selectedPackage": "trial",
-      "paymentId": "mt_1798354962621_0ea5c2a93ad5e7ee",
+      "selectedPackage": "director",
+      "paymentId": "mt_1798355011485_8c6c84d586481e5d",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-27T07:02:44.277Z"
+      "updatedAt": "2026-12-27T07:03:32.536Z"
     },
     {
       "id": "5aafe903-069d-4664-97df-b18eb2c2fe7d",
