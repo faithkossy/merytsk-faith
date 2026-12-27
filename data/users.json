@@ -2839,6 +2839,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-27T09:28:39.150Z",
       "activatedAt": "2026-12-27T09:31:20.608Z"
+    },
+    {
+      "id": "mt_user_1798366491146_2cf414e705fc",
+      "firstName": "Chika",
+      "lastName": "Okafor",
+      "fullName": "Chika Okafor",
+      "name": "Chika Okafor",
+      "email": "ojukwuchika55@gmail.com",
+      "phone": "+23407089991331",
+      "username": "chikayaweh",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c90e9406e04d3dd9aedbca763b5c2566$23c0a2b0477b8f842ae192ac9405976694a67b9ce12adc0ccb67e5a5e4ef1ca65394bf3a764284a6e030f8609e4e21fc5b3fb9c351039225e024e4766c9c984e",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798366277649_5cd04bcaa67689dd",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-27T10:09:41.206Z",
+      "activatedAt": "2026-12-27T10:14:51.146Z"
     }
   ]
 }
