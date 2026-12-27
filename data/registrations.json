@@ -15930,6 +15930,23 @@
       "paymentId": "mt_1798375218263_63cecabd6c11b3ac",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T12:40:21.412Z"
+    },
+    {
+      "id": "f7f5ba67-21a8-4f80-8628-f1f3041c7cac",
+      "firstName": "Edet",
+      "lastName": "Akpan",
+      "fullName": "Edet Akpan",
+      "email": "idarathompson75@gmail.com",
+      "phone": "+23407018605931",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Favour258",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7fe894d4aaa249b4cfda0a89da8ae120$7682cba0f242e4711839e6088d0f1d54a0b72bd90ea99866754d21613b920e19a8a57c25e9fd6a6fb91525a5f23ba5c5a67b41e7de6f1e30a8a680f9934a1f5b",
+      "registrationTokenHash": "9cd3e8cfcda26a2e08bf238dc3308c4aaef90bf4562fdd88e8032d539af14438",
+      "status": "pending",
+      "createdAt": "2026-12-27T12:54:56.692Z",
+      "expiresAt": 1798462496692
     }
   ]
 }
