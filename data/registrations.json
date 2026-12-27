@@ -15909,6 +15909,23 @@
       "paymentId": "mt_1798374793527_f1496906af5bd61b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T12:33:16.107Z"
+    },
+    {
+      "id": "e252386b-b643-4e7f-9ce1-756ce0464ab2",
+      "firstName": "Olajori",
+      "lastName": "Naheem ideraoluwa",
+      "fullName": "Olajori Naheem ideraoluwa",
+      "email": "axpriestbinds@gmail.com",
+      "phone": "+23409057814630",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bigola",
+      "referredBy": "ggve33",
+      "passwordHash": "scrypt$59df51817b48cb1d234b4b33083d9f12$004688cdefbd17f4cdcc0d2e11d14c9f228d36adaced159ee6c9163fd884fc2dfe90aea55250a3bf4b1b312ba67e8ef0b2056662040df74299dcb2be311e08ff",
+      "registrationTokenHash": "bb659496580cae60b0d0fce556cff42ab7752f04fa918c5bad8894cc7d8a9c47",
+      "status": "pending",
+      "createdAt": "2026-12-27T12:40:07.149Z",
+      "expiresAt": 1798461607149
     }
   ]
 }
