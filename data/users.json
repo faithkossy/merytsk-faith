@@ -2999,6 +2999,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-27T13:23:32.430Z",
       "activatedAt": "2026-12-27T13:28:55.056Z"
+    },
+    {
+      "id": "mt_user_1798387142560_5a2096ea8587",
+      "firstName": "Samuel",
+      "lastName": "Gabriel",
+      "fullName": "Samuel Gabriel",
+      "name": "Samuel Gabriel",
+      "email": "gabrielsamul25@gmail.com",
+      "phone": "+23408105561249",
+      "username": "Gabriel070",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$71b06a4dbeda9473fa61faa8d3158070$faa3992634b799270c2ccc2f19c53e39130442d64445214b8180ea87f7c03d2a9f3d807336bc49d2949f9c94a85b46b2464358207b502927b68e7f66e9d22e5f",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798387081685_7147fa7a4c7fed4c",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-27T15:56:22.392Z",
+      "activatedAt": "2026-12-27T15:59:02.560Z"
     }
   ]
 }
