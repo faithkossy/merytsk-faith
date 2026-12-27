@@ -2819,6 +2819,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-27T05:57:03.079Z",
       "activatedAt": "2026-12-27T05:59:29.424Z"
+    },
+    {
+      "id": "mt_user_1798363880608_2667555ba217",
+      "firstName": "Daniel",
+      "lastName": "Daniel",
+      "fullName": "Daniel Daniel",
+      "name": "Daniel Daniel",
+      "email": "daniel12345@gmail.com",
+      "phone": "+23408054474455",
+      "username": "daniel1234",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$fafc684585edd0553df63504f89574da$ac8c6be6c20d7258cfdfb5a48f3b8b7c189bb4b780682554dc96d5acca0831a126816228391033e36351230e629477d4640676eacca75aec86063d46167bbdeb",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798363727203_2cdbb52a007e95c7",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-27T09:28:39.150Z",
+      "activatedAt": "2026-12-27T09:31:20.608Z"
     }
   ]
 }
