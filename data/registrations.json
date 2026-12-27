@@ -15644,6 +15644,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T11:06:22.185Z",
       "activatedAt": "2026-12-27T11:12:20.041Z"
+    },
+    {
+      "id": "d3cc038f-a775-4ff8-b649-cdb3b06b74e8",
+      "firstName": "Aboi",
+      "lastName": "Flex",
+      "fullName": "Aboi Flex",
+      "email": "ndukamunachi2009@gmail.com",
+      "phone": "+23407037224861",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Aboiflex",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f63fb9a0215f41b93e9ec2520884d8c0$dc7831d1903b70890014c1a2f2ba31f1c955e409ffbf99b3b5cd5bd5e53f00d05dccb829627ec89b620aa2589628e76b8fc627ca7965a81a18054b9029d92c77",
+      "registrationTokenHash": "7288bf4f11f371fc6bd177256c59fb9658855a0722b9ada4174fac9589b1c357",
+      "status": "pending",
+      "createdAt": "2026-12-27T11:12:34.558Z",
+      "expiresAt": 1798456354558
     }
   ]
 }
