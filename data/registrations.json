@@ -15516,6 +15516,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T10:21:15.984Z",
       "expiresAt": 1798453275984
+    },
+    {
+      "id": "c070a8f7-593e-4bbc-ab48-c877a742b0e8",
+      "firstName": "Eze",
+      "lastName": "Cynthia",
+      "fullName": "Eze Cynthia",
+      "email": "ezechinazacynthia840@gmail.com",
+      "phone": "+23408036950133",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ezechinaza",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$75accac1e382d77cf6ead4a44bc76c9b$9f14fffcc2b366834eca8d90f357a532347e7ad7b3443de112c2eee17bda490416556c0530a74b2425abf763030a6e7ad33330afb0b104dac667629b26e4f986",
+      "registrationTokenHash": "aed20794236c8a526226b451b88843d79c8c4d4a800dad5a2c38d183e0e7379c",
+      "status": "pending",
+      "createdAt": "2026-12-27T10:29:10.048Z",
+      "expiresAt": 1798453750048
     }
   ]
 }
