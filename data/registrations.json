@@ -15823,6 +15823,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T11:59:16.714Z",
       "expiresAt": 1798459156714
+    },
+    {
+      "id": "c1c3c6b9-4e66-4700-8c79-e869cd8cd6a9",
+      "firstName": "Emmanuel",
+      "lastName": "Chima",
+      "fullName": "Emmanuel Chima",
+      "email": "simonnaji23@gmail.com",
+      "phone": "+23407032380379",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chima03",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c1125a146aed4b79f56d047008ec3f4d$480f4745f00a6402b31e6d1383988a697ac8737128c93524d92ba2d73527996cb98c9c0c803a82f33e20894ffabe04eb839683a0f5f4922c146d9029600d4e24",
+      "registrationTokenHash": "5fd922583da9a6733ac5384e969e5700ea6fb24d9b0fa0b345ca8b774370d11d",
+      "status": "pending",
+      "createdAt": "2026-12-27T12:10:57.249Z",
+      "expiresAt": 1798459857249
     }
   ]
 }
