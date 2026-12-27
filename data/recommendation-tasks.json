@@ -1,133 +1,133 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-26T23:29:13.928Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T23:29:13.935Z",
   "source": "dummyjson",
   "tasks": [
     {
-      "id": "2026-12-27-product-56-149",
+      "id": "2026-12-28-product-18-108",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Electric Stove",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/thumbnail.webp",
+        "name": "Cat Food",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/cat-food/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Iron Golf",
-        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/thumbnail.webp",
+        "name": "iPhone 12 Silicone Case with MagSafe Plum",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-27-product-155-19",
+      "id": "2026-12-28-product-91-175",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Classic Sun Glasses",
-        "image": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp",
+        "name": "Sports Sneakers Off White & Red",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Chicken Meat",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/thumbnail.webp",
+        "name": "White Faux Leather Backpack",
+        "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-27-product-94-89",
+      "id": "2026-12-28-product-186-155",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Longines Master Collection",
-        "image": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Nike Baseball Cleats",
-        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-27-product-136-176",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Vivo X21",
-        "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Women Handbag Black",
-        "image": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-27-product-13-85",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Bedside Table African Cherry",
-        "image": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
-        "name": "Man Plaid Shirt",
-        "image": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/thumbnail.webp",
-        "emoji": "📦"
-      }
-    },
-    {
-      "id": "2026-12-27-product-7-186",
-      "title": "Which product would you choose?",
-      "amount": 1050,
-      "active": true,
-      "productA": {
-        "name": "Chanel Coco Noir Eau De",
-        "image": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp",
-        "emoji": "📦"
-      },
-      "productB": {
         "name": "Calvin Klein Heel Shoes",
         "image": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/thumbnail.webp",
         "emoji": "📦"
+      },
+      "productB": {
+        "name": "Classic Sun Glasses",
+        "image": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp",
+        "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-27-product-45-30",
+      "id": "2026-12-28-product-59-77",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "House Showpiece Plant",
-        "image": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/thumbnail.webp",
+        "name": "Glass",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
+        "name": "Yellow Peeler",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-28-product-30-181",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
         "name": "Kiwi",
         "image": "https://cdn.dummyjson.com/product-images/groceries/kiwi/thumbnail.webp",
         "emoji": "📦"
+      },
+      "productB": {
+        "name": "Marni Red & Black Suit",
+        "image": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/thumbnail.webp",
+        "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-27-product-127-55",
+      "id": "2026-12-28-product-10-20",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Oppo K1",
-        "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/thumbnail.webp",
+        "name": "Gucci Bloom Eau de",
+        "image": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Egg Slicer",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/thumbnail.webp",
+        "name": "Cooking Oil",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-28-product-88-84",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Nike Air Jordan 1 Red And Black",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Gigabyte Aorus Men Tshirt",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/thumbnail.webp",
+        "emoji": "📦"
+      }
+    },
+    {
+      "id": "2026-12-28-product-17-109",
+      "title": "Which product would you choose?",
+      "amount": 1050,
+      "active": true,
+      "productA": {
+        "name": "Beef Steak",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp",
+        "emoji": "📦"
+      },
+      "productB": {
+        "name": "Monopod",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp",
         "emoji": "📦"
       }
     }
