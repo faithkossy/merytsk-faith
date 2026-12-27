@@ -2759,6 +2759,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-26T22:12:41.025Z",
       "activatedAt": "2026-12-26T22:14:08.701Z"
+    },
+    {
+      "id": "mt_user_1798339641079_686ac4fcdf75",
+      "firstName": "Ismail",
+      "lastName": "Bello",
+      "fullName": "Ismail Bello",
+      "name": "Ismail Bello",
+      "email": "bitemi2200@gmail.com",
+      "phone": "+23408027819374",
+      "username": "Segun123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$20f583001c05dcd801558dda42fbe4ad$7d449a8344a2e0202f7b32353a35e4adb625b6002c3d20157d1e27cc119fde3ed94b82f51d47ee0221196b6d1d2d74425b9dcd34ea147e501fe1fe1955813403",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798339547215_c498b89d4372b0a0",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-26T20:38:47.322Z",
+      "activatedAt": "2026-12-27T02:47:21.079Z"
     }
   ]
 }
