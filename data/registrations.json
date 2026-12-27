@@ -16054,6 +16054,23 @@
       "paymentId": "mt_1798379600895_2449484ada90bfaa",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T13:53:22.402Z"
+    },
+    {
+      "id": "655b3662-ee02-4b70-999d-e3fe70a4b5bd",
+      "firstName": "Bidemi",
+      "lastName": "Zaynab",
+      "fullName": "Bidemi Zaynab",
+      "email": "albayyanventures@gmail.com",
+      "phone": "+23408085225499",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "zsquare",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$06678ae2477ea91105f4a42329c53af2$3ed070af789ae56e19df08c497d9908f1393d7d7891b5991f27ce433ecf48eadd12ac70b506fece7f5a5bbf17a32d3d6e862389976b95955613231633a1b1a2e",
+      "registrationTokenHash": "519f56a052a476d1d1a8eecfc6003949b3a02b76a83798b6fa1f483e04100e1b",
+      "status": "pending",
+      "createdAt": "2026-12-27T14:05:14.793Z",
+      "expiresAt": 1798466714793
     }
   ]
 }
