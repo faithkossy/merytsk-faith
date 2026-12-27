@@ -15430,6 +15430,23 @@
       "paymentId": "mt_1798361454281_f100cbb323d949f5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T08:50:55.880Z"
+    },
+    {
+      "id": "69139536-4f34-4171-9e97-1432a5d0642c",
+      "firstName": "Daniel",
+      "lastName": "Daniel",
+      "fullName": "Daniel Daniel",
+      "email": "daniel12345@gmail.com",
+      "phone": "+23408054474455",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "daniel1234",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$fafc684585edd0553df63504f89574da$ac8c6be6c20d7258cfdfb5a48f3b8b7c189bb4b780682554dc96d5acca0831a126816228391033e36351230e629477d4640676eacca75aec86063d46167bbdeb",
+      "registrationTokenHash": "494072a32e4194033d8502f26266183c18aaaac7c799544b314ac18ce98b5df0",
+      "status": "pending",
+      "createdAt": "2026-12-27T09:28:39.150Z",
+      "expiresAt": 1798450119150
     }
   ]
 }
