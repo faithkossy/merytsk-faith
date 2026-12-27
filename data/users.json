@@ -2919,6 +2919,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-27T11:55:43.447Z",
       "activatedAt": "2026-12-27T12:10:45.227Z"
+    },
+    {
+      "id": "mt_user_1798373581287_330d73168613",
+      "firstName": "Emmanuel",
+      "lastName": "Chima",
+      "fullName": "Emmanuel Chima",
+      "name": "Emmanuel Chima",
+      "email": "simonnaji23@gmail.com",
+      "phone": "+23407032380379",
+      "username": "Chima03",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c1125a146aed4b79f56d047008ec3f4d$480f4745f00a6402b31e6d1383988a697ac8737128c93524d92ba2d73527996cb98c9c0c803a82f33e20894ffabe04eb839683a0f5f4922c146d9029600d4e24",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1798373474247_7407bba725628f51",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-27T12:10:57.249Z",
+      "activatedAt": "2026-12-27T12:13:01.287Z"
     }
   ]
 }
