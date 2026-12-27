@@ -15750,6 +15750,23 @@
       "paymentId": "mt_1798371731687_05b66f09d70d59e4",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T11:42:12.719Z"
+    },
+    {
+      "id": "575e31a5-6c20-4fc0-a3fc-41a0d1aa4b75",
+      "firstName": "Great",
+      "lastName": "Success",
+      "fullName": "Great Success",
+      "email": "idrisinumidun1@gmail.com",
+      "phone": "+23409124491047",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "WEALTH",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7fe4db617b3764a7c28babdd990dfcae$bc40c958a43efd272d9353100f073d8039ff7eb43e09aaaac9454ac05a8d5bd8f6f78033c63b9d1c73c8504bdcd134217141076e48708244612fbfa3b88bedca",
+      "registrationTokenHash": "b5e6177fb8c161c22c6778d95ad4d2e3983ec699c448f2c5d0214151bced8ba1",
+      "status": "pending",
+      "createdAt": "2026-12-27T11:49:37.394Z",
+      "expiresAt": 1798458577394
     }
   ]
 }
