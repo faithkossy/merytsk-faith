@@ -65,8 +65,9 @@
       "bank": "OPay",
       "accountNumber": "9137380006",
       "accountName": "Friday kaffa",
-      "status": "Pending",
-      "createdAt": "2026-12-26T19:36:38.958Z"
+      "status": "Approved",
+      "createdAt": "2026-12-26T19:36:38.958Z",
+      "processedAt": "2026-12-27T11:15:35.713Z"
     }
   ]
 }
