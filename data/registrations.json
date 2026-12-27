@@ -16395,6 +16395,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T18:59:53.918Z",
       "expiresAt": 1798484393918
+    },
+    {
+      "id": "35df935b-2f50-41bd-98fe-aa791c09639c",
+      "firstName": "Williams",
+      "lastName": "Layegue",
+      "fullName": "Williams Layegue",
+      "email": "exoticenergylimited@gmail.com",
+      "phone": "+23408159635527",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Exodus",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a0904b955f59a89b19b5947ff9f94ad1$760877988b64473d65419da00fbe6e312b9ca8d4fa29bd54fb18289b0b1ca47e53c3cb0d51d651c5df934b1410ee7c08ac64d094bf94ddfcaad0e3c25b0ae3f8",
+      "registrationTokenHash": "f7fa2ede6c42621f5d5d8bbdf494bb1e43711227d2a0824da3dc2f657faa92c9",
+      "status": "pending",
+      "createdAt": "2026-12-27T19:00:03.198Z",
+      "expiresAt": 1798484403198
     }
   ]
 }
