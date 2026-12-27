@@ -16412,6 +16412,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T19:00:03.198Z",
       "expiresAt": 1798484403198
+    },
+    {
+      "id": "8e776231-e69c-4822-b576-f22335e9bf59",
+      "firstName": "Roger",
+      "lastName": "Andrew",
+      "fullName": "Roger Andrew",
+      "email": "goodluckandrew714@gmail.com",
+      "phone": "+23408110220072",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ROGER9",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b928f25734ded2215e95f7ae9afcc897$3bac5449cd9cf368177f78ada63f259af25a212c9dd5b92b37557caf214e7b3dda73e7fc253b3dbc3f79a0420120d6f13557b494d5e124bed06158c9bc769167",
+      "registrationTokenHash": "d3d4267d560469b647e11bafae5ccd3846f7847c5331065d4b4d4395d4dad0c7",
+      "status": "pending",
+      "createdAt": "2026-12-27T19:42:50.948Z",
+      "expiresAt": 1798486970948
     }
   ]
 }
