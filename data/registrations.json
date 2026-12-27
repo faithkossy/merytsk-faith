@@ -15456,6 +15456,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T09:28:48.472Z",
       "activatedAt": "2026-12-27T09:31:20.608Z"
+    },
+    {
+      "id": "e9b9b1f7-63d2-4b99-873f-b55807f417dd",
+      "firstName": "Victoria",
+      "lastName": "Samuel",
+      "fullName": "Victoria Samuel",
+      "email": "dv08144293268@gmail.com",
+      "phone": "+23408144293268",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Victoria",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a1353af849512e5ededf17d449a22e95$820251dfa33b24b9ae4f43a0012429152d4f169874d1ee08d5e30665ef995fed05da7e85bc834a74d3af8f57f41296d6b6002410aa5fb62d800cd37b76d43fbc",
+      "registrationTokenHash": "92236d9fd698e0a2f84045b18f3342891c7870975e0c4f849c763fa0b58d7b05",
+      "status": "pending",
+      "createdAt": "2026-12-27T09:49:33.723Z",
+      "expiresAt": 1798451373723
     }
   ]
 }
