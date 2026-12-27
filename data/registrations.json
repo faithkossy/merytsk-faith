@@ -15108,6 +15108,23 @@
       "paymentId": "mt_1798337239914_4362144c37e223ee",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T02:07:21.938Z"
+    },
+    {
+      "id": "8e878ccb-6183-4a8b-821d-93f7b4840487",
+      "firstName": "Oti",
+      "lastName": "Peter",
+      "fullName": "Oti Peter",
+      "email": "otipeter478@gmail.com",
+      "phone": "+23408148201494",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "sarmt",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1f2edfa9a941a269025e6fb4fb8fe833$42b94a0a55d66f3d756e4e9d5096ae2dee89e9a888386aeec16f0e2e4754bdd179051f00d3a3ce646ae00cd3f31139e071b9a6984692bd02303b7af68c9fbe19",
+      "registrationTokenHash": "c446fa3567588bbbf33fee65da1bddc03aa4a0849c303a966a611962ad4fe3b3",
+      "status": "pending",
+      "createdAt": "2026-12-27T05:19:38.943Z",
+      "expiresAt": 1798435178943
     }
   ]
 }
