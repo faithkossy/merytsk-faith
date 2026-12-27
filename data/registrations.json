@@ -15767,6 +15767,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T11:49:37.394Z",
       "expiresAt": 1798458577394
+    },
+    {
+      "id": "3f6efa1e-9faf-4dbe-938a-4b38ed82412f",
+      "firstName": "Mbah",
+      "lastName": "Ezekiel",
+      "fullName": "Mbah Ezekiel",
+      "email": "joshuagrill.hrmanager@gmail.com",
+      "phone": "+23408121238796",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mbahEzekie",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3ace90a06346051d97df1d8b1f339e00$526ee11d2fe71cb2fe1695d90ac79041623c7fe7c6aaa8712e5502526b0f104dc78a231f0f0848be325bdfd52872678ef722126afd7de698662f1cf0af4f3bfb",
+      "registrationTokenHash": "5b13f14d12a6ba4f0087f51a5ef9e66718210b884053d26c3b121e9d06c00e40",
+      "status": "pending",
+      "createdAt": "2026-12-27T11:55:38.504Z",
+      "expiresAt": 1798458938504
     }
   ]
 }
