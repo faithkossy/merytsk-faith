@@ -16115,6 +16115,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T16:16:13.361Z",
       "expiresAt": 1798474573361
+    },
+    {
+      "id": "5a6916a3-cd46-4d11-8d77-55d4aaeb45b3",
+      "firstName": "Big",
+      "lastName": "Tizzy",
+      "fullName": "Big Tizzy",
+      "email": "bigtizzy147@gmail.com",
+      "phone": "+23407069683958",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "bigtizzy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e5684a0e88f9533409e899e462b65276$e5bfe17440143c49d247ec0fb710da36a9e7ec4b8a24f6c830e467e41108eb68d3efaac5a8ee6b6093347255230be0612af97f6e679bfc769360b2d9608e422a",
+      "registrationTokenHash": "0b303e270a023c5608ebbaf792030273a4284abdaf77e98dcafe9ea15cd47ac7",
+      "status": "pending",
+      "createdAt": "2026-12-27T16:20:25.338Z",
+      "expiresAt": 1798474825338
     }
   ]
 }
