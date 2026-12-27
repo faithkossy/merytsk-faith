@@ -11185,10 +11185,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-27T19:16:00.434Z"
+        },
+        {
+          "id": "earn_upload_1798398910595_kfgtlecpgo",
+          "reference": "upload_2026-12-27_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-27T19:16:11.818Z"
         }
       ],
-      "total": 130300,
-      "updatedAt": "2026-12-27T19:16:00.434Z"
+      "total": 131390,
+      "updatedAt": "2026-12-27T19:16:11.818Z"
     },
     "mt_user_1797450246278_b88f67de7806": {
       "transactions": [
