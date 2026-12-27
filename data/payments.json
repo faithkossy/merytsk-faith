@@ -21632,6 +21632,36 @@
       "createdAt": "2026-12-27T10:00:33.154Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-27T10:30:32.000Z"
+    },
+    {
+      "id": "mt_1798366277649_5cd04bcaa67689dd",
+      "registrationId": "05dff261-9777-457b-ab15-1ca39dbbcf35",
+      "reference": "mt_1798366277649_7af845a7a1",
+      "customerName": "Chika Okafor",
+      "firstName": "Chika",
+      "lastName": "Okafor",
+      "email": "ojukwuchika55@gmail.com",
+      "phone": "+23407089991331",
+      "username": "chikayaweh",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c90e9406e04d3dd9aedbca763b5c2566$23c0a2b0477b8f842ae192ac9405976694a67b9ce12adc0ccb67e5a5e4ef1ca65394bf3a764284a6e030f8609e4e21fc5b3fb9c351039225e024e4766c9c984e",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0855871385",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "34ccdeacc06f5f2701217bfa028dbc86ce6f3c0295e52ab5a00e4375240e5fc9",
+      "activation": true,
+      "createdAt": "2026-12-27T10:11:18.917Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-27T10:41:18.000Z"
     }
   ]
 }
