@@ -52,8 +52,9 @@
       "bank": "Palmpay",
       "accountNumber": "8166860807",
       "accountName": "Amevi soumagbo",
-      "status": "Pending",
-      "createdAt": "2026-12-26T19:05:24.582Z"
+      "status": "Approved",
+      "createdAt": "2026-12-26T19:05:24.582Z",
+      "processedAt": "2026-12-27T11:16:56.536Z"
     },
     {
       "id": "MTP_1798313798958_1be03069",
