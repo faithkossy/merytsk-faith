@@ -15537,6 +15537,23 @@
       "paymentId": "mt_1798367375188_2a314943056902d3",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T10:29:36.702Z"
+    },
+    {
+      "id": "1347a9ec-f23f-45b6-9ff6-706065e92451",
+      "firstName": "Uzoma",
+      "lastName": "Chimbuchi",
+      "fullName": "Uzoma Chimbuchi",
+      "email": "chimbuchiokafor72@gmail.com",
+      "phone": "+23408039157337",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Emmydollar",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4abd8124e5ec2205fe377273dcc0cc58$cac802e1ffd45f37d9be7e7fe870b5e18f1d8812d9411541efa8f4d6879b738ac5a1801ca6553b5e024531c0a07454a688855e79eff5a38eb5b748a0b3862910",
+      "registrationTokenHash": "13e04df4793a314ca2abdf702131e7dc2a09d22c9fce16f534848c3112f1d580",
+      "status": "pending",
+      "createdAt": "2026-12-27T10:45:42.792Z",
+      "expiresAt": 1798454742792
     }
   ]
 }
