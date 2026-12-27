@@ -16225,10 +16225,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-27T17:16:34.635Z",
       "expiresAt": 1798478194635,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1798391815717_c07c22f1763a1e34",
+      "selectedPackage": "master",
+      "paymentId": "mt_1798391975480_7ef5eb708bf46793",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-27T17:16:57.028Z"
+      "updatedAt": "2026-12-27T17:19:36.621Z"
     }
   ]
 }
