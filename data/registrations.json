@@ -15499,6 +15499,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T10:11:18.917Z",
       "activatedAt": "2026-12-27T10:14:51.146Z"
+    },
+    {
+      "id": "978a9ab0-d997-4219-a1bc-de2827745702",
+      "firstName": "Ijabayode",
+      "lastName": "Nifemi",
+      "fullName": "Ijabayode Nifemi",
+      "email": "ijabayodenifemi@gmail.com",
+      "phone": "+23409026329847",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Tunmise",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1064016626d96cc0f30552aa895dcb84$abac9e4cc9adbb7ee5f907f67549906fcf1aae2e93929a5a054d1b59bc55b554ffe85dd6344a8d8bda6c9787ccea4ee6449a5cbc76e62efd86babb2339c4c770",
+      "registrationTokenHash": "d873cb38147da1f5936d18944fe97125eedebc4b811a91ed35932fcdc02a3de7",
+      "status": "pending",
+      "createdAt": "2026-12-27T10:21:15.984Z",
+      "expiresAt": 1798453275984
     }
   ]
 }
