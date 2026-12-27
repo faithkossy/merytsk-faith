@@ -15333,10 +15333,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-27T07:57:55.061Z",
       "expiresAt": 1798444675061,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1798358394978_7438d656466bb090",
+      "selectedPackage": "director",
+      "paymentId": "mt_1798358511094_ef1d5bdac3b37bdd",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-27T07:59:56.208Z"
+      "updatedAt": "2026-12-27T08:01:52.179Z"
     }
   ]
 }
