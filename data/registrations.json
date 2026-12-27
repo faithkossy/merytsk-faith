@@ -16272,6 +16272,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T18:09:09.815Z",
       "expiresAt": 1798481349815
+    },
+    {
+      "id": "792be5a0-f804-4885-9389-29e354496cf8",
+      "firstName": "Kelvin",
+      "lastName": "Lawrence",
+      "fullName": "Kelvin Lawrence",
+      "email": "lawrence65@gmail.com",
+      "phone": "+23408063694464",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Lawrence12",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$9130ccfdb05563eff20be00710160aa7$dcdad0a6a5e302b362553285c50400cae0b7cb37431f2f85b4fb9a1bfc78c94e79917e3d1d14dcb0d88384dd056b8efe91186276ce543bc71f25a72af4b37361",
+      "registrationTokenHash": "213e15fde40f02bc4d083db503551cc34167212ae4c677df0e2b7e095e4795a3",
+      "status": "pending",
+      "createdAt": "2026-12-27T18:32:51.447Z",
+      "expiresAt": 1798482771447
     }
   ]
 }
