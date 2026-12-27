@@ -15554,6 +15554,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T10:45:42.792Z",
       "expiresAt": 1798454742792
+    },
+    {
+      "id": "4f849569-9052-4717-a90b-89bb288804d0",
+      "firstName": "Nneamaka",
+      "lastName": "Precious",
+      "fullName": "Nneamaka Precious",
+      "email": "precious1234@gmail.com",
+      "phone": "+23408099654525",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "precious12",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c54e9d743d7c5fb5762967017376deb2$7158768154275349656a63527ea4b0f66ffd32b311dbec11a4ec8ca042a5af322973e77f0e3e9f6481f6cb43080d89f5c03b9b235bc784d00d87a4706f174aee",
+      "registrationTokenHash": "e0bac57a22dba6175fef3b8444c1ebd313ca7ce78b9459d9917f80fa0d5d2ec4",
+      "status": "pending",
+      "createdAt": "2026-12-27T10:55:51.536Z",
+      "expiresAt": 1798455351536
     }
   ]
 }
