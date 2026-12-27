@@ -15665,6 +15665,23 @@
       "paymentId": "mt_1798369982620_e8603b12a09ec53c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T11:13:03.867Z"
+    },
+    {
+      "id": "c68499db-7ae5-4e93-a4bd-592c220ab825",
+      "firstName": "Chinenye",
+      "lastName": "Lucky",
+      "fullName": "Chinenye Lucky",
+      "email": "chinenyelucky2009@gmail.com",
+      "phone": "+23407016576809",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Praise",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4e1bc8481ce63fd746fc385fbdcf5596$273b1824ce6d9d19bc50b4f4c0daf269fb4ef97bc56f49c7997bb27c2b15f0f6b523d94022bf005bba4aadf6457caf8c6a579d13709a9f8a7f2fd0c2dea9c1d6",
+      "registrationTokenHash": "a653377e9d2b5b10ce7802140852e375de7ea47cd51a10e7c53f743a8f6dc863",
+      "status": "pending",
+      "createdAt": "2026-12-27T11:19:19.332Z",
+      "expiresAt": 1798456759332
     }
   ]
 }
