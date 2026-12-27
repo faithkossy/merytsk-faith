@@ -15784,6 +15784,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T11:55:38.504Z",
       "expiresAt": 1798458938504
+    },
+    {
+      "id": "0a316e1e-eb88-4bbf-ab1a-43e8f61c543d",
+      "firstName": "Lawrence",
+      "lastName": "Lawrence",
+      "fullName": "Lawrence Lawrence",
+      "email": "koredelwrnc@gmail.com",
+      "phone": "+23409132547056",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "busy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8eccddfa26d0498f2562364ad352e23f$1478a1f9123b7de937671fac0c944d62ed3b586a0936fa5544e9493e2ce09adf3121f9bee64e01630117056ffdcdee2f18bf1e8913127fdbd6412057e77b91de",
+      "registrationTokenHash": "3539b6ba0b8f2b27600928a80ab1f17d31d4931a7b331654b9a77a3be6864aaa",
+      "status": "pending",
+      "createdAt": "2026-12-27T11:55:43.447Z",
+      "expiresAt": 1798458943447
     }
   ]
 }
