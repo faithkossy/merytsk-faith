@@ -15309,9 +15309,13 @@
       "referredBy": "Nkechim",
       "passwordHash": "scrypt$ba487e9f1357d6e10c9ae42927918ac7$ec1a42f2f0c68c5eca0fdd837be063a7c974e11c0e1032426b2be4bfe4b20b853cec20d394111395c9d61533e001ac532bc090058d6a870f97a1d6d961fd6a58",
       "registrationTokenHash": "41e12310a76d6b7323213ac0a484e76504853962f66d6ebb12d404db83d37361",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-27T07:15:54.696Z",
-      "expiresAt": 1798442154696
+      "expiresAt": 1798442154696,
+      "selectedPackage": "creator",
+      "paymentId": "mt_1798355762138_716d19ea2d060516",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-27T07:16:04.282Z"
     }
   ]
 }
