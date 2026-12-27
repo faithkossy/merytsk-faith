@@ -16293,6 +16293,23 @@
       "paymentId": "mt_1798396375705_e74429f4f1e166d0",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T18:32:57.078Z"
+    },
+    {
+      "id": "b216a041-e555-4b06-b8ca-ca2fd12b807c",
+      "firstName": "Mavis",
+      "lastName": "Idemudia",
+      "fullName": "Mavis Idemudia",
+      "email": "idemudismarlo@gmail.com",
+      "phone": "+23409056308991",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mavoski",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d2435268d3492e7972a0e568aedcb186$53733a8dcad6ea2db98f540cde2079a8305c26cf50ac8f860a5674625e5377e17e188fa9ab1dfef1bfd33106a817b5c4583955934441e9c9c1ce210ad1c35df7",
+      "registrationTokenHash": "26fc1a984b2ef774b2a2701a8c060e032663fba87b10d6715627cc555cdfa959",
+      "status": "pending",
+      "createdAt": "2026-12-27T18:43:01.448Z",
+      "expiresAt": 1798483381448
     }
   ]
 }
