@@ -15801,10 +15801,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-27T11:55:43.447Z",
       "expiresAt": 1798458943447,
-      "selectedPackage": "master",
-      "paymentId": "mt_1798372908320_6ae7f99a93b471b3",
+      "selectedPackage": "creator",
+      "paymentId": "mt_1798372951080_c2058c7ab9f9f585",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-27T12:01:49.482Z"
+      "updatedAt": "2026-12-27T12:02:31.983Z"
     },
     {
       "id": "6548c4cb-3746-4f23-9473-b2b5410143cd",
