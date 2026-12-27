@@ -15152,6 +15152,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T05:57:58.965Z",
       "activatedAt": "2026-12-27T05:59:29.424Z"
+    },
+    {
+      "id": "a98bb508-1284-4377-ba8e-2a35a7286b7f",
+      "firstName": "Ikechukwu",
+      "lastName": "Isaac",
+      "fullName": "Ikechukwu Isaac",
+      "email": "tonnyisaackutey@gmail.com",
+      "phone": "+23407044944981",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Donikey",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b383a3bd49e25351a3473103b10275cd$e727e718e9df8b202b9e598f4855849aec31b5d406150e740e83ddd4c1772dbea1ab351daaf8371d0daf6314a8d197f39f4e00bc967de0bca8ce89bfca9d58fd",
+      "registrationTokenHash": "963cced33c533dea72b6539da80d5d79da1b11869ca4031daed54eda2d7a1d89",
+      "status": "pending",
+      "createdAt": "2026-12-27T06:13:36.887Z",
+      "expiresAt": 1798438416887
     }
   ]
 }
