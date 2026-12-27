@@ -15743,9 +15743,13 @@
       "referredBy": "Sammiiee",
       "passwordHash": "scrypt$855306ee57da3f778a6a2d4e2226ac44$32b4d97a430536e7ea4ad5942446cfbaddd1ac5e513682d9bc0846e1df63cc0cf39bd840456584737a0c3a7780a1fcec8690f3630c8a7deb85db631b905650ca",
       "registrationTokenHash": "26141a37b9f9191ede11915e515315615abe3dcbceaebd1d266db3eaeac1a096",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-27T11:41:18.940Z",
-      "expiresAt": 1798458078940
+      "expiresAt": 1798458078940,
+      "selectedPackage": "novice",
+      "paymentId": "mt_1798371705570_12cde2f043e7d08e",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-27T11:41:47.047Z"
     }
   ]
 }
