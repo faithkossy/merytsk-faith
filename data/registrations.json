@@ -16098,6 +16098,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T15:58:02.941Z",
       "activatedAt": "2026-12-27T15:59:02.560Z"
+    },
+    {
+      "id": "63eab819-e604-4a68-a8dc-7eee742cc136",
+      "firstName": "Kenechukwu",
+      "lastName": "Damian",
+      "fullName": "Kenechukwu Damian",
+      "email": "ezionwukenechukwu@gmail.com",
+      "phone": "+23407079646415",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "KENZY12",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a03a3e5f231ae01edd04d1a0b4aee038$8b984dd3fa0afa11954cdda051ad6476faf4f28bb045e5d8d19e9a43a5046c2f5ee69959853e31e945b33fab3f2d5ca831f05ac88312cba4a2ea0d5dce291ccb",
+      "registrationTokenHash": "ad0fcd5d299b4e00aa5f755c509a71cc9a93b49fe02065fd72dc0cfec970e3eb",
+      "status": "pending",
+      "createdAt": "2026-12-27T16:16:13.361Z",
+      "expiresAt": 1798474573361
     }
   ]
 }
