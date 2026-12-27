@@ -3039,6 +3039,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-27T11:12:34.558Z",
       "activatedAt": "2026-12-27T16:05:22.048Z"
+    },
+    {
+      "id": "mt_user_1798394284683_26647b9e5e9a",
+      "firstName": "Aisha",
+      "lastName": "Abdulfatah",
+      "fullName": "Aisha Abdulfatah",
+      "name": "Aisha Abdulfatah",
+      "email": "aishaabdulfatah57@gmail.com",
+      "phone": "+23409139979596",
+      "username": "Ayeesha",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9c10c0f9678a0fdfd0501f34826d2948$05e9d1ab7200b958512201a0786fd930112413011e24499810fa41560af51ba9fe3eb30782c29a2894c64c7a8ae96db71537f80fc93cf0746373df23633aa4d1",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798394049684_b8eb507d26126df6",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-27T17:53:27.630Z",
+      "activatedAt": "2026-12-27T17:58:04.683Z"
     }
   ]
 }
