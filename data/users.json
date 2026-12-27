@@ -2939,6 +2939,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-27T12:10:57.249Z",
       "activatedAt": "2026-12-27T12:13:01.287Z"
+    },
+    {
+      "id": "mt_user_1798375041476_009b3d49bc5e",
+      "firstName": "Desire",
+      "lastName": "Desire",
+      "fullName": "Desire Desire",
+      "name": "Desire Desire",
+      "email": "desire23@gmail.com",
+      "phone": "+23408065855563",
+      "username": "Desire2123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b4330619a07d625e571cbdf39134e4a7$bf5a095fe42e56a42cd73f13101ee6b74a80647d98ef7e2d6d617157d0a87a1372beac9834d9c752d2bbf1a679ec7ffa648f795fb6611f103b19e176fd00c885",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798373767571_e52c1a68759b502e",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-27T12:14:32.075Z",
+      "activatedAt": "2026-12-27T12:37:21.476Z"
     }
   ]
 }
