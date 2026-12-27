@@ -15316,6 +15316,23 @@
       "paymentId": "mt_1798355762138_716d19ea2d060516",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T07:16:04.282Z"
+    },
+    {
+      "id": "7a15ed95-480d-4c8d-95ee-644f2c41b5e6",
+      "firstName": "Ofou",
+      "lastName": "Precious",
+      "fullName": "Ofou Precious",
+      "email": "ofouprecious@gmail.com",
+      "phone": "+23409033011621",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ofouPrecio",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5d45e6222865b358c4249a2a31b7aeca$177fb315d39dabc30c5c78f3f1420886b04742562a6ca8b64d9ec78855041b29d49efb5aa0e9a6df88b830c07d1011df88c1645f5b1434a5ced59a8bbecb6b0a",
+      "registrationTokenHash": "3f40cacf4c581c150d58438d834638f11e39bbd96749416e89c69305a9aa1d03",
+      "status": "pending",
+      "createdAt": "2026-12-27T07:57:55.061Z",
+      "expiresAt": 1798444675061
     }
   ]
 }
