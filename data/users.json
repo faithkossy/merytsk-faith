@@ -3019,6 +3019,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-27T15:56:22.392Z",
       "activatedAt": "2026-12-27T15:59:02.560Z"
+    },
+    {
+      "id": "mt_user_1798387522048_ddafb00c36d4",
+      "firstName": "Aboi",
+      "lastName": "Flex",
+      "fullName": "Aboi Flex",
+      "name": "Aboi Flex",
+      "email": "ndukamunachi2009@gmail.com",
+      "phone": "+23407037224861",
+      "username": "Aboiflex",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f63fb9a0215f41b93e9ec2520884d8c0$dc7831d1903b70890014c1a2f2ba31f1c955e409ffbf99b3b5cd5bd5e53f00d05dccb829627ec89b620aa2589628e76b8fc627ca7965a81a18054b9029d92c77",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798387455757_f1734785d215d168",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-27T11:12:34.558Z",
+      "activatedAt": "2026-12-27T16:05:22.048Z"
     }
   ]
 }
