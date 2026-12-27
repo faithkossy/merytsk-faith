@@ -15729,6 +15729,23 @@
       "paymentId": "mt_1798371619518_e216fbef69163466",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T11:40:20.594Z"
+    },
+    {
+      "id": "1ce5bfa8-82ad-4216-b2ac-8021e865b8bb",
+      "firstName": "Charles",
+      "lastName": "Udechukwu",
+      "fullName": "Charles Udechukwu",
+      "email": "charlesudechukwu52@gmail.com",
+      "phone": "+23409167196461",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Charle4321",
+      "referredBy": "Sammiiee",
+      "passwordHash": "scrypt$855306ee57da3f778a6a2d4e2226ac44$32b4d97a430536e7ea4ad5942446cfbaddd1ac5e513682d9bc0846e1df63cc0cf39bd840456584737a0c3a7780a1fcec8690f3630c8a7deb85db631b905650ca",
+      "registrationTokenHash": "26141a37b9f9191ede11915e515315615abe3dcbceaebd1d266db3eaeac1a096",
+      "status": "pending",
+      "createdAt": "2026-12-27T11:41:18.940Z",
+      "expiresAt": 1798458078940
     }
   ]
 }
