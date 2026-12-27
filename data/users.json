@@ -2979,6 +2979,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-27T12:54:56.692Z",
       "activatedAt": "2026-12-27T13:00:42.820Z"
+    },
+    {
+      "id": "mt_user_1798378135056_523d65c74014",
+      "firstName": "Imumholen",
+      "lastName": "Esther",
+      "fullName": "Imumholen Esther",
+      "name": "Imumholen Esther",
+      "email": "goodluckvoltage03@gmail.com",
+      "phone": "+23407050307739",
+      "username": "Gkwyzzy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e7ba57a6f9b2267f0800335e877bcc5e$eca57d11f7e0c73458f494b20ec6f774fbee56730fa065efaa956424e06235dbd23a2464831dc60d05059784e7975439bff5d55bffeae4542f6f7fb5da760411",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798377830869_cf2e8c4b7f7277d7",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-27T13:23:32.430Z",
+      "activatedAt": "2026-12-27T13:28:55.056Z"
     }
   ]
 }
