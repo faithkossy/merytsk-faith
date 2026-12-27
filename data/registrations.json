@@ -16450,6 +16450,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T20:20:30.760Z",
       "expiresAt": 1798489230760
+    },
+    {
+      "id": "6acad971-b2d2-4d3d-9dc5-77f75b4fdb33",
+      "firstName": "Prevailar",
+      "lastName": "Oluomachi",
+      "fullName": "Prevailar Oluomachi",
+      "email": "prevailaro@gmail.com",
+      "phone": "+23408038444313",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "beauty",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e55fd94d17efb6feb765a839babfa88c$b099402579651bac740a0670069569e520d7642bbb6690aebe7bc272ffc8b60b00500417cdae9c30adf606c2e91428ec0227da2672f0d8b25152f40a85d9f8b7",
+      "registrationTokenHash": "d78aa6b961cc9dbfa459e3965db7ee7e61deeade8aa93f08fb4d467532229c75",
+      "status": "pending",
+      "createdAt": "2026-12-27T20:23:13.385Z",
+      "expiresAt": 1798489393385
     }
   ]
 }
