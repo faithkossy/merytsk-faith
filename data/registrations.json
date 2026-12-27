@@ -15969,6 +15969,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T12:57:21.556Z",
       "expiresAt": 1798462641556
+    },
+    {
+      "id": "0d456aa2-37ac-421f-9475-61fea5271dcf",
+      "firstName": "Imumholen",
+      "lastName": "Esther",
+      "fullName": "Imumholen Esther",
+      "email": "goodluckvoltage03@gmail.com",
+      "phone": "+23407050307739",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gkwyzzy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e7ba57a6f9b2267f0800335e877bcc5e$eca57d11f7e0c73458f494b20ec6f774fbee56730fa065efaa956424e06235dbd23a2464831dc60d05059784e7975439bff5d55bffeae4542f6f7fb5da760411",
+      "registrationTokenHash": "b59ad4245733e9c364d050a59c7fe32fc97e699a77e1e0f67ff1a8f34ec7e6a9",
+      "status": "pending",
+      "createdAt": "2026-12-27T13:23:32.430Z",
+      "expiresAt": 1798464212430
     }
   ]
 }
