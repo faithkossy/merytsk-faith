@@ -15409,6 +15409,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T08:49:41.541Z",
       "expiresAt": 1798447781541
+    },
+    {
+      "id": "65002077-8cd4-49de-9792-44436ed6e94d",
+      "firstName": "Aleem",
+      "lastName": "Odunayo",
+      "fullName": "Aleem Odunayo",
+      "email": "sikirumodinatu@gmail.com",
+      "phone": "+23409049290008",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "aleem",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b0f198c28eae8052c1bb73d957874b25$0074ac0c242c59eff60fe68284c7d40b9f766bf80eebf440e7a89ab14096524278f303b7c660af4c168e9ac4d3230955f93073c2f1de04addb66450428a93744",
+      "registrationTokenHash": "b49ae279cc7130607a5f2b9d00401d198176c5ff21f823bb004b7b5e1fdd4c1d",
+      "status": "pending",
+      "createdAt": "2026-12-27T08:49:56.509Z",
+      "expiresAt": 1798447796509
     }
   ]
 }
