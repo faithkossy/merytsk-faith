@@ -3079,6 +3079,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-27T18:54:35.981Z",
       "activatedAt": "2026-12-27T18:59:15.490Z"
+    },
+    {
+      "id": "mt_user_1798403760734_0366fc6b57a4",
+      "firstName": "Odunola",
+      "lastName": "Rukayat",
+      "fullName": "Odunola Rukayat",
+      "name": "Odunola Rukayat",
+      "email": "odun7208@gmail.com",
+      "phone": "+23408167175286",
+      "username": "odunola816",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$dc181963d8b5657eb1c717b0d21585f2$8e2fc4b85797f184eec4de0cb594aa267ff696b995991d756f09de760d5daa0b91d006bf90c04b9eac4ecb50c8d1d07255d0ba02d593d41afbb5ce5c16a5861f",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798403504830_7f7bfea688766923",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-27T20:31:24.346Z",
+      "activatedAt": "2026-12-27T20:36:00.734Z"
     }
   ]
 }
