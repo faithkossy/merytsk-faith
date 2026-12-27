@@ -15467,10 +15467,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-27T12:17:42.212Z"
+        },
+        {
+          "id": "earn_recommendation_1798374625268_q4o01bd2u9",
+          "reference": "recommendation_2026-12-27_2026-12-27-product-56-149",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-27T12:30:28.130Z"
         }
       ],
-      "total": 1090,
-      "updatedAt": "2026-12-27T12:17:42.212Z"
+      "total": 2140,
+      "updatedAt": "2026-12-27T12:30:28.130Z"
     }
   }
 }
