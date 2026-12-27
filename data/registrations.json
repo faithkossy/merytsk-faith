@@ -15236,6 +15236,23 @@
       "paymentId": "mt_1798353972602_4599b5d7c6dd608c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T06:46:13.951Z"
+    },
+    {
+      "id": "3a02cb5d-b377-4367-a3ff-3a8bc8f853f7",
+      "firstName": "Blessing",
+      "lastName": "Mafans",
+      "fullName": "Blessing Mafans",
+      "email": "blessingmafans1009@gmial.com",
+      "phone": "+23408100967656",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "blessing",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$52aafb96b0b3b7eaf1df7670159fe6ba$05f5c2e5083787f61b24bd5623b7fca19d04f33e46fc9ad86906e3880dbf8d798723ec506334499bcb5aa4058ebcda203532011b79f18d007db771a40a76e30a",
+      "registrationTokenHash": "2a06aa0b248a4191b978254490b1b0743dcaf3909b26b97849b907f4d3d8550a",
+      "status": "pending",
+      "createdAt": "2026-12-27T06:56:47.368Z",
+      "expiresAt": 1798441007368
     }
   ]
 }
