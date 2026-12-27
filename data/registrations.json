@@ -15358,6 +15358,23 @@
       "paymentId": "mt_1798358755137_20b969e77d4df8b8",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T08:05:56.356Z"
+    },
+    {
+      "id": "68abe2eb-dddd-4fa3-bea2-826bd94e4768",
+      "firstName": "Aishat",
+      "lastName": "Danladi",
+      "fullName": "Aishat Danladi",
+      "email": "aishatdanladi566@gmail.com",
+      "phone": "+23409077134567",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "princess",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$b5065b5b82192ace0eb7ebb401c2d840$e625bba234d45a9c0cfb5f2de94956f11be638d42f45b8bdcbfecfcd49c0e46416a2c17c556528a0618b98e41b5b6e748eaf40ee006d69e4f46c98b053baacbe",
+      "registrationTokenHash": "8737ba64ae4198ac00e40b9150b1e7de86265283a2855b3a7e3940baadd56c66",
+      "status": "pending",
+      "createdAt": "2026-12-27T08:39:44.882Z",
+      "expiresAt": 1798447184882
     }
   ]
 }
