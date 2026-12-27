@@ -2899,6 +2899,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-27T11:36:05.911Z",
       "activatedAt": "2026-12-27T11:37:31.823Z"
+    },
+    {
+      "id": "mt_user_1798373445227_b92581694881",
+      "firstName": "Lawrence",
+      "lastName": "Lawrence",
+      "fullName": "Lawrence Lawrence",
+      "name": "Lawrence Lawrence",
+      "email": "koredelwrnc@gmail.com",
+      "phone": "+23409132547056",
+      "username": "busy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8eccddfa26d0498f2562364ad352e23f$1478a1f9123b7de937671fac0c944d62ed3b586a0936fa5544e9493e2ce09adf3121f9bee64e01630117056ffdcdee2f18bf1e8913127fdbd6412057e77b91de",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1798372951080_c2058c7ab9f9f585",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-27T11:55:43.447Z",
+      "activatedAt": "2026-12-27T12:10:45.227Z"
     }
   ]
 }
