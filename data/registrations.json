@@ -15951,6 +15951,23 @@
       "paymentId": "mt_1798376103628_63da6f6bcb4f537b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T12:55:05.072Z"
+    },
+    {
+      "id": "afcb603e-d65f-427a-9c18-70ae779b7d4b",
+      "firstName": "Uloma",
+      "lastName": "Josephine",
+      "fullName": "Uloma Josephine",
+      "email": "ulomajosphine32@gmail.com",
+      "phone": "+23408130965922",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Josephine",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f0a825545182865ae79e43ca353dc5e1$b98b1730b2d8c9a3f327860600003ba0bbc24953ef7ef15c17da99b29ce06ab423d9947cd211fd11e568ed36ea105bd959ab7ddf7e6364ff65b0358931bcdb76",
+      "registrationTokenHash": "cbae31ed81811402144505c4500f87adefd79e3b37da31e691308725cf328eaa",
+      "status": "pending",
+      "createdAt": "2026-12-27T12:57:21.556Z",
+      "expiresAt": 1798462641556
     }
   ]
 }
