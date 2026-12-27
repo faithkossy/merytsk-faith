@@ -2859,6 +2859,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-27T10:09:41.206Z",
       "activatedAt": "2026-12-27T10:14:51.146Z"
+    },
+    {
+      "id": "mt_user_1798369940041_e2228673c736",
+      "firstName": "Presh",
+      "lastName": "Nneamaka",
+      "fullName": "Presh Nneamaka",
+      "name": "Presh Nneamaka",
+      "email": "precious567@gmail.com",
+      "phone": "+23408055221476",
+      "username": "Nneamaka32",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$11560cee530c2dfb56609189367530fb$450efd3009f50c3dfe1449a2b59b614095553e0dc561f8e0692847fd4248c825b9247934a0bd50c1d0e1ff5a5da43f18823d11de8ac3c5938f1ea8923a3736c4",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1798369580769_258530e5b3896a7a",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-27T11:05:36.817Z",
+      "activatedAt": "2026-12-27T11:12:20.041Z"
     }
   ]
 }
