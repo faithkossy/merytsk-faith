@@ -22146,6 +22146,36 @@
       "createdAt": "2026-12-27T12:40:21.412Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-27T13:10:21.000Z"
+    },
+    {
+      "id": "mt_1798376103628_63da6f6bcb4f537b",
+      "registrationId": "f7f5ba67-21a8-4f80-8628-f1f3041c7cac",
+      "reference": "mt_1798376103629_4ce9df6319",
+      "customerName": "Edet Akpan",
+      "firstName": "Edet",
+      "lastName": "Akpan",
+      "email": "idarathompson75@gmail.com",
+      "phone": "+23407018605931",
+      "username": "Favour258",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7fe894d4aaa249b4cfda0a89da8ae120$7682cba0f242e4711839e6088d0f1d54a0b72bd90ea99866754d21613b920e19a8a57c25e9fd6a6fb91525a5f23ba5c5a67b41e7de6f1e30a8a680f9934a1f5b",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2739751974",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "9b6b5e465a5a95e1ef1ea1b7c1bf4b5d5fe404921ed8321b6f10c44cd1cf43fb",
+      "activation": true,
+      "createdAt": "2026-12-27T12:55:05.072Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-27T13:25:04.000Z"
     }
   ]
 }
