@@ -15253,6 +15253,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T06:56:47.368Z",
       "expiresAt": 1798441007368
+    },
+    {
+      "id": "5aafe903-069d-4664-97df-b18eb2c2fe7d",
+      "firstName": "Joy",
+      "lastName": "Adaugo",
+      "fullName": "Joy Adaugo",
+      "email": "joyceadaugo09@gmail.com",
+      "phone": "+23408165687750",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Purity28",
+      "referredBy": "",
+      "passwordHash": "scrypt$c74985cb72582c81216962bbea96b655$21df064ef6bc1e5db2d0c2a53de4b1b4fc9e853727f27af333b4676485cc408f6dc2b41d220b3f3f280cf713300804dfabdc2127b294d8fbe82e084617cb8133",
+      "registrationTokenHash": "60be662140168599db6672d401c566b2f000c60047404f9dab3b0b40c8b4f379",
+      "status": "pending",
+      "createdAt": "2026-12-27T07:00:12.001Z",
+      "expiresAt": 1798441212001
     }
   ]
 }
