@@ -16471,6 +16471,23 @@
       "status": "pending",
       "createdAt": "2026-12-27T20:23:13.385Z",
       "expiresAt": 1798489393385
+    },
+    {
+      "id": "53274e46-7d36-43d0-8157-6b361034b32e",
+      "firstName": "Odunola",
+      "lastName": "Rukayat",
+      "fullName": "Odunola Rukayat",
+      "email": "odun7208@gmail.com",
+      "phone": "+23408167175286",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "odunola816",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$dc181963d8b5657eb1c717b0d21585f2$8e2fc4b85797f184eec4de0cb594aa267ff696b995991d756f09de760d5daa0b91d006bf90c04b9eac4ecb50c8d1d07255d0ba02d593d41afbb5ce5c16a5861f",
+      "registrationTokenHash": "f17523e71563e34cd684039e324e0eb558b8db0b01159764b2e32d45cc238357",
+      "status": "pending",
+      "createdAt": "2026-12-27T20:31:24.346Z",
+      "expiresAt": 1798489884346
     }
   ]
 }
