@@ -2799,6 +2799,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-27T05:19:38.943Z",
       "activatedAt": "2026-12-27T05:22:11.336Z"
+    },
+    {
+      "id": "mt_user_1798351169424_97ddc468db93",
+      "firstName": "Joy",
+      "lastName": "Ogege",
+      "fullName": "Joy Ogege",
+      "name": "Joy Ogege",
+      "email": "gloryogege@gmail.com",
+      "phone": "+23407035214118",
+      "username": "Ogegejoy12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$63014f7e61ec8d5d26299395fabd5042$88541b83b4f2c0fab90fd34c45542916d7746687bad4c172777d0c71e819abb27e67122d44c4d9337ab707396b913ac0a0561a55f19a546e2fa56683dbdff2e9",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798351077459_86b0a5396a2e189d",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-27T05:57:03.079Z",
+      "activatedAt": "2026-12-27T05:59:29.424Z"
     }
   ]
 }
