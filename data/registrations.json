@@ -15708,6 +15708,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T11:36:24.816Z",
       "activatedAt": "2026-12-27T11:37:31.823Z"
+    },
+    {
+      "id": "393e013e-6e2d-4883-885f-f3d5f616fbdc",
+      "firstName": "Okperi",
+      "lastName": "Chukwuemeka",
+      "fullName": "Okperi Chukwuemeka",
+      "email": "okperichukwuemeka@gmail.com",
+      "phone": "+23407070435582",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "jeffdc001",
+      "referredBy": "Sammiiee",
+      "passwordHash": "scrypt$75c39f72865637d58aad5a3e40668f42$c5188f216b5882ae67fec7edff1bcdeaedbe099feeddf095c8940f4bdeae6c8a44ac1408598ca1cd6826883bc8713f58b9fc04b92807e5cb41090a98580212c9",
+      "registrationTokenHash": "fa6d65fd833a2db5778138bdf854467ebced9ee6f0bd04f515af4a876cb7342a",
+      "status": "pending",
+      "createdAt": "2026-12-27T11:40:00.509Z",
+      "expiresAt": 1798458000509
     }
   ]
 }
