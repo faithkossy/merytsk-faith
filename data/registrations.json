@@ -15082,6 +15082,23 @@
       "paymentId": "mt_1798327869373_9824a164fbdb15af",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-26T23:31:10.702Z"
+    },
+    {
+      "id": "5f8a748d-8f3d-4b47-87db-1b4c17da389d",
+      "firstName": "Charles",
+      "lastName": "Udo",
+      "fullName": "Charles Udo",
+      "email": "charlesdlight@gmail.com",
+      "phone": "+23409023194076",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Charles",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$9f6b2db277f6c4c986c2a134df60222e$fbf1270a1cc9ecb6ad57f650e6004b0ad5c0761b08f1e282d6f48560882891f3f6fc4ce5932e3ba0331df6c157cd6e0dfde397753d3f11490a0a0576fdb505c2",
+      "registrationTokenHash": "9a1d8f466067a5caca61f4ca659086632747eb89251a4ca09d72be8a0261ee34",
+      "status": "pending",
+      "createdAt": "2026-12-27T02:03:39.455Z",
+      "expiresAt": 1798423419455
     }
   ]
 }
