@@ -16191,6 +16191,23 @@
       "paymentId": "mt_1798390839599_0b99a54b7cde21f8",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T17:00:40.949Z"
+    },
+    {
+      "id": "ed264332-ac0c-44d7-8a52-f91792f1fdf7",
+      "firstName": "Madu",
+      "lastName": "Vivian",
+      "fullName": "Madu Vivian",
+      "email": "okievivian423@gmail.com",
+      "phone": "+23408108693504",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Vivian",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$1a8b26a6d104db32360c6cdb75e8665b$dfb07bf3212f18fec6837e09083ebe68fbec4498ef3861cebe948435161b37f62cc8c76c0ef64bfcfb606514b432ab22c2ff473a6f03da6ab05c600f3642c717",
+      "registrationTokenHash": "82332b0b340ce8b05081ee2dc26b12b7fb6f27ddd862864a684456d7fea934c3",
+      "status": "pending",
+      "createdAt": "2026-12-27T17:09:12.765Z",
+      "expiresAt": 1798477752765
     }
   ]
 }
