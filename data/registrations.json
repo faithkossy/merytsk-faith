@@ -16378,6 +16378,23 @@
       "paymentId": "mt_1798397918569_aa366eb04e90e859",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T18:58:40.225Z"
+    },
+    {
+      "id": "ad85710a-7300-4521-a858-e69f4bf70843",
+      "firstName": "OSIOBE",
+      "lastName": "CHARITY",
+      "fullName": "OSIOBE CHARITY",
+      "email": "mercyoberuruata@gmail.com",
+      "phone": "+23409031395170",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Fluffy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$f6e0c6f9e99620e1227efd2e1e1c18d4$0eee603e4760b9c58b1980d3a2f4d53015fdd891bd4f77af0294c6e282389d80e25b28c037568c25ca70ddd889a8b1bd19e6baf2328fa96dca9321a4136b1954",
+      "registrationTokenHash": "66825f90bd3ca59c1f093acdacd8a7fb8a0648f0e358015107614d3f9fc5cdb6",
+      "status": "pending",
+      "createdAt": "2026-12-27T18:59:53.918Z",
+      "expiresAt": 1798484393918
     }
   ]
 }
