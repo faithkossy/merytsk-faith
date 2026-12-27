@@ -16251,6 +16251,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T17:54:10.923Z",
       "activatedAt": "2026-12-27T17:58:04.683Z"
+    },
+    {
+      "id": "6f22fc9d-bdbd-4793-894e-6447356113b6",
+      "firstName": "Kelvin",
+      "lastName": "Lawrence",
+      "fullName": "Kelvin Lawrence",
+      "email": "j45202690@gmail.com",
+      "phone": "+23409132547056",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kelvin",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5c016b24a0ed6dbb6f1653bae0d3fe9a$e5497c31ba0c3dae9a31282609d0cab083c19d49d2544df4a82118a6256463661eaf1979cc9b38bdd6a02aaf2d3576ceae8cb9f0683979f9496804fe03ebf504",
+      "registrationTokenHash": "c8c9bc8fb66a40bc97a92bed239eef87c289d72a47c00cd23eefab66b454cba7",
+      "status": "pending",
+      "createdAt": "2026-12-27T18:09:09.815Z",
+      "expiresAt": 1798481349815
     }
   ]
 }
