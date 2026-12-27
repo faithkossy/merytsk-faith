@@ -2959,6 +2959,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-27T12:14:32.075Z",
       "activatedAt": "2026-12-27T12:37:21.476Z"
+    },
+    {
+      "id": "mt_user_1798376442820_7173c9d08f17",
+      "firstName": "Edet",
+      "lastName": "Akpan",
+      "fullName": "Edet Akpan",
+      "name": "Edet Akpan",
+      "email": "idarathompson75@gmail.com",
+      "phone": "+23407018605931",
+      "username": "Favour258",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7fe894d4aaa249b4cfda0a89da8ae120$7682cba0f242e4711839e6088d0f1d54a0b72bd90ea99866754d21613b920e19a8a57c25e9fd6a6fb91525a5f23ba5c5a67b41e7de6f1e30a8a680f9934a1f5b",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798376103628_63da6f6bcb4f537b",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-27T12:54:56.692Z",
+      "activatedAt": "2026-12-27T13:00:42.820Z"
     }
   ]
 }
