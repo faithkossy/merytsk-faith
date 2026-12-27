@@ -16011,6 +16011,23 @@
       "paymentId": "mt_1798377967625_a3b61eeafdc6a328",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T13:26:08.988Z"
+    },
+    {
+      "id": "6ab8bf62-b681-4bc0-b076-5f80f9ec95a1",
+      "firstName": "osas",
+      "lastName": "Samuel",
+      "fullName": "osas Samuel",
+      "email": "samuelosas473@gmail.com",
+      "phone": "+23408155152146",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "smee",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$83b555e4f45453c9625d3500249951df$32f1ff589546882ff77b10bce5fc48e16586ba7a511098d8cbd9a97aa1b82ee9e2ff4e6a22bdfba66498dd1155ba7f79ecdc78e8ddd2303eb048bf6ceea54797",
+      "registrationTokenHash": "5aeeb0949b69faa42df59165b3860eca7fcdb138569cce9aa8fa5bbdc5702068",
+      "status": "pending",
+      "createdAt": "2026-12-27T13:27:45.615Z",
+      "expiresAt": 1798464465615
     }
   ]
 }
