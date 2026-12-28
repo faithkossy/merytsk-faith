@@ -16531,6 +16531,23 @@
       "status": "pending",
       "createdAt": "2026-12-28T05:10:15.255Z",
       "expiresAt": 1798521015255
+    },
+    {
+      "id": "f1d19114-f25a-4757-836b-526500fab86d",
+      "firstName": "AMARACHI",
+      "lastName": "RICHARD",
+      "fullName": "AMARACHI RICHARD",
+      "email": "amarachirichard40@gmail.com",
+      "phone": "+23408124303919",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "aminwa",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4cf514c18ffdde0f16ee2e0364586cef$3c1d61fbfc9dcc135ed1089a05d0bb3f423bdac99590c488c362aff79e97459d3f6cc6f77e563e7584e0c97d3fa8c81cceadbd2bd63ba7e0489e88f846f12d1a",
+      "registrationTokenHash": "d3f00648772338985d307b70145c8bfc7f323822579ff38e8aa5f0edbafe5188",
+      "status": "pending",
+      "createdAt": "2026-12-28T07:32:14.222Z",
+      "expiresAt": 1798529534222
     }
   ]
 }
