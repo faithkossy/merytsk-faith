@@ -22938,6 +22938,36 @@
       "createdAt": "2026-12-27T20:44:39.524Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-27T21:14:39.000Z"
+    },
+    {
+      "id": "mt_1798454561480_05f81743d28942a8",
+      "registrationId": "0c164b05-41d7-495c-8c67-34922342cc03",
+      "reference": "mt_1798454561480_ce06e8290c",
+      "customerName": "Destiny Izidor",
+      "firstName": "Destiny",
+      "lastName": "Izidor",
+      "email": "destinychibuzorizidor@gmail.com",
+      "phone": "+23409161974912",
+      "username": "Chibu123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$886f0d563fa41cdaa2d22b97483ae0d1$fc44bc69b51707b7bb55acfd6591180f055df25d2612f93a4ba98731897c1a8d220a03996815d2c28e5e7cd06d220ebaa25256011546039854c86dfd26596896",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1213739318",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "11b8613b7102790bc88b7d080e4272973de3b7fd4ef6dee0c92a4f17c239a0e8",
+      "activation": true,
+      "createdAt": "2026-12-28T10:42:44.484Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-28T11:12:44.000Z"
     }
   ]
 }
