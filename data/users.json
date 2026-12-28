@@ -3119,6 +3119,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-28T11:12:02.624Z",
       "activatedAt": "2026-12-28T11:20:19.921Z"
+    },
+    {
+      "id": "mt_user_1798462464641_e212ba2c1dbf",
+      "firstName": "Destiny",
+      "lastName": "Izidor",
+      "fullName": "Destiny Izidor",
+      "name": "Destiny Izidor",
+      "email": "destinychibuzorizidor@gmail.com",
+      "phone": "+23409161974912",
+      "username": "Chibu123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$886f0d563fa41cdaa2d22b97483ae0d1$fc44bc69b51707b7bb55acfd6591180f055df25d2612f93a4ba98731897c1a8d220a03996815d2c28e5e7cd06d220ebaa25256011546039854c86dfd26596896",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798462373471_a09a83a3072bbb69",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-28T10:42:32.234Z",
+      "activatedAt": "2026-12-28T12:54:24.641Z"
     }
   ]
 }
