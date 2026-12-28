@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-27T23:29:13.935Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T23:29:14.109Z",
   "source": "dummyjson",
   "tasks": [
     {
-      "id": "2026-12-28-product-18-108",
+      "id": "2026-12-29-product-24-132",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Cat Food",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/cat-food/thumbnail.webp",
+        "name": "Fish Steak",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "iPhone 12 Silicone Case with MagSafe Plum",
-        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/thumbnail.webp",
+        "name": "Samsung Galaxy S8",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-28-product-91-175",
+      "id": "2026-12-29-product-91-85",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
@@ -30,104 +30,104 @@
         "emoji": "📦"
       },
       "productB": {
-        "name": "White Faux Leather Backpack",
-        "image": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/thumbnail.webp",
+        "name": "Man Plaid Shirt",
+        "image": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-28-product-186-155",
+      "id": "2026-12-29-product-11-138",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Calvin Klein Heel Shoes",
-        "image": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/thumbnail.webp",
+        "name": "Annibale Colombo Bed",
+        "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Classic Sun Glasses",
-        "image": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/thumbnail.webp",
+        "name": "Baseball Ball",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-28-product-59-77",
+      "id": "2026-12-29-product-137-103",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Glass",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/thumbnail.webp",
+        "name": "American Football",
+        "image": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Yellow Peeler",
-        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/thumbnail.webp",
+        "name": "Apple HomePod Mini Cosmic Grey",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-28-product-30-181",
+      "id": "2026-12-29-product-192-120",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Kiwi",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/kiwi/thumbnail.webp",
+        "name": "Rolex Datejust Women",
+        "image": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Marni Red & Black Suit",
-        "image": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/thumbnail.webp",
+        "name": "Vaseline Men Body and Face Lotion",
+        "image": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-28-product-10-20",
+      "id": "2026-12-29-product-35-135",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Gucci Bloom Eau de",
-        "image": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp",
+        "name": "Potatoes",
+        "image": "https://cdn.dummyjson.com/product-images/groceries/potatoes/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Cooking Oil",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/thumbnail.webp",
+        "name": "Vivo V9",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-28-product-88-84",
+      "id": "2026-12-29-product-63-127",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Nike Air Jordan 1 Red And Black",
-        "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp",
+        "name": "Kitchen Sieve",
+        "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Gigabyte Aorus Men Tshirt",
-        "image": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/thumbnail.webp",
+        "name": "Oppo K1",
+        "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/thumbnail.webp",
         "emoji": "📦"
       }
     },
     {
-      "id": "2026-12-28-product-17-109",
+      "id": "2026-12-29-product-99-100",
       "title": "Which product would you choose?",
       "amount": 1050,
       "active": true,
       "productA": {
-        "name": "Beef Steak",
-        "image": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/thumbnail.webp",
+        "name": "Amazon Echo Plus",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/thumbnail.webp",
         "emoji": "📦"
       },
       "productB": {
-        "name": "Monopod",
-        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/thumbnail.webp",
+        "name": "Apple Airpods",
+        "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp",
         "emoji": "📦"
       }
     }
