@@ -16023,10 +16023,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-28T10:17:00.069Z"
+        },
+        {
+          "id": "earn_upload_1798453039431_rhfaerlkny",
+          "reference": "upload_2026-12-28_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-28T10:17:20.353Z"
         }
       ],
-      "total": 36180,
-      "updatedAt": "2026-12-28T10:17:00.069Z"
+      "total": 37270,
+      "updatedAt": "2026-12-28T10:17:20.353Z"
     },
     "mt_user_1798318818354_5ed28e97987f": {
       "transactions": [
