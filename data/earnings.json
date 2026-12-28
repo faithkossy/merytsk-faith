@@ -16809,6 +16809,20 @@
       ],
       "total": 2180,
       "updatedAt": "2026-12-28T07:32:44.383Z"
+    },
+    "mt_user_1798456819921_ebca3d1c8cd3": {
+      "transactions": [
+        {
+          "id": "earn_recommendation_1798458141394_sujcnrqezy",
+          "reference": "recommendation_2026-12-28_2026-12-28-product-59-77",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-28T11:42:26.297Z"
+        }
+      ],
+      "total": 1050,
+      "updatedAt": "2026-12-28T11:42:26.297Z"
     }
   }
 }
