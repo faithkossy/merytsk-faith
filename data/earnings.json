@@ -14749,10 +14749,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-27T00:20:25.474Z"
+        },
+        {
+          "id": "earn_upload_1798450383388_oaql4demi4",
+          "reference": "upload_2026-12-28_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-28T09:33:32.381Z"
         }
       ],
-      "total": 6540,
-      "updatedAt": "2026-12-27T00:20:25.474Z"
+      "total": 7630,
+      "updatedAt": "2026-12-28T09:33:32.381Z"
     },
     "mt_user_1798135742358_2f8129da6c44": {
       "transactions": [
