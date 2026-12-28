@@ -16647,6 +16647,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-28T11:13:24.128Z",
       "activatedAt": "2026-12-28T11:20:19.921Z"
+    },
+    {
+      "id": "2d67506b-073a-4dc4-85b6-566c492fd4b6",
+      "firstName": "Wisdom",
+      "lastName": "Etaponobase",
+      "fullName": "Wisdom Etaponobase",
+      "email": "wisdomnasoso5@gmail.com",
+      "phone": "+23409134198516",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nasoso",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$8ac4423391266b23755172e0cd34e4bc$8f0e930e6f9c32ea39005521597299fda2f6b43efb0a1dfc758620fb64ea5db402e5af18a2b8ac2af60e9482262d87f2e6a95414e0b88c7134d33da493e24c42",
+      "registrationTokenHash": "a59947105bfd96a90636e2efc1e66959fce9eb2de6f4e49be69ab71ad1e69f09",
+      "status": "pending",
+      "createdAt": "2026-12-28T16:18:33.198Z",
+      "expiresAt": 1798561113198
     }
   ]
 }
