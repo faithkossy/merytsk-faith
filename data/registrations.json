@@ -16514,6 +16514,23 @@
       "paymentId": "mt_1798404278512_7050e69addc8af8e",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-27T20:44:39.524Z"
+    },
+    {
+      "id": "3e9221a1-3772-4a3b-98d4-1faa61206c88",
+      "firstName": "Samuel",
+      "lastName": "Augustus",
+      "fullName": "Samuel Augustus",
+      "email": "maminawaji@gmail.com",
+      "phone": "+23409135079994",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Samuel001",
+      "referredBy": "Maminawaji",
+      "passwordHash": "scrypt$f491382487f296e683d0e1ee9d39d108$019fadb605d2e85d8be25078952431af43d87163bdc8c565f223fbea28a3613a2d2547235d172b1aa37ac55d96b888d140bffe346079720b87c36b9f030eff38",
+      "registrationTokenHash": "70a68ea63dcbf4effb9e99019827ef31bae5e4f146507128e0278ab6d483d113",
+      "status": "pending",
+      "createdAt": "2026-12-28T05:10:15.255Z",
+      "expiresAt": 1798521015255
     }
   ]
 }
