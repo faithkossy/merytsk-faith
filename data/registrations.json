@@ -16548,6 +16548,23 @@
       "status": "pending",
       "createdAt": "2026-12-28T07:32:14.222Z",
       "expiresAt": 1798529534222
+    },
+    {
+      "id": "17b15232-ae67-49a2-97a3-b9d19cf7830d",
+      "firstName": "Ikwor",
+      "lastName": "Victor",
+      "fullName": "Ikwor Victor",
+      "email": "ikworvictor072@gmail.com",
+      "phone": "+23407040741202",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "pavik12",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$d3262f25d037f6f56beced60b49e7792$2a317e4ad909485c730ccbb8a033c4137799387835fee9a550a2ebea4c5abd22803b46c03a85866f0a8b7e3192473e600f43d7d7c25e138d73a65dae7c0ea51f",
+      "registrationTokenHash": "e8712e10d2bca6875fcbe177f68c08f37d6aa438e86b8e5657d5dc1154060be9",
+      "status": "pending",
+      "createdAt": "2026-12-28T07:37:18.928Z",
+      "expiresAt": 1798529838928
     }
   ]
 }
