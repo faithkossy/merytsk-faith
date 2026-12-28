@@ -16603,6 +16603,23 @@
       "paymentId": "mt_1798454561480_05f81743d28942a8",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-28T10:42:44.484Z"
+    },
+    {
+      "id": "476090aa-b148-418e-8051-f0b150c3873c",
+      "firstName": "Godfrey",
+      "lastName": "Michael",
+      "fullName": "Godfrey Michael",
+      "email": "123godfrey4567michael789@gmail.com",
+      "phone": "+23423470846015",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Godfrey",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ada1f3debc90e0281fcf717de704eab6$679cac83ad7aac7b2357e0edde2c45121083b9a80bbcd118d296a99f2226b84bedda4061c6c48fcb25ed9a15320cf3217eb749a7c838bbeef59f563bfefa16b7",
+      "registrationTokenHash": "b2423903a1d9a7ed94d74c5991eef57d7419b0113953b06f3a979103780fc325",
+      "status": "pending",
+      "createdAt": "2026-12-28T10:49:21.390Z",
+      "expiresAt": 1798541361390
     }
   ]
 }
