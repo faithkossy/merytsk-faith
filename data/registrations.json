@@ -16565,6 +16565,23 @@
       "status": "pending",
       "createdAt": "2026-12-28T07:37:18.928Z",
       "expiresAt": 1798529838928
+    },
+    {
+      "id": "856a2884-584d-49c5-b8ad-a77498d10d97",
+      "firstName": "Uche",
+      "lastName": "Uzoigwe",
+      "fullName": "Uche Uzoigwe",
+      "email": "chinasauche68@gmail.com",
+      "phone": "+23409165128425",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Henry",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$7664c4b716e19a094e2be33841ffc126$9926ed0f4eff8a1a31bdc11a31ffc6e6d155b4bb172df71d1dffd20965935a023f6eff4d152d09b9019e059121fc7830b72c16183b54c242b2cc9e1c3f03120f",
+      "registrationTokenHash": "9c559399ea460766aac14035d6d40dad380d4546972e1e7101c44294e96a713d",
+      "status": "pending",
+      "createdAt": "2026-12-28T09:23:55.758Z",
+      "expiresAt": 1798536235758
     }
   ]
 }
