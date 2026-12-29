@@ -23197,6 +23197,36 @@
       "createdAt": "2026-12-29T11:03:35.120Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-29T11:33:34.000Z"
+    },
+    {
+      "id": "mt_1798561469837_89c1d9ebf8400361",
+      "registrationId": "3c16e797-a533-42ac-8704-fcb792e910e0",
+      "reference": "mt_1798561469837_071723adc7",
+      "customerName": "Miracle Nelson",
+      "firstName": "Miracle",
+      "lastName": "Nelson",
+      "email": "nelsontrisha366@gmail.com",
+      "phone": "+23409037450357",
+      "username": "purity",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cba4d2767f24d5a6bac631610b0e2fc7$857b412bb1b529e7a73d108896755a6f247f4d5b3169bde1bd8c36d54c8d5788b268b47590fd78cc658c3b3fdc232239d63ac823777b446883c383668c396dd7",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2948431018",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "fee70e464fd084a8daf0bcc852645c98b2409a6fe2bf41a9893e2d3732d17093",
+      "activation": true,
+      "createdAt": "2026-12-29T16:24:31.273Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-29T16:54:31.000Z"
     }
   ]
 }
