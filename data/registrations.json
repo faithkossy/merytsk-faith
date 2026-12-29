@@ -16668,6 +16668,23 @@
       "paymentId": "mt_1798474755230_216f93ad054e81c7",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-28T16:19:16.661Z"
+    },
+    {
+      "id": "a278be41-bf60-4231-af3a-d1fd6a1939cd",
+      "firstName": "Okafor",
+      "lastName": "Chibuchi",
+      "fullName": "Okafor Chibuchi",
+      "email": "chimbuchi196@gmail.com",
+      "phone": "+23408039157337",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Emmydollar",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$eb23ad85b46462f89f450d4abfe254df$adb68c962774b9933535c8bc7b074c03cc01bbb903f939b731c135502866b96a9e4afcf2654c2d2c768ad85cdc9d300b1ffa5620c9b4665f17cf330f756c6534",
+      "registrationTokenHash": "041c6e034f826b9e12496776ae72b06682d7e0f685025ad7d2411b9003151cea",
+      "status": "pending",
+      "createdAt": "2026-12-29T10:30:32.500Z",
+      "expiresAt": 1798626632500
     }
   ]
 }
