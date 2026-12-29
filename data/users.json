@@ -3159,6 +3159,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-29T10:30:32.500Z",
       "activatedAt": "2026-12-29T10:33:31.871Z"
+    },
+    {
+      "id": "mt_user_1798561591868_14239ce09f48",
+      "firstName": "Miracle",
+      "lastName": "Nelson",
+      "fullName": "Miracle Nelson",
+      "name": "Miracle Nelson",
+      "email": "nelsontrisha366@gmail.com",
+      "phone": "+23409037450357",
+      "username": "purity",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cba4d2767f24d5a6bac631610b0e2fc7$857b412bb1b529e7a73d108896755a6f247f4d5b3169bde1bd8c36d54c8d5788b268b47590fd78cc658c3b3fdc232239d63ac823777b446883c383668c396dd7",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798561469837_89c1d9ebf8400361",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-29T16:12:28.770Z",
+      "activatedAt": "2026-12-29T16:26:31.868Z"
     }
   ]
 }
