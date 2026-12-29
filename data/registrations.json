@@ -16704,9 +16704,13 @@
       "referredBy": "Emmydollar",
       "passwordHash": "scrypt$3a6ed3ffa06d639d5b7d036081f1e748$e48ed61e15dcf4c2bd4829878129495b51f44909cde1315f91e7cf975e0bf3043429edeb62986ef313fb6e922d09a08a9e0def0c02e587ce14109c38994e8891",
       "registrationTokenHash": "b611942dbf34b487fa39658926061713e71f305bd00a0b91326e064b337132d6",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-29T11:02:56.678Z",
-      "expiresAt": 1798628576678
+      "expiresAt": 1798628576678,
+      "selectedPackage": "trial",
+      "paymentId": "mt_1798542213607_cd01903723ea97a8",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-29T11:03:35.120Z"
     }
   ]
 }
