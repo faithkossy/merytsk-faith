@@ -15665,10 +15665,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-29T15:59:05.898Z"
+        },
+        {
+          "id": "earn_upload_1798632087810_biaslvdlvl",
+          "reference": "upload_2026-12-30_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-30T12:01:29.743Z"
         }
       ],
-      "total": 16150,
-      "updatedAt": "2026-12-29T15:59:05.898Z"
+      "total": 17240,
+      "updatedAt": "2026-12-30T12:01:29.743Z"
     },
     "mt_user_1798201444156_6564bc8d3c24": {
       "transactions": [
