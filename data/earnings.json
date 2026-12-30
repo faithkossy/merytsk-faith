@@ -3451,10 +3451,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-30T08:42:12.954Z"
+        },
+        {
+          "id": "earn_upload_1798620157220_unmcmqlosg",
+          "reference": "upload_2026-12-30_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-30T08:42:38.878Z"
         }
       ],
-      "total": 36500,
-      "updatedAt": "2026-12-30T08:42:12.954Z"
+      "total": 37590,
+      "updatedAt": "2026-12-30T08:42:38.878Z"
     },
     "mt_user_1797017952899_93045e8956ce": {
       "transactions": [
