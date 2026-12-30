@@ -16818,6 +16818,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-30T10:12:14.262Z",
       "activatedAt": "2026-12-30T10:31:06.645Z"
+    },
+    {
+      "id": "d60c72ef-77e4-4c4b-a0e7-ddbe96a8ab48",
+      "firstName": "Favour",
+      "lastName": "Onome",
+      "fullName": "Favour Onome",
+      "email": "favourcalm098@gmail.com",
+      "phone": "+23408164279962",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "favouronom",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c55849c183c0b3cf0e64e13d04f91294$9564761049b4cff1e568113ba47d983a9e008530ce8f07203d3a56f1dde8413ef8401d4b40d4efe50a9325886fcde2ec33e8945d9b2010cadceb3d4dacd45c27",
+      "registrationTokenHash": "974b9ea8d3b3985d2a28ab408fe3b261c61e8f929febe948a64417da8e43437f",
+      "status": "pending",
+      "createdAt": "2026-12-30T11:33:00.202Z",
+      "expiresAt": 1798716780202
     }
   ]
 }
