@@ -16933,6 +16933,23 @@
       "paymentId": "mt_1798649425450_ce89882d02712ea2",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-30T16:50:26.920Z"
+    },
+    {
+      "id": "f4be9ad9-54d7-4c99-9652-ea26d98f024c",
+      "firstName": "Osang",
+      "lastName": "Benedict obi",
+      "fullName": "Osang Benedict obi",
+      "email": "osangbenedict944@gmall.com",
+      "phone": "+23408069021748",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "osangbened",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$5edf492e9455add50eef417f95e881e9$21ebd567f56f13f0e61537e9f838534591ffb683e548691b9898bbd1f5132631192e888c519d458d429fc3b039544d74a9fbfa8fb713d5cf37d30e9229ca86f0",
+      "registrationTokenHash": "4d86b5d2b3ecd90250d6f6c3aebe34ca64dbf917dc1e3e25696ee7325dae3625",
+      "status": "pending",
+      "createdAt": "2026-12-30T18:07:10.323Z",
+      "expiresAt": 1798740430323
     }
   ]
 }
