@@ -16912,6 +16912,23 @@
       "paymentId": "mt_1798642835755_9b08e32c1ccc07fa",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-30T15:00:37.160Z"
+    },
+    {
+      "id": "96014deb-403c-49b6-acad-87bfadb3462f",
+      "firstName": "Franklin",
+      "lastName": "Edim",
+      "fullName": "Franklin Edim",
+      "email": "franklinedim9@gmail.com",
+      "phone": "+23165045162186",
+      "country": "Liberia",
+      "countryCode": "+231",
+      "username": "franklined",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4eb294e624734e8743ee5bb346aef379$294178dc5be7201414096ba41782a455acc6079a79147c5589f74519185a951e89ba993bbb6f09d162f44a2c0bbfcc7d6a45948766e4a7e5564f65d9bae47e0c",
+      "registrationTokenHash": "1038888522458cd33bd8a7dca31e1bc1ee03d2c586aa0a2fc8bc2b9d1e60d341",
+      "status": "pending",
+      "createdAt": "2026-12-30T16:49:52.112Z",
+      "expiresAt": 1798735792112
     }
   ]
 }
