@@ -23423,6 +23423,36 @@
       "createdAt": "2026-12-30T15:00:37.160Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-30T15:30:36.000Z"
+    },
+    {
+      "id": "mt_1798649425450_ce89882d02712ea2",
+      "registrationId": "96014deb-403c-49b6-acad-87bfadb3462f",
+      "reference": "mt_1798649425451_ce27e8d8e6",
+      "customerName": "Franklin Edim",
+      "firstName": "Franklin",
+      "lastName": "Edim",
+      "email": "franklinedim9@gmail.com",
+      "phone": "+23165045162186",
+      "username": "franklined",
+      "country": "Liberia",
+      "countryCode": "+231",
+      "passwordHash": "scrypt$4eb294e624734e8743ee5bb346aef379$294178dc5be7201414096ba41782a455acc6079a79147c5589f74519185a951e89ba993bbb6f09d162f44a2c0bbfcc7d6a45948766e4a7e5564f65d9bae47e0c",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2310178602",
+      "accountName": "MERRY",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "f4922a074a828355cff85dcce40836a30182f98eaefd6448601e37d7519c3e2c",
+      "activation": true,
+      "createdAt": "2026-12-30T16:50:26.920Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-30T17:20:26.000Z"
     }
   ]
 }
