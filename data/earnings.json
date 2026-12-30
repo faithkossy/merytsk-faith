@@ -9797,10 +9797,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-30T08:37:21.108Z"
+        },
+        {
+          "id": "earn_upload_1798619843729_vxyglasqqn",
+          "reference": "upload_2026-12-30_6",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-30T08:37:25.395Z"
         }
       ],
-      "total": 246830,
-      "updatedAt": "2026-12-30T08:37:21.108Z"
+      "total": 247920,
+      "updatedAt": "2026-12-30T08:37:25.395Z"
     },
     "mt_user_1797166319749_002f22163417": {
       "transactions": [
