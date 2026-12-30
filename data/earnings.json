@@ -2009,10 +2009,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-27T09:17:26.805Z"
+        },
+        {
+          "id": "earn_upload_1798627247367_delnnn7s78",
+          "reference": "upload_2026-12-30_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-30T10:40:48.468Z"
         }
       ],
-      "total": 13080,
-      "updatedAt": "2026-12-27T09:17:26.805Z"
+      "total": 14170,
+      "updatedAt": "2026-12-30T10:40:48.468Z"
     },
     "mt_user_1796994267919_c2375634a9a8": {
       "transactions": [
