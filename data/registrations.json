@@ -16976,6 +16976,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-30T18:59:05.068Z",
       "activatedAt": "2026-12-30T19:00:51.964Z"
+    },
+    {
+      "id": "6f5ce477-f787-446e-9870-0bd6cf2f1f1d",
+      "firstName": "Olamilaken",
+      "lastName": "Alade",
+      "fullName": "Olamilaken Alade",
+      "email": "laungboyolamilaken@gmail.com",
+      "phone": "+23408143166468",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Olamilaken",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$267aaddf4ea45d69a5ef5d091380512e$09ab0684a96af69cd185395fd4812591f5d6faa895938b424c435e0bdb29a9d5955b05787a01868be1c6a3201b690d46ac48229c64ad7fa8c9697fd19e012a1a",
+      "registrationTokenHash": "7220d84744dd80808a5cdb33d663fd68ac073085a3b4c34f81e20d583911292f",
+      "status": "pending",
+      "createdAt": "2026-12-30T19:36:51.629Z",
+      "expiresAt": 1798745811629
     }
   ]
 }
