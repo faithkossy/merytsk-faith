@@ -16856,6 +16856,23 @@
       "paymentId": "mt_1798631140472_c21d7a9bbb676325",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-30T11:45:41.742Z"
+    },
+    {
+      "id": "35296d61-535d-442b-9b7c-b767222ee778",
+      "firstName": "Deborah",
+      "lastName": "Samuel",
+      "fullName": "Deborah Samuel",
+      "email": "deborahcommander87@gmail.com",
+      "phone": "+23409164920799",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Manu45",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$0f5001c5a0adbafe4baaa2440ba7b27f$5dfb173882be3a239dfa3f7bd1316ec714f40984f6b877057d27f3031f4435b4e9e516a0712bc084af4f4526f7d9ee8ff984a2459bd09105fc14d61ae0aba859",
+      "registrationTokenHash": "db30932f8f529dbb4bcd82ec9290321c27bd0afeb142f501b6e5c8444310cc1c",
+      "status": "pending",
+      "createdAt": "2026-12-30T11:58:46.962Z",
+      "expiresAt": 1798718326962
     }
   ]
 }
