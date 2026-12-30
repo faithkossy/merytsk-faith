@@ -16733,6 +16733,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-29T16:24:31.273Z",
       "activatedAt": "2026-12-29T16:26:31.868Z"
+    },
+    {
+      "id": "7b6b7a9d-f4b4-4a16-ad02-f49c05f8c964",
+      "firstName": "Abdur-rahman",
+      "lastName": "Mutmainah",
+      "fullName": "Abdur-rahman Mutmainah",
+      "email": "mutmoinatduncyn2010@gmail.com",
+      "phone": "+23408089295412",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "oluwaduncy",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$cc955dd59f4806cd573e64dacd6d8bae$5ba170ac03bb320079e50681ec10c6093a687fa69449dbc5de45a8e1a9e3bbbdc23a1eb40adfc17d4cae50cd08ef635a4b78bf1590729705d1c4e77de230cf0f",
+      "registrationTokenHash": "e7acb63865b673b18fc38295d117b1c47b6c2a75d3fded97eb3e5f29610353e2",
+      "status": "pending",
+      "createdAt": "2026-12-30T09:33:37.156Z",
+      "expiresAt": 1798709617156
     }
   ]
 }
