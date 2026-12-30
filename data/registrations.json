@@ -16796,6 +16796,23 @@
       "paymentId": "mt_1798625034530_8647fa98a4a996dc",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-30T10:03:55.658Z"
+    },
+    {
+      "id": "ef950e86-f69b-4dad-8197-3ffc4b7ebb6b",
+      "firstName": "Heritage",
+      "lastName": "Dorcas",
+      "fullName": "Heritage Dorcas",
+      "email": "heritageabioye2@gmail.com",
+      "phone": "+23409012760215",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Heritage",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4fc776d8666ce9bc8daa895cbc86b4e3$87dad70b2b21f082032b3f3bc7b22751d445cfd52224d2da95b822004d86283cc2a7592c46db98e84f7fc84784385a9b108305e6f17dc55310dd15293fe3bb87",
+      "registrationTokenHash": "ecf8f09a2dbe6309b160f3cb4c81f6a13c4d7093fe970a7a0567990206ddbb9b",
+      "status": "pending",
+      "createdAt": "2026-12-30T10:10:18.876Z",
+      "expiresAt": 1798711818876
     }
   ]
 }
