@@ -3219,6 +3219,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-30T11:45:30.423Z",
       "activatedAt": "2026-12-30T12:00:12.666Z"
+    },
+    {
+      "id": "mt_user_1798657251964_2272f5425c70",
+      "firstName": "omolola",
+      "lastName": "bunmi",
+      "fullName": "omolola bunmi",
+      "name": "omolola bunmi",
+      "email": "oluwabunmiomolola407@gami.come",
+      "phone": "+23408148370434",
+      "username": "omolola",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9a53960b34c006cd7a05c8074aec89a8$036aecb5ad596e90c1910138df3d04d2299e2006a078315e2a05f2b88479a296de2e0e64800284b8e6d29f7461ab75df17a7f90def6561f6be4e8f46dffd402d",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798657143566_1d23d99299c2c01c",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-30T18:58:19.106Z",
+      "activatedAt": "2026-12-30T19:00:51.964Z"
     }
   ]
 }
