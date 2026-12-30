@@ -3199,6 +3199,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-30T10:10:18.876Z",
       "activatedAt": "2026-12-30T10:31:06.645Z"
+    },
+    {
+      "id": "mt_user_1798632012666_cb7db3bd42e0",
+      "firstName": "Jerry",
+      "lastName": "Ajari",
+      "fullName": "Jerry Ajari",
+      "name": "Jerry Ajari",
+      "email": "afrojerrue06@gmail.com",
+      "phone": "+23407063708007",
+      "username": "jaflex55",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e28e75d18f3ade739d4d7d9d5fb0215e$f837f5cf42407e9a9ad990d2f3b4678892a99617384180d063b1000cfe3b1a54864727871140d484f37cecedba368e6571b1347c9612d6a8a2d7d453590b2692",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798631140472_c21d7a9bbb676325",
+      "referredBy": "Princess01",
+      "createdAt": "2026-12-30T11:45:30.423Z",
+      "activatedAt": "2026-12-30T12:00:12.666Z"
     }
   ]
 }
