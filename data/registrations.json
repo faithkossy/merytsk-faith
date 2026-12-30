@@ -16997,6 +16997,23 @@
       "paymentId": "mt_1798659451983_ebd094da83673092",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-30T19:37:33.353Z"
+    },
+    {
+      "id": "bae3fd86-4aae-4826-9010-67bdad27e4cd",
+      "firstName": "Anyaehie",
+      "lastName": "Gift",
+      "fullName": "Anyaehie Gift",
+      "email": "anyaehieonyinye@gmail.com",
+      "phone": "+23407077525289",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gift",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$4fdce22c8ac11b3fe0f4a10270af458d$1a0090dc653a38ed5cb74da97e9270e963471dbaf6a8c70ee63543f8a9cd04251d04b6711f84c569d8f712a84e8b4ad3ca41f3570407c20181045875fc54d5b4",
+      "registrationTokenHash": "6a097cb55dd894934f2fb934c7ef8491422d2e419c8ff8920a0f1590b89796ca",
+      "status": "pending",
+      "createdAt": "2026-12-30T22:45:45.498Z",
+      "expiresAt": 1798757145498
     }
   ]
 }
