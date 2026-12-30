@@ -16874,6 +16874,23 @@
       "status": "pending",
       "createdAt": "2026-12-30T11:58:46.962Z",
       "expiresAt": 1798718326962
+    },
+    {
+      "id": "6c7c453d-3477-40b8-85c5-bb29697c3366",
+      "firstName": "Good Friday",
+      "lastName": "Moses",
+      "fullName": "Good Friday Moses",
+      "email": "fridaymoses09074797648@gmail.com",
+      "phone": "+23409074797648",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "74797648",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$002f9b71da952ceaf1598b6b17329ba8$2664db2313f50ce3bccd38b337c6af9d64d94f2257a55ffb736068d7f66151e424d80a0733f186401bac2311bbeb18646faf9d16dc405a39b283c80897fcfd0b",
+      "registrationTokenHash": "108d14305c26ecc625bcbac88ed5dc33c0e85005f77dce0df5996730af6ab3c4",
+      "status": "pending",
+      "createdAt": "2026-12-30T14:01:41.443Z",
+      "expiresAt": 1798725701443
     }
   ]
 }
