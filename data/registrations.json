@@ -17014,6 +17014,23 @@
       "status": "pending",
       "createdAt": "2026-12-30T22:45:45.498Z",
       "expiresAt": 1798757145498
+    },
+    {
+      "id": "9af00cda-96b1-4537-b412-443b1d4d4ffb",
+      "firstName": "Olise",
+      "lastName": "Godday",
+      "fullName": "Olise Godday",
+      "email": "goddayolise97@gmail.com",
+      "phone": "+23407076962162",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Believe",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$e1afdffce422e437ffca48d7ba7d5747$d82b140e18876bdeb3dd1085e9713b9066db2c9643c10530ab7d118c56fc1cf0bab0eb47ffb384a5a7e76b744126a13ee792ba15d714b4e7db22c17245584b6f",
+      "registrationTokenHash": "75b5110580a5c924c21fb92a20f8e3b1764a42ff87902da3a9c8654378b5f813",
+      "status": "pending",
+      "createdAt": "2026-12-30T22:50:10.546Z",
+      "expiresAt": 1798757410546
     }
   ]
 }
