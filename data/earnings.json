@@ -2017,10 +2017,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-30T10:40:48.468Z"
+        },
+        {
+          "id": "earn_upload_1798721906121_jogmh5svve",
+          "reference": "upload_2026-12-31_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-31T12:58:27.442Z"
         }
       ],
-      "total": 14170,
-      "updatedAt": "2026-12-30T10:40:48.468Z"
+      "total": 15260,
+      "updatedAt": "2026-12-31T12:58:27.442Z"
     },
     "mt_user_1796994267919_c2375634a9a8": {
       "transactions": [
