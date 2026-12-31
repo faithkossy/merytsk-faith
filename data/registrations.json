@@ -17035,6 +17035,23 @@
       "paymentId": "mt_1798671026586_9e88d548d162e189",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-30T22:50:28.346Z"
+    },
+    {
+      "id": "dc0f2493-7947-47ed-a11d-b598d5ad68ea",
+      "firstName": "Abubakar",
+      "lastName": "Mubarak",
+      "fullName": "Abubakar Mubarak",
+      "email": "muhammadmubaraky15@gmail.com",
+      "phone": "+23408163119690",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mubarak",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$3d13c200a510be9ee577aee42c7ad037$acb4ce3e2ee27ce0ed3b91240df4b3b268047f4995b8e9598cead2ddf8d4392de4a5503dd7f15f9cf31224488e1e3d6ad698d405302620c4b0978bb1ab14b700",
+      "registrationTokenHash": "b8df41b12dfc4f7fe2477eb4b8c477ff5cbd8001b3621657beab73b2c2800b88",
+      "status": "pending",
+      "createdAt": "2026-12-31T06:54:36.425Z",
+      "expiresAt": 1798786476425
     }
   ]
 }
