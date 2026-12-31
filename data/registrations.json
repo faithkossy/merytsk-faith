@@ -17056,6 +17056,23 @@
       "paymentId": "mt_1798700263969_57e1eff49369182d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-31T06:57:45.252Z"
+    },
+    {
+      "id": "500e7bcd-77b9-430f-9481-84fc17fbeb3b",
+      "firstName": "Ngozi",
+      "lastName": "Ngene",
+      "fullName": "Ngozi Ngene",
+      "email": "ngozingene140@gmail.com",
+      "phone": "+23408069202884",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ngozi502wz",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$c8f7a659580b2adaadc3ccb28d780e14$ad6dbb14c43150b299c5dfe1594b994a12fe8038bbb98edfd5ef05c6e6a96ee02fc18eb961638fa14f7d695307025ecabc2f59bd877c8296fbef63ea3112a141",
+      "registrationTokenHash": "93981d4c69b62cbcfe3ddf1ba630343093beaf4270e661a124ad7e4cf90c665e",
+      "status": "pending",
+      "createdAt": "2026-12-31T07:29:18.629Z",
+      "expiresAt": 1798788558629
     }
   ]
 }
