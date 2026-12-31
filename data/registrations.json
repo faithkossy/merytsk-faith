@@ -17090,6 +17090,23 @@
       "status": "pending",
       "createdAt": "2026-12-31T12:49:10.898Z",
       "expiresAt": 1798807750898
+    },
+    {
+      "id": "7e8e0ba9-5582-43c3-9ce3-7cc708dbdecf",
+      "firstName": "Saka",
+      "lastName": "Rashidat",
+      "fullName": "Saka Rashidat",
+      "email": "oladunioseni@gmail.com",
+      "phone": "+23409063817916",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Rashida222",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$a48e686a70fc7319fb104b3c4ca4c490$acabe9b143998c5ac50feadfae8b2db0dad3ba8871f1e72588c4ede1b0060c353cf171a74cd5cd8c66984bf1100399d2de9dc2d134de66d18cdcf2a2077e1f85",
+      "registrationTokenHash": "849e21b30bd8dfeb6a763d6dca42cb7d8ad0c783dfbfaba29bab2946afd26bed",
+      "status": "pending",
+      "createdAt": "2026-12-31T14:06:05.248Z",
+      "expiresAt": 1798812365248
     }
   ]
 }
