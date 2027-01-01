@@ -17111,6 +17111,23 @@
       "status": "pending",
       "createdAt": "2026-12-31T14:06:05.248Z",
       "expiresAt": 1798812365248
+    },
+    {
+      "id": "83820559-be47-4f43-bfb5-56992d01a0e3",
+      "firstName": "RAYMOND",
+      "lastName": "Onah",
+      "fullName": "RAYMOND Onah",
+      "email": "destinyraymond708@gmail.com",
+      "phone": "+23408134862139",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Raynah",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$140610cf511ac42255d5fb3e272852ac$499133d462041e993f69a3f37c7a4b4c1bfa7f1fe0be25938ee20edf73db8d9562db8d3a77fba5985998ae67ec90b417408acc7dc23502456d274766f3aa5b7e",
+      "registrationTokenHash": "7961f57e21514edec002189d1f047f54ff50d67748d0d90f8d07036c595f7750",
+      "status": "pending",
+      "createdAt": "2027-01-01T10:07:55.358Z",
+      "expiresAt": 1798884475358
     }
   ]
 }
