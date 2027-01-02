@@ -17171,6 +17171,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2027-01-02T09:17:11.234Z",
       "activatedAt": "2027-01-02T09:18:43.023Z"
+    },
+    {
+      "id": "4dbc1ea4-2935-4527-98e1-eb92b0f1114e",
+      "firstName": "Rejoice",
+      "lastName": "Ali",
+      "fullName": "Rejoice Ali",
+      "email": "rejoiceali@gmail.com",
+      "phone": "+23409077621788",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "rejoice",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$24333153c8c64d2813fc9effa32bee7d$a0c46ff18e7e0e67e8a56ab4d3921287ddf2cc4c7d3e16f8c463f1bee16773805417b570ce4235ceb24ebddb8d587738856e3f06ff84ef1902b2350cbe2a3567",
+      "registrationTokenHash": "744e5533f2d0f5c6ae5707d17eb1623916b533fb466b338c2976aed61f57bcc7",
+      "status": "pending",
+      "createdAt": "2027-01-02T14:32:41.018Z",
+      "expiresAt": 1798986761018
     }
   ]
 }
