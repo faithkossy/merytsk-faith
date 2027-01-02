@@ -23759,7 +23759,13 @@
       "activation": true,
       "createdAt": "2027-01-02T09:17:11.234Z",
       "processedAt": null,
-      "activationExpiresAt": "2027-01-02T09:47:10.000Z"
+      "activationExpiresAt": "2027-01-02T09:47:10.000Z",
+      "webhookVerified": true,
+      "webhookEvent": "charge.success",
+      "webhookReceivedAt": "2027-01-02T09:18:41.480Z",
+      "webhookMode": "live",
+      "webhookAmountKobo": 1050000,
+      "webhookCurrency": "NGN"
     }
   ]
 }
