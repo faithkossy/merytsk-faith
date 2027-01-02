@@ -17149,6 +17149,23 @@
       "paymentId": "mt_1798819666978_fd72cdce8b31d304",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2027-01-01T16:07:48.233Z"
+    },
+    {
+      "id": "5aeac8e2-0868-4f7a-84a5-f69b21042b5e",
+      "firstName": "Oghenerhoro",
+      "lastName": "Godsgrace",
+      "fullName": "Oghenerhoro Godsgrace",
+      "email": "niborograce@gmail.com",
+      "phone": "+23408100891670",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Grace",
+      "referredBy": "Princess01",
+      "passwordHash": "scrypt$ade42911699bbcf33783b8626fd2fee4$04aff5cfe40ef9a7962ea950b2412e7c658278928e6bd6a82dd02505c3292ead9c7e26ce64e42e1898fbada9e4be2dd805b65a9655f3e9e568f331a62b21378b",
+      "registrationTokenHash": "adb8d186afe4bf154fa054d39fa6e27c5f0638109d6095d842da60d1bcd49e61",
+      "status": "pending",
+      "createdAt": "2027-01-02T09:00:04.948Z",
+      "expiresAt": 1798966804948
     }
   ]
 }
