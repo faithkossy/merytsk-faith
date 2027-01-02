@@ -3239,6 +3239,26 @@
       "referredBy": "Princess01",
       "createdAt": "2026-12-30T18:58:19.106Z",
       "activatedAt": "2026-12-30T19:00:51.964Z"
+    },
+    {
+      "id": "mt_user_1798881523023_bf2fc4b6688d",
+      "firstName": "Oghenerhoro",
+      "lastName": "Godsgrace",
+      "fullName": "Oghenerhoro Godsgrace",
+      "name": "Oghenerhoro Godsgrace",
+      "email": "niborograce@gmail.com",
+      "phone": "+23408100891670",
+      "username": "Grace",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ade42911699bbcf33783b8626fd2fee4$04aff5cfe40ef9a7962ea950b2412e7c658278928e6bd6a82dd02505c3292ead9c7e26ce64e42e1898fbada9e4be2dd805b65a9655f3e9e568f331a62b21378b",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1798881430149_10fe6be60fd72c9b",
+      "referredBy": "Princess01",
+      "createdAt": "2027-01-02T09:00:04.948Z",
+      "activatedAt": "2027-01-02T09:18:43.023Z"
     }
   ]
 }
