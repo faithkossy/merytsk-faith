@@ -17166,10 +17166,10 @@
       "status": "checkout_created",
       "createdAt": "2027-01-02T09:00:04.948Z",
       "expiresAt": 1798966804948,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1798880447186_c32534155a420538",
+      "selectedPackage": "director",
+      "paymentId": "mt_1798881430149_10fe6be60fd72c9b",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2027-01-02T09:00:48.597Z"
+      "updatedAt": "2027-01-02T09:17:11.234Z"
     }
   ]
 }
