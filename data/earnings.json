@@ -18973,10 +18973,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2027-01-02T08:59:02.139Z"
+        },
+        {
+          "id": "earn_upload_1798880349049_5918virlas",
+          "reference": "upload_2027-01-02_5",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2027-01-02T08:59:10.710Z"
         }
       ],
-      "total": 84510,
-      "updatedAt": "2027-01-02T08:59:02.139Z"
+      "total": 85600,
+      "updatedAt": "2027-01-02T08:59:10.710Z"
     },
     "mt_user_1798373445227_b92581694881": {
       "transactions": [
